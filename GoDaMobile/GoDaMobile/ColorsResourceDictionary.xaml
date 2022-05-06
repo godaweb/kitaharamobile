@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ResourceDictionary xmlns="http://xamarin.com/schemas/2014/forms" 
+                    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                    x:Class="GoDaMobile.ColorsResourceDictionary">
+
+    <Color x:Key="LabelColor">#C3DCC7</Color>
+    <Color x:Key="TextColor">#000000</Color>
+    <Color x:Key="ButtonColor">#FFC000</Color>
+    <Color x:Key="RowColor">#87CEFA</Color>
+    <Color x:Key="EntryBorderColor">#000000</Color>
+    <Color x:Key="EntryBackgroundColor">#FFFFFF</Color>
+
+</ResourceDictionary>

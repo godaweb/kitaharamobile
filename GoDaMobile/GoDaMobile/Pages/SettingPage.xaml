@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<local:AwaitableContentPage x:TypeArguments="x:Boolean"
+             xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:c="clr-namespace:GoDaMobile.Controls"
+             xmlns:local="clr-namespace:GoDaMobile.Pages"
+             xmlns:data="clr-namespace:GoDaMobile.Data"
+             x:Class="GoDaMobile.Pages.SettingPage"
+             Title="設定">
+    
+    <StackLayout>
+        <TableView>
+            <TableRoot>
+                <TableSection Title="SQL Server 接続設定">
+
+                    <!--
+                    <ViewCell>
+                        <Button Text="ソフトウェアアップデートを確認" Clicked="OnUpdateClicked" />
+                    </ViewCell>
+                    
+                    <SwitchCell Text="オフラインモード" On="{Binding Offline, Mode=TwoWay}" />
+                    -->
+
+                    <TextCell Text="データソース" />
+                    <EntryCell Text="{Binding Source, Mode=TwoWay}" Placeholder="サーバー名/IP,ポート番号\インスタンス名" />
+                    
+                    <TextCell Text="データベース名" />
+                    <EntryCell Text="{Binding Catalog, Mode=TwoWay}" />
+
+                    <TextCell Text="ユーザーID" />
+                    <EntryCell Text="{Binding User, Mode=TwoWay}" />
+
+                    <TextCell Text="パスワード" />
+                    <c:PasswordCell Text="{Binding Password, Mode=TwoWay}" />
+
+                    <SwitchCell Text="通信を暗号化する" On="{Binding Encrypt, Mode=TwoWay}" />
+
+                    <SwitchCell Text="証明書を検証しない" On="{Binding TrustServer, Mode=TwoWay}" IsEnabled="{Binding Encrypt}" />
+
+                    <TextCell Text="プリセットを選択" />
+                    <ViewCell>
+                        <Picker ItemsSource="{Static data:SqlServerSetting.EmbeddedSettings}"
+                                SelectedItem="{Binding SelectedSetting}" />
+                    </ViewCell>
+                </TableSection>
+            </TableRoot>
+        </TableView>
+    </StackLayout>
+        
+</local:AwaitableContentPage>

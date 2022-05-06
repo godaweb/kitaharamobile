@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="jp.censys.GoDaMobile" android:installLocation="auto" android:versionCode="5305" android:versionName="1.5305">
+  <uses-sdk android:minSdkVersion="21" android:targetSdkVersion="28" />
+  <uses-permission android:name="android.permission.BIND_VOICE_INTERACTION" />
+  <uses-permission android:name="android.permission.CAPTURE_AUDIO_OUTPUT" />
+  <uses-permission android:name="android.permission.FLASHLIGHT" />
+  <application android:label="GoDaMobile">
+  </application>
+</manifest>

@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "560384760723",
+    "firebase_url": "https://godahandy.firebaseio.com",
+    "project_id": "godahandy",
+    "storage_bucket": "godahandy.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:560384760723:android:34dd2efd2d999fc1",
+        "android_client_info": {
+          "package_name": "jp.censys.GoDaMobile"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "560384760723-un6lhtjco81ouqtr06uv5a7u0c16d9cv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKKUScVs3ZJF5k3fesQ5A1KdQsecFUSNE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "560384760723-un6lhtjco81ouqtr06uv5a7u0c16d9cv.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

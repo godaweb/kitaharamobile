@@ -1,0 +1,140 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ContentView xmlns="http://xamarin.com/schemas/2014/forms" 
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:b="clr-namespace:GoDaMobile.Behaviors"
+             xmlns:c="clr-namespace:GoDaMobile.Controls"
+             xmlns:vm="clr-namespace:GoDaMobile.ViewModel"
+             xmlns:converter="clr-namespace:GoDaMobile.Converters"
+             x:Name="Page"
+             x:Class="GoDaMobile.Controls.ScanDataDetailView">
+    <ContentView.BindingContext>
+        <vm:ScanPageViewModel Page="{Reference Page}" />
+    </ContentView.BindingContext>
+    <ContentView.Resources>
+        <ResourceDictionary Source="../ColorsResourceDictionary.xaml" />
+    </ContentView.Resources>
+    <Grid RowSpacing="0" ColumnSpacing="0"
+          Margin="0" Padding="0"
+          VerticalOptions="FillAndExpand"
+          HorizontalOptions="Start">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="40" />
+            <RowDefinition Height="40" />           
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="5*" />
+            <ColumnDefinition Width="7*" />
+            <ColumnDefinition Width="5*" />
+            <ColumnDefinition Width="7*" />
+            <ColumnDefinition Width="5*" />
+        </Grid.ColumnDefinitions>
+
+        <!-- トップラベル -->
+       
+        <!-- JANコードラベル -->
+        <Frame Grid.Row="0" Grid.Column="0"
+               BackgroundColor="{StaticResource ButtonColor}"
+               CornerRadius="0"
+               Padding="0">
+
+            <Label Text="JAN"
+                   TextColor="{StaticResource TextColor}"
+                   VerticalOptions="CenterAndExpand"
+                   HorizontalOptions="CenterAndExpand">
+
+                <Label.GestureRecognizers>
+                    <TapGestureRecognizer NumberOfTapsRequired="1"
+                                          Command="{Binding JanCodeLabelTappedCommand}"
+                                          CommandParameter="{Reference JanEntry}" />
+                </Label.GestureRecognizers>
+            </Label>
+        </Frame>
+
+        <!-- JANコード -->
+        <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="3"
+               BorderColor="{StaticResource EntryBorderColor}"
+               CornerRadius="0"
+               Padding="0">
+            <c:DataGridJanEntry x:Name="JanEntry"
+                                Text="{Binding JAN, Mode=TwoWay}"
+                                ReturnType="Send"
+                                ReturnCommand="{Binding JanCodeReturnCommand}"
+                                ReturnCommandParameter="{Reference JanEntry}"
+                                Keyboard="Numeric"
+                                MaxLength="15"
+                                HorizontalOptions="FillAndExpand"
+                                VerticalOptions="CenterAndExpand"
+                                FontSize="24"
+                                FontAttributes="Bold">
+                <c:DataGridJanEntry.Behaviors>
+                    <b:EventTriggerBehavior EventName="TextChanged">
+                        <b:InvokeCommandAction Command="{Binding JanCodeChangedCommand}"
+                                               CommandParameter="{Reference JanEntry}" />
+                    </b:EventTriggerBehavior>
+                </c:DataGridJanEntry.Behaviors>
+            </c:DataGridJanEntry>
+        </Frame>
+
+        <!-- 確定 -->
+        <Button Grid.Row="0" Grid.Column="4" 
+                BackgroundColor="{StaticResource ButtonColor}"
+                TextColor="{StaticResource TextColor}"
+                Padding="0"
+                Margin="2"
+                Text="確定"
+                Command="{Binding SendTappedCommand}"
+                IsEnabled="{Binding IsReadOnly, Converter={converter:InverseBoolConverter}}"
+               />
+        <!-- DC -->
+        <Frame Grid.Row="1" Grid.Column="0"
+               BackgroundColor="{StaticResource ButtonColor}"
+               CornerRadius="0"
+               Padding="0">
+
+            <Label Text="DC"
+                   TextColor="{StaticResource TextColor}"
+                   VerticalOptions="CenterAndExpand"
+                   HorizontalOptions="CenterAndExpand">
+
+                <Label.GestureRecognizers>
+                    <TapGestureRecognizer NumberOfTapsRequired="1"
+                                          Command="{Binding DCLabelTappedCommand}"
+                                          CommandParameter="{Reference DCEntry}" />
+                </Label.GestureRecognizers>
+            </Label>
+        </Frame>
+
+        <!-- DC -->
+        <Frame Grid.Row="1" Grid.Column="1" Grid.ColumnSpan="3"
+               BorderColor="{StaticResource EntryBorderColor}"
+               CornerRadius="0"
+               Padding="0">
+            <c:DataGridEntry x:Name="DCEntry"
+                                Text="{Binding ProductCode, Mode=TwoWay}"
+                                ReturnType="Send"
+                                ReturnCommand="{Binding DCReturnCommand}"
+                                ReturnCommandParameter="{Reference DCEntry}"
+                                Keyboard="Numeric"
+                                MaxLength="15"
+                                HorizontalOptions="FillAndExpand"
+                                VerticalOptions="CenterAndExpand"
+                                FontSize="24"
+                                FontAttributes="Bold">
+                <c:DataGridEntry.Behaviors>
+                    <b:EventTriggerBehavior EventName="TextChanged">
+                        <b:InvokeCommandAction Command="{Binding DCChangedCommand}"
+                                               CommandParameter="{Reference DCEntry}" />
+                    </b:EventTriggerBehavior>
+                </c:DataGridEntry.Behaviors>
+            </c:DataGridEntry>
+        </Frame>
+        <!--終了-->
+        <Button Grid.Row="1" Grid.Column="4" 
+                BackgroundColor="{StaticResource ButtonColor}"
+                TextColor="{StaticResource TextColor}"
+                Padding="0"
+                Margin="2"
+                Text="終了"
+                Command="{Binding EndTappedCommand}" />
+    </Grid>
+</ContentView>

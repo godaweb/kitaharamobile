@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:c="clr-namespace:GoDaMobile.Controls"
+             xmlns:vm="clr-namespace:GoDaMobile.ViewModel"
+             x:Class="GoDaMobile.Pages.ReceivePage"
+             x:Name="Page"
+             Title="ゴーダ入荷検品システム ">
+    
+    <ContentPage.BindingContext>
+        <vm:ReceivePageViewModel Page="{Reference Page}" />
+    </ContentPage.BindingContext>
+    
+    <ContentPage.ToolbarItems>
+        <ToolbarItem Text="{Binding Settings.Operator.Name}" Command="{Binding ChangeOperator}" />
+        <ToolbarItem Order="Secondary" Text="設定" Icon="cog.png" Command="{Binding OpenSetting}" />
+        <ToolbarItem Order="Secondary" Text="終了" Command="{Binding Exit}" />
+        <ToolbarItem Order="Secondary" Text="バージョン情報" Command="{Binding OpenVersion}" />
+    </ContentPage.ToolbarItems>
+
+    <ContentPage.Resources>
+        <ResourceDictionary>
+            <Color x:Key="LabelColor">#C2DCC7</Color>
+            <Color x:Key="RowColor">#87CEFA</Color>
+            <Color x:Key="ButtonColor">#FFC000</Color>
+        </ResourceDictionary>
+    </ContentPage.Resources>
+    
+    <StackLayout>
+
+        <c:ProductDetailView x:Name="product" BindingContext="{Binding}" />
+
+        <c:InspectionGridView x:Name="inspection" BindingContext="{Binding}" />
+
+    </StackLayout>
+
+</ContentPage>

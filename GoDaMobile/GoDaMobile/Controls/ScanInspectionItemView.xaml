@@ -1,0 +1,176 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ContentView xmlns="http://xamarin.com/schemas/2014/forms" 
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:b="clr-namespace:GoDaMobile.Behaviors"
+             xmlns:c="clr-namespace:GoDaMobile.Controls"
+             xmlns:vm="clr-namespace:GoDaMobile.ViewModel"
+             xmlns:converter="clr-namespace:GoDaMobile.Converters"
+             x:Class="GoDaMobile.Controls.ScanInspectionItemView">
+
+    <ContentView.Resources>
+        <ResourceDictionary Source="../ColorsResourceDictionary.xaml" />
+    </ContentView.Resources>
+
+    <c:GestureGrid RowSpacing="0" ColumnSpacing="0"
+                   InputTransparent="False"
+                   CascadeInputTransparent="True"
+                   Margin="0"
+                   Tapped="{Binding ItemTappedCommand}"
+                   SwipeLeft="{Binding ItemSwipeLeftCommand}"
+                   SwipeRight="{Binding ItemSwipeRightCommand}"
+                   BackgroundColor="{Binding BackGroundColor}" 
+                  
+                   >
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="20" />
+            <RowDefinition Height="10" />
+            <RowDefinition Height="20" />
+            <RowDefinition Height="20" />
+            <RowDefinition Height="8" />
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="5*" />
+            <ColumnDefinition Width="15*" />
+            <ColumnDefinition Width="3*" />
+            <ColumnDefinition Width="3*" />
+            <ColumnDefinition Width="4*" />
+            <ColumnDefinition Width="4*" />
+        </Grid.ColumnDefinitions>
+
+        <!-- 0行目 -->
+
+        <!-- メーカー名 -->
+        <Label Grid.Row="0" Grid.Column="0"
+               Text="{Binding ManufactureName }"
+               BackgroundColor="White"
+               VerticalOptions="Center"
+               HorizontalOptions="Start" />
+
+        <!-- メーカー品番 -->
+        <Label Grid.Row="0" Grid.Column="1" 
+               Text="{Binding ManufacturePartNum }"
+               BackgroundColor="White"
+               VerticalOptions="Center"
+               HorizontalOptions="Start" />
+
+        <!--入検-->
+        <Label Grid.Row="0" Grid.Column="2"
+               Text=""></Label>
+        
+        <!-- 仕入数-->
+        <Label Grid.Row="0" Grid.Column="3"
+               Text="{Binding NumberOfPurchase}"
+               BackgroundColor="{Binding BackGroundColor}"
+               VerticalOptions="Center"
+               HorizontalOptions="Center"
+               />
+
+        <Frame Grid.Row="0" Grid.Column="4"  Grid.RowSpan="2"
+               InputTransparent="True"
+               CornerRadius="0"
+               BorderColor="{Binding EntranceExamBorderColor}"
+               BackgroundColor="{Binding EntranceExamBackgroundColor}"
+               Padding="0">
+
+            <c:DataGridEntry Text="{Binding EntranceExam, Mode=TwoWay}"
+                             Keyboard="Numeric"
+                             x:Name="EntranceExam"
+                             FontAttributes="Bold"
+                             FontSize="Medium"
+                             TextColor="{Binding EntranceExamTextColor}"
+                                                       
+                             VerticalOptions="Center"
+                             HorizontalOptions="FillAndExpand"
+                             HorizontalTextAlignment="Center">
+            </c:DataGridEntry>
+
+        </Frame>
+        <!--売検-->
+      
+        <Frame Grid.Row="0" Grid.Column="5" Grid.RowSpan="2"
+               InputTransparent="True"
+               CornerRadius="0"
+               BorderColor="{Binding SaleInspectionBorderColor}"
+               BackgroundColor="{Binding SaleInspectionBackgroundColor}"
+               Padding="0">
+
+            <c:DataGridEntry Text="{Binding SaleInspection, Mode=TwoWay}"
+                             Keyboard="Numeric"
+                             x:Name="SaleInspection"
+                             FontAttributes="Bold"
+                             FontSize="Medium"
+                             TextColor="{Binding SaleInspectionTextColor}"
+                             IsReadOnly="{Binding Isdisable}"                            
+                             VerticalOptions="Center"
+                             HorizontalOptions="FillAndExpand"
+                             HorizontalTextAlignment="Center">
+
+                <!--<c:DataGridEntry.Behaviors>
+                    <b:EventTriggerBehavior EventName="TextChanged">
+                        <b:InvokeCommandAction Command="{Binding SaleInspectionChangedCommand}" />
+                    </b:EventTriggerBehavior>
+                </c:DataGridEntry.Behaviors>-->
+
+            </c:DataGridEntry>
+
+        </Frame>
+        <!-- 商品名 -->
+        <Label Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="4"
+               Text="{Binding ProductName}"
+               InputTransparent="True"
+               VerticalOptions="Center"
+               HorizontalOptions="StartAndExpand" />
+        <!-- 発注番号 -->
+        <Label Grid.Row="2" Grid.Column="4" Grid.ColumnSpan="2" 
+               Text="{Binding Ordernumber1}"
+               InputTransparent="True"
+               VerticalOptions="Center"               
+               HorizontalOptions="EndAndExpand" />
+        <!-- 担当者 -->
+        <Label Grid.Row="3" Grid.Column="0" 
+               Text="{Binding PersonInCharge}"
+               InputTransparent="True"
+               VerticalOptions="Center"
+               HorizontalOptions="StartAndExpand" />
+
+        <!-- 得意先名 -->
+        <Label Grid.Row="3" Grid.Column="1" 
+               Text="{Binding CustomerName}"
+               InputTransparent="True"
+               VerticalOptions="Center"
+               HorizontalOptions="StartAndExpand" />
+        <!-- OP -->
+        <Label Grid.Row="3" Grid.Column="2" 
+               Text="{Binding OperatorCode}"
+               InputTransparent="True"
+               VerticalOptions="Center"
+               HorizontalOptions="StartAndExpand" />
+        <Label Grid.Row="3" Grid.Column="3" 
+               Text="{Binding NumofOrder}"
+               InputTransparent="True"
+               VerticalOptions="Center"
+               HorizontalOptions="StartAndExpand" />
+        <!-- 受注番号 -->
+        <Label Grid.Row="3" Grid.Column="4" Grid.ColumnSpan="2" 
+               Text="{Binding OrderNumber}"
+               InputTransparent="True"
+               VerticalOptions="Center"               
+               HorizontalOptions="EndAndExpand" />
+        <!-- 4行目 横罫 -->
+        <Frame Grid.Row="4" Grid.Column="0" Grid.ColumnSpan="6"
+               InputTransparent="True"
+               CornerRadius="0"
+               BackgroundColor="{Binding BackGroundColor}"
+               Padding="0" />
+
+        <!-- 5行目 余白 -->
+        <!--<Frame Grid.Row="5" Grid.Column="0" Grid.ColumnSpan="6"
+               InputTransparent="True"
+               CornerRadius="0"
+               BackgroundColor="White"
+               Padding="0" />-->
+
+    </c:GestureGrid>
+
+</ContentView>

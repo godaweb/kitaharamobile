@@ -1,0 +1,134 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ContentView xmlns="http://xamarin.com/schemas/2014/forms" 
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:d="http://xamarin.com/schemas/2014/forms/design"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d"
+             xmlns:b="clr-namespace:GoDaMobile.Behaviors"
+             xmlns:c="clr-namespace:GoDaMobile.Controls"
+             xmlns:vm="clr-namespace:GoDaMobile.ViewModel"
+             xmlns:converter="clr-namespace:GoDaMobile.Converters"
+             x:Class="GoDaMobile.Controls.ShipingConfirmItemView">
+    <ContentView.Resources>
+        <ResourceDictionary Source="../ColorsResourceDictionary.xaml">
+            
+        </ResourceDictionary>
+    </ContentView.Resources>
+    <c:GestureGrid RowSpacing="0" ColumnSpacing="0"
+                   InputTransparent="False"
+                   CascadeInputTransparent="True"
+                   Margin="0"
+                   BackgroundColor="White">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="40" />
+            <RowDefinition Height="50" />
+            <RowDefinition Height="40" />
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="6*" />
+            <ColumnDefinition Width="6*" />
+            <ColumnDefinition Width="6*" />
+            <ColumnDefinition Width="6*" />
+            <ColumnDefinition Width="6*" />
+            <ColumnDefinition Width="6*" />
+        </Grid.ColumnDefinitions>
+        <Button Grid.Row="0" Grid.Column="5"
+                BackgroundColor="Pink"
+                Padding="0"
+                Margin="2"
+                TextColor="{StaticResource TextColor}"
+                Text="+"
+                Command="{Binding CountUpCommand}" />
+        <Frame Grid.Row="1" Grid.Column="0" 
+               InputTransparent="True"
+               BackgroundColor="{StaticResource EntryBackgroundColor}"
+               BorderColor="{StaticResource EntryBorderColor}"
+               Padding="0">
+            <Label Text="{Binding PossibleNumber}" 
+                   FontAttributes="Bold"
+                   FontSize="Default"
+                   TextColor="{StaticResource TextColor}"
+                   VerticalOptions="Center"
+                   HorizontalOptions="Center" />
+        </Frame>
+        <Frame Grid.Row="1" Grid.Column="1" 
+               InputTransparent="True"
+               BackgroundColor="{StaticResource EntryBackgroundColor}"
+               BorderColor="{StaticResource EntryBorderColor}"
+               Padding="0">
+            <Label Text="{Binding ResidualNumber}"
+                   FontAttributes="Bold"
+                   FontSize="Default"
+                   TextColor="{StaticResource TextColor}"
+                   VerticalOptions="Center"
+                   HorizontalOptions="Center" />
+        </Frame>
+        <Frame Grid.Row="1" Grid.Column="2" 
+               InputTransparent="True"
+               BackgroundColor="{StaticResource EntryBackgroundColor}"
+               BorderColor="{StaticResource EntryBorderColor}"
+               Padding="0">
+            <Label Text="{Binding Counting}"
+                   FontAttributes="Bold"
+                   FontSize="Default"
+                   TextColor="{StaticResource TextColor}"
+                   VerticalOptions="Center"
+                   HorizontalOptions="Center" />
+        </Frame>
+        <Frame Grid.Row="1" Grid.Column="3" 
+               InputTransparent="True"
+               BackgroundColor="{StaticResource EntryBackgroundColor}"
+               BorderColor="{StaticResource EntryBorderColor}"
+               Padding="0">
+            <Label Text="{Binding NumberOfPurchase}"
+                   FontAttributes="Bold"
+                   FontSize="Default"
+                   TextColor="{StaticResource TextColor}"
+                   VerticalOptions="Center"
+                   HorizontalOptions="Center" />
+        </Frame>
+        <Frame Grid.Row="1" Grid.Column="4" 
+               InputTransparent="True"
+               BackgroundColor="{StaticResource EntryBackgroundColor}"
+               BorderColor="{StaticResource EntryBorderColor}"
+               Padding="0">
+            <Label Text="{Binding NumberOfOrder}"
+                   FontAttributes="Bold"
+                   FontSize="Default"
+                   TextColor="{StaticResource TextColor}"
+                   VerticalOptions="Center"
+                   HorizontalOptions="Center" />
+        </Frame>
+        <Frame Grid.Row="1" Grid.Column="5" 
+               InputTransparent="True"
+               CornerRadius="0"
+               BorderColor="{StaticResource EntryBorderColor}"
+               BackgroundColor="{Binding EntryBackgroundColor}"
+               Padding="0">
+
+            <c:DataGridEntry Text="{Binding NumberOfShipment, Mode=TwoWay}"
+                             Keyboard="Numeric"
+                             x:Name="NumberOfShipment"
+                             FontAttributes="Bold"
+                             FontSize="Large"
+                             TextColor="{Binding NumberOfSoldTextColor}"
+                             VerticalOptions="Center"
+                             HorizontalOptions="Center" >
+
+                <c:DataGridEntry.Behaviors>
+                    <b:EventTriggerBehavior EventName="TextChanged">
+                        <b:InvokeCommandAction Command="{Binding NumberOfShipChangedCommand}" />
+                    </b:EventTriggerBehavior>
+                </c:DataGridEntry.Behaviors>
+            </c:DataGridEntry>
+        </Frame>
+        <Button Grid.Row="2" Grid.Column="5"
+                BackgroundColor="Pink"
+                Padding="0"
+                Margin="2"
+                TextColor="{StaticResource TextColor}"
+                Text="-"
+                Command="{Binding CountDownCommand}" />
+    </c:GestureGrid>
+
+</ContentView>

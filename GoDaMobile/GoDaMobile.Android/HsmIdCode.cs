@@ -1,0 +1,46 @@
+﻿
+namespace GoDaMobile.Droid
+{
+    enum HsmIdCode : byte
+    {
+        CODE_39 = 0x62,
+        UPC_A = 0x63,
+        UPC_E = 0x45,
+        EAN_JAN_13 = 0x64,
+        EAN_JAN_8 = 0x44,
+        INTERLEAVED_2_OF_5 = 0x65,
+        CODABAR = 0x61,
+        CODE_128 = 0x6A,
+        CODE_93 = 0x69,
+        CODE_11 = 0x68,
+        MSI = 0x67,
+        UPC_E1 = 0x45,
+        TRIOPTIC_CODE_39 = 0x3d,
+        GS1_128 = 0x49,
+        PDF417 = 0x72,
+        UCC_COUPON_EXTENDED_CODE = 0x3b,
+        CODE_32 = 0x3c,
+        US_POSTNET = 0x50,
+        US_PLANET = 0x4c,
+        MICRO_PDF417 = 0x52,
+        JAPAN_POSTAL = 0x4a,
+        AUSTRALIA_POST = 0x41,
+        DATA_MATRIX = 0x77,
+        QR_CODE = 0x73,
+        MAXICODE = 0x78,
+        NETHERLANDS_KIX_CODE = 0x4b,
+        GS1_DATABAR_14 = 0x79,
+        GS1_DATABAR_LIMITED = 0x7b,
+        GA1_DATABAR_EXPANDED = 0x7d,
+        MICRO_QR_CODE = 0x73,
+        AZTEC_CODE = 0x7a,
+        KOREAN_3_OF_5 = 0x3f,
+        USPS_4CB_ONECODE_INTELIGENT_MAIL = 0x4d,
+        UPU_FICS_POSTAL = 0x4e,
+        MATRIX_2_OF_5 = 0x6d,
+        HAN_XIN = 0x48,
+        DOT_CODE = 0x2e,
+        OCR = 0x4f,
+        TLC_39 = 0x54
+    }
+}

@@ -1,0 +1,269 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ContentView xmlns="http://xamarin.com/schemas/2014/forms" 
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:c="clr-namespace:GoDaMobile.Controls"
+             xmlns:b="clr-namespace:GoDaMobile.Behaviors"
+             x:Class="GoDaMobile.Controls.InspectionGridView">
+
+    <ContentView.Resources>
+        <ResourceDictionary>
+            <Color x:Key="LabelColor">#C2DCC7</Color>
+            <Color x:Key="RowColor">#87CEFA</Color>
+            <Color x:Key="ButtonColor">#FFC000</Color>
+        </ResourceDictionary>
+    </ContentView.Resources>
+
+    <StackLayout Orientation="Vertical">
+
+        <Grid RowSpacing="0" ColumnSpacing="0">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="2*" />
+                <ColumnDefinition Width="3*" />
+                <ColumnDefinition Width="2*" />
+                <ColumnDefinition Width="1*" />
+            </Grid.ColumnDefinitions>
+
+
+            <!-- 1行目 -->
+            <Frame Grid.Row="0" Grid.Column="0"
+                   CornerRadius="0"
+                   BackgroundColor="{StaticResource LabelColor}"
+                   Padding="1">
+                <Label Text="受注No"
+                       VerticalOptions="Center"
+                       HorizontalOptions="Start" />
+            </Frame>
+            <Frame Grid.Row="0" Grid.Column="1"
+                   CornerRadius="0"
+                   BackgroundColor="{StaticResource LabelColor}"
+                   Padding="1">
+                <Label Text="担当 得意先名"
+                       VerticalOptions="Center"
+                       HorizontalOptions="Start" />
+            </Frame>
+            <Frame Grid.Row="0" Grid.Column="2"
+                   CornerRadius="0"
+                   BackgroundColor="{StaticResource LabelColor}"
+                   Padding="1">
+                <Label Text=""
+                       VerticalOptions="Center"
+                       HorizontalOptions="Center"/>
+            </Frame>
+            <Frame Grid.Row="0" Grid.Column="3"
+                   CornerRadius="0"
+                   BackgroundColor="{StaticResource LabelColor}"
+                   Padding="1">
+                <Label Text="検数"
+                       VerticalOptions="Center"
+                       HorizontalOptions="Center"/>
+            </Frame>
+
+            <!-- 2行目 -->
+            <Frame Grid.Row="1" Grid.Column="0"
+                   CornerRadius="0"
+                   BackgroundColor="{StaticResource LabelColor}"
+                   Padding="1">
+                <Label Text="発注No"
+                       VerticalOptions="Center"
+                       HorizontalOptions="Start"/>
+            </Frame>
+            <Frame Grid.Row="1" Grid.Column="1"
+                   CornerRadius="0"
+                   BackgroundColor="{StaticResource LabelColor}"
+                   Padding="1">
+                <Label Text="仕入先名"
+                       VerticalOptions="Center"
+                       HorizontalOptions="Start"/>
+            </Frame>
+            <Frame Grid.Row="1" Grid.Column="2"
+                   CornerRadius="0"
+                   BackgroundColor="{StaticResource LabelColor}"
+                   Padding="1">
+                <Label Text="(受注数)"
+                       VerticalOptions="Center"
+                       HorizontalOptions="Center"/>
+            </Frame>
+            <Frame Grid.Row="1" Grid.Column="3"
+                   CornerRadius="0"
+                   BackgroundColor="{StaticResource LabelColor}"
+                   Padding="1">
+                <Label Text=""
+                       VerticalOptions="Center"
+                       HorizontalOptions="Center"/>
+            </Frame>
+
+        </Grid>
+
+        <ScrollView x:Name="scrollview"
+                    Orientation="Vertical"
+                    VerticalOptions="FillAndExpand"
+                    HorizontalOptions="FillAndExpand"
+                    VerticalScrollBarVisibility="Always">
+
+            <StackLayout Orientation="Vertical" Spacing="0">
+                <c:DataGridControl ItemsSource="{Binding Items}"
+                                   VerticalOptions="FillAndExpand">
+                    <c:DataGridControl.ItemsPanel>
+                        <StackLayout />
+                        <!-- これがなければバグ発生（要原因調査） -->
+                    </c:DataGridControl.ItemsPanel>
+                    <c:DataGridControl.ItemTemplate>
+                        <DataTemplate>
+
+                            <c:InspectionGridItemView BindingContext="{Binding}" />
+
+                            <!--<c:GestureGrid RowSpacing="0" ColumnSpacing="0"
+                                           x:Name="receive"
+                                           InputTransparent="False"
+                                           CascadeInputTransparent="True"
+                                           Margin="0"
+                                           Tapped="{Binding ItemTapped}"
+                                           SwipeLeft="{Binding SwipeLeft}"
+                                           SwipeRight="{Binding SwipeRight}"
+                                           BackgroundColor="{Binding BackgroundColor}">
+
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="20" />
+                                    <RowDefinition Height="20" />
+                                    <RowDefinition Height="20" />
+                                    <RowDefinition Height="20" />
+                                </Grid.RowDefinitions>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="2*" />
+                                    <ColumnDefinition Width="3*" />
+                                    <ColumnDefinition Width="2*" />
+                                    <ColumnDefinition Width="1*" />
+                                </Grid.ColumnDefinitions>
+
+                                --><!-- 1行目 --><!--
+                                <c:OrderNoLabel Grid.Row="0" Grid.Column="0" Grid.RowSpan="2"
+                                                InputTransparent="True"
+                                                OrderType="{Binding Type}"
+                                                OrderNo="{Binding ReceiveOrderNo}"
+                                                LineNo="{Binding ReceiveOrderLineNo}"
+                                                VerticalOptions="Center"
+                                                HorizontalOptions="Start">
+                                </c:OrderNoLabel>
+
+                                <Label Grid.Row="0" Grid.Column="1" Grid.RowSpan="2"
+                                                InputTransparent="True"
+                                                   LineBreakMode="CharacterWrap"
+                                                   VerticalOptions="Center"
+                                                   HorizontalOptions="StartAndExpand">
+                                    <Label.FormattedText>
+                                        <FormattedString>
+                                            <Span Text="{Binding OperatorCode}" TextColor="Red" FontAttributes="Bold" />
+                                            <Span Text="{Binding PurchaseTypeName}" TextColor="Red" FontAttributes="Bold" />
+                                            <Span Text=" " />
+                                            <Span Text="{Binding CustomerName}" />
+                                        </FormattedString>
+                                    </Label.FormattedText>
+                                </Label>
+
+                                <Label Grid.Row="{Binding NumberOfReceivedGridRowNumber}" Grid.Column="2" Grid.RowSpan="2"
+                                                InputTransparent="True"
+                                                VerticalOptions="Center"
+                                                HorizontalOptions="Start">
+                                    <Label.FormattedText>
+                                        <FormattedString>
+                                            <Span Text="(" />
+                                            <Span Text="{Binding NumberOfRealReceived}" />
+                                            <Span Text=")" />
+                                        </FormattedString>
+                                    </Label.FormattedText>
+                                </Label>
+
+                                <Label Grid.Row="{Binding NumberOfReceivedGridRowNumber}" Grid.Column="2" Grid.RowSpan="2"
+                                                InputTransparent="True"
+                                                VerticalOptions="Center"
+                                                HorizontalOptions="End"
+                                                Text="{Binding NumberOfReceived}"
+                                                FontSize="Large"
+                                                FontAttributes="Bold"
+                                                TextColor="{Binding NumberOfReceivedTextColor}">
+                                </Label>
+
+                                <Button Grid.Row="0" Grid.Column="3"
+                                        InputTransparent="False"
+                                        Text="＋"
+                                        Margin="0" Padding="0"
+                                        Command="{Binding CountUp}"
+                                        BackgroundColor="{StaticResource ButtonColor}"
+                                        VerticalOptions="CenterAndExpand"
+                                        HorizontalOptions="CenterAndExpand" />
+
+                                <Frame Grid.Row="1" Grid.Column="3" Grid.RowSpan="2"
+                                       InputTransparent="True"
+                                       CornerRadius="0"
+                                       BackgroundColor="White"
+                                       BorderColor="{Binding NumberOfInspectionBorderColor}"
+                                       Padding="0">
+                                    <c:DataGridEntry
+                                                Text="{Binding NumberOfInspection, Mode=TwoWay}"
+                                                Keyboard="Numeric"
+                                                FontAttributes="Bold"
+                                                TextColor="{Binding NumberOfInspectionTextColor}"
+                                                FontSize="Large"
+                                                BackgroundColor="{Binding NumberOfInspectionBackgroundColor}"
+                                                VerticalOptions="Center"
+                                                HorizontalTextAlignment="End"
+                                                HorizontalOptions="FillAndExpand">
+
+                                        <c:DataGridEntry.Behaviors>
+                                            <b:EventTriggerBehavior EventName="TextChanged">
+                                                <b:InvokeCommandAction Command="{Binding InspectionChanged}" />
+                                            </b:EventTriggerBehavior>
+                                        </c:DataGridEntry.Behaviors>
+
+                                    </c:DataGridEntry>
+                                </Frame>
+
+                                <Button Grid.Row="3" Grid.Column="3"
+                                        InputTransparent="False"
+                                        Text="－"
+                                        Margin="0" Padding="0"
+                                        Command="{Binding CountDown}"
+                                        BackgroundColor="{StaticResource ButtonColor}"
+                                        VerticalOptions="CenterAndExpand"
+                                        HorizontalOptions="CenterAndExpand" />
+
+                                --><!-- 2行目 --><!--
+                                <c:OrderNoLabel Grid.Row="2" Grid.Column="0" Grid.RowSpan="2"
+                                                InputTransparent="True"
+                                                OrderNo="{Binding PurchaseOrderNo}"
+                                                LineNo="{Binding PurchaseOrderLineNo}"
+                                                VerticalOptions="Center"
+                                                HorizontalOptions="Start"
+                                                TextColor="Red">
+                                </c:OrderNoLabel>
+
+                                <Label Grid.Row="2" Grid.Column="1" Grid.RowSpan="2"
+                                       Text="{Binding PurchaseName}"
+                                       InputTransparent="True"
+                                       LineBreakMode="CharacterWrap"
+                                       VerticalOptions="Center"
+                                       HorizontalOptions="StartAndExpand"/>
+                                <Label Grid.Row="2" Grid.Column="2" Grid.RowSpan="2"
+                                       
+                                       Text="{Binding OperatorName}"
+                                       InputTransparent="True"
+                                       VerticalOptions="Center"
+                                       HorizontalOptions="End"/>
+
+                            </c:GestureGrid>-->
+
+                        </DataTemplate>
+                    </c:DataGridControl.ItemTemplate>
+                </c:DataGridControl>
+
+            </StackLayout>
+        </ScrollView>
+
+    </StackLayout>
+    
+</ContentView>

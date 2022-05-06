@@ -1,0 +1,98 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ContentView xmlns="http://xamarin.com/schemas/2014/forms" 
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:c="clr-namespace:GoDaMobile.Controls"
+             x:Class="GoDaMobile.Controls.ScanDataItemView">
+    <ContentView.Resources>
+        <ResourceDictionary Source="../ColorsResourceDictionary.xaml" />
+    </ContentView.Resources>
+    <Frame BackgroundColor="{StaticResource TextColor}"
+           CornerRadius="0"
+           Padding="0,1,0,1">
+        <StackLayout Orientation="Vertical">
+            <Grid RowSpacing="0" ColumnSpacing="0"
+              BackgroundColor="{StaticResource LabelColor}">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="24" />
+                    <RowDefinition Height="24" />
+                    <RowDefinition Height="24" /> 
+                </Grid.RowDefinitions>
+                   
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="10*" /> 
+                    <ColumnDefinition Width="15*" />
+                    <ColumnDefinition Width="3*" />
+                    <ColumnDefinition Width="6*" />
+                    <ColumnDefinition Width="6*" />
+                    <ColumnDefinition Width="6*" />                   
+                </Grid.ColumnDefinitions>
+
+                <!-- 1行目 -->
+                <Label Grid.Row="0" Grid.Column="0"
+                   Text="メーカー名"
+                   VerticalOptions="Center" />
+                <Label Grid.Row="0" Grid.Column="1"
+                   Text="メーカー品番"
+                   VerticalOptions="Center" />
+                <Label Grid.Row="0" Grid.Column="2"
+                   Text=""
+                   VerticalOptions="Center" />
+                <Label Grid.Row="0" Grid.Column="3"
+                       Text="仕入数"
+                       VerticalOptions="Center"/>
+                <Label Grid.Row="0" Grid.Column="4"
+                       Text="入検"
+                       VerticalOptions="Center"/>
+                <Label Grid.Row="0" Grid.Column="5"
+                       Text="売検"
+                       VerticalOptions="Center"/>
+
+
+                <!-- 2行目 -->
+                <Label Grid.Row="1" Grid.Column="0"
+                   Text="商品名"
+                   VerticalOptions="Center" />
+                <Label Grid.Row="1" Grid.Column="4" Grid.ColumnSpan="2"
+                       Text="発注番号"
+                       VerticalOptions="Center"></Label>
+
+                <!-- 3行目 -->
+                <Label Grid.Row="2" Grid.Column="0"
+                   Text="担当者"
+                   VerticalOptions="Center" />
+                <Label Grid.Row="2" Grid.Column="1"
+                   Text="得意先名"
+                   VerticalOptions="Center"/>
+                <Label Grid.Row="2" Grid.Column="2"
+                   Text=""
+                   VerticalOptions="Center"/>
+                <Label Grid.Row="2" Grid.Column="3"
+                       Text="OP"
+                       VerticalOptions="Center"></Label>
+                <Label Grid.Row="2" Grid.Column="4" Grid.ColumnSpan="2"
+                       Text="受注番号"
+                       VerticalOptions="Center"></Label>
+            </Grid>
+
+            <!-- リスト部分 -->
+            <ScrollView x:Name="ScrollView"
+                    Orientation="Vertical"
+                    VerticalOptions="FillAndExpand"
+                    HorizontalOptions="FillAndExpand"
+                    VerticalScrollBarVisibility="Always">
+                <StackLayout Orientation="Vertical"
+                         Spacing="0">
+                    <c:DataGridControl ItemsSource="{Binding Items}"
+                                   VerticalOptions="FillAndExpand">
+                        <c:DataGridControl.ItemTemplate>
+                            <DataTemplate>
+                                <c:ScanInspectionItemView BindingContext="{Binding}" />
+                            </DataTemplate>
+                        </c:DataGridControl.ItemTemplate>
+                    </c:DataGridControl>
+                </StackLayout>
+            </ScrollView>
+        </StackLayout>
+    </Frame>
+</ContentView>
+    

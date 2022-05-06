@@ -1,0 +1,233 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ContentView xmlns="http://xamarin.com/schemas/2014/forms" 
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:c="clr-namespace:GoDaMobile.Controls"
+             x:Class="GoDaMobile.Controls.EditDriversStandScrollView">
+    <ContentView.Resources>
+        <ResourceDictionary Source="../ColorsResourceDictionary.xaml" />
+    </ContentView.Resources>
+    <Frame BackgroundColor="{StaticResource TextColor}"
+           CornerRadius="0"
+           Padding="0">
+        <StackLayout Orientation="Vertical">
+            <Grid RowSpacing="0" ColumnSpacing="0" BackgroundColor="{StaticResource LabelColor}">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="24" />
+                    <RowDefinition Height="76" />
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="6*" />
+                    <ColumnDefinition Width="6*" />
+                    <ColumnDefinition Width="6*" />
+                    <ColumnDefinition Width="7*" />
+                    <ColumnDefinition Width="6*" />
+                    <ColumnDefinition Width="7*" />
+                </Grid.ColumnDefinitions>
+
+                <!-- 1行目 -->
+                <Label Grid.Row="0" Grid.Column="0"
+                       Text="発注残"
+                       HorizontalOptions="Center"
+                       VerticalOptions="Center" />
+                <Label Grid.Row="0" Grid.Column="1"
+                       Text="在庫数"
+                       HorizontalOptions="Center"
+                       VerticalOptions="Center" />
+                <Label Grid.Row="0" Grid.Column="2"
+                       Text="可能数"
+                       HorizontalOptions="Center"
+                       VerticalOptions="Center" />
+
+                <Label Grid.Row="0" Grid.Column="3"
+                       Text="ﾁｪｯｸ"
+                       HorizontalOptions="Center"
+                       VerticalOptions="Center" />
+                <Label Grid.Row="0" Grid.Column="4"
+                       Text="受注数"
+                       HorizontalOptions="Center"
+                       VerticalOptions="Center" />
+                <Label Grid.Row="0" Grid.Column="5"
+                       Text="出荷数"
+                       FontAttributes="Bold"
+                       HorizontalOptions="Center"
+                       VerticalOptions="Center" />
+
+                <!-- リスト部分 -->
+                <ScrollView x:Name="ScrollView" Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="6"
+                    Orientation="Vertical"
+                    VerticalOptions="FillAndExpand"
+                    HorizontalOptions="FillAndExpand"
+                    VerticalScrollBarVisibility="Always">
+                    <StackLayout Orientation="Vertical"
+                             Spacing="0">
+                        <c:DataGridControl ItemsSource="{Binding Items}"
+                                       VerticalOptions="FillAndExpand">
+                            <c:DataGridControl.ItemTemplate>
+                                <DataTemplate>
+                                    <c:EditDriversStandItemView BindingContext="{Binding}" />
+                                </DataTemplate>
+                            </c:DataGridControl.ItemTemplate>
+                        </c:DataGridControl>
+                    </StackLayout>
+                </ScrollView>
+
+                <Grid Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="6" RowSpacing="0" ColumnSpacing="0"
+              BackgroundColor="White">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="50" />
+                        <RowDefinition Height="50" />
+                        <RowDefinition Height="1" />
+                        <RowDefinition Height="50" />
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="8*" />
+                        <ColumnDefinition Width="8*" />
+                        <ColumnDefinition Width="15*"/>
+                        <ColumnDefinition Width="6*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <!-- 1行目 -->
+                    <Grid Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="4">
+                        <Grid RowSpacing="0" ColumnSpacing="0"
+              BackgroundColor="White">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="50" />
+                                <RowDefinition Height="50"/>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="6*" />
+                                <ColumnDefinition Width="5*" />
+                                <ColumnDefinition Width="5*" />
+                                <ColumnDefinition Width="8*" />
+                                <ColumnDefinition Width="5*" />
+                                <ColumnDefinition Width="8*" />
+                                <ColumnDefinition Width="1*" />
+                            </Grid.ColumnDefinitions>
+
+                            <Button Text="修正" Grid.Row="0" Grid.Column="0" 
+                     FontAttributes="Bold" FontSize="Small" BackgroundColor="{Binding BackgroundColorA}"
+                     Padding="0,0,0,0" Margin="2,12,2,7"
+                     Command="{Binding ClearAB}"                     
+                     />
+
+                            <Button Text="得C" Grid.Row="0" Grid.Column="1"
+                    FontAttributes="Bold"
+                    FontSize="Small"
+                    BackgroundColor="Pink"
+                    IsEnabled="False"
+                    Command="{Binding ClearA}"
+                    Padding="0,0,0,0"
+                    Margin="2,12,2,7" />
+
+                            <Button Text="ALLC" Grid.Row="0" Grid.Column="2"
+                    FontAttributes="Bold"
+                    FontSize="Small"
+                    BackgroundColor="Pink"      
+                                 IsEnabled="False"
+                    Command="{Binding ClearB}"
+                    Padding="0,0,0,0"
+                    Margin="2,12,2,7" />
+
+                            <Button Text="確定" Grid.Row="0" Grid.Column="3"
+                    FontAttributes="Bold"
+                    FontSize="Small"                                
+                    BackgroundColor="LightSalmon"
+                    IsEnabled="False"
+                    Command="{Binding RegisterCommand}"
+                    Padding="0,0,0,0"
+                    Margin="0,0,0,0" />
+
+                            <Label Text="No" Grid.Row="0" Grid.Column="4"
+                    FontAttributes="None"
+                    FontSize="Small"
+                    HorizontalTextAlignment="Center"
+                    VerticalTextAlignment="Center"
+                    BackgroundColor="Orange"
+                    IsEnabled="False"
+                    Padding="0,0,0,0"
+                    Margin="2,12,2,7" />
+
+
+                            <Frame Grid.Row="0" Grid.Column="5"
+               BorderColor="{StaticResource EntryBorderColor}"
+               CornerRadius="0"
+               Padding="0"
+                                   Margin="2,17,2,8">
+                                <c:DataGridEntry x:Name="DisplayNoEntry"
+                             Text="{Binding DisplayNoCode, Mode=TwoWay}"
+                             ReturnCommand="{Binding DisplayCodeReturnCommand}"             
+                             HorizontalOptions="FillAndExpand"
+                             VerticalOptions="CenterAndExpand"
+                             FontSize="Default">
+                                </c:DataGridEntry>
+                            </Frame>
+                        </Grid>
+                    </Grid>
+
+
+                    <Button Text="戻る" Grid.Row="1" Grid.Column="0"
+                    FontAttributes="Bold"
+                    WidthRequest="70"
+                    HorizontalOptions="Center"                     
+                    FontSize="Small"
+                    BackgroundColor="Pink"  
+                    Command="{Binding PrevCommand}"
+                    Padding="0,0,0,0"
+                    Margin="2,15,2,10" />
+
+                    <Button Text="次へ" Grid.Row="1" Grid.Column="1"
+                    FontAttributes="Bold"
+                    FontSize="Small"
+                    BackgroundColor="Pink"
+                    IsEnabled="False"
+                    Command="{Binding NextCommand}"
+                    Padding="0,0,0,0"
+                    Margin="2,15,2,10" />
+
+                    <Label Grid.Row="1" Grid.Column="2"
+                       Text="{Binding PageCurrentByOverAll}"                       
+                       HorizontalOptions="Center"
+                       VerticalOptions="Center" />
+
+                    <Button Grid.Row="1" Grid.Column="3"
+                InputTransparent="False"
+                Text="2日目"
+                FontSize="Small"               
+                Margin="1,1,1,1" Padding="0"
+                BackgroundColor="{Binding BackgroundColor2Day}"
+                Command="{Binding Day2Command}"
+                VerticalOptions="CenterAndExpand"
+                HorizontalOptions="CenterAndExpand" />
+
+                    <Frame Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="3"
+                       HorizontalOptions="FillAndExpand"
+                       BackgroundColor="Black"
+                       CornerRadius="0"
+                       Padding="0"/>
+                    <Frame Grid.Row="3" Grid.Column="0"
+                       HorizontalOptions="FillAndExpand"
+                       BackgroundColor="{StaticResource LabelColor}"
+                       CornerRadius="0"
+                       Padding="0">
+                        <Label Text="次の棚番"
+                           TextColor="{StaticResource TextColor}"
+                           VerticalOptions="CenterAndExpand"
+                           HorizontalOptions="CenterAndExpand">
+                        </Label>
+                    </Frame>
+                    <Label Grid.Row="3" Grid.Column="1"
+                       Text="{Binding NextLocationNumber}"
+                       FontSize="Large"
+                       HorizontalOptions="Start"
+                       VerticalOptions="Center" />
+
+                    <Label Grid.Row="3" Grid.Column="2" Grid.ColumnSpan="2"
+                       Text="{Binding NextProductName}"                       
+                       HorizontalOptions="StartAndExpand"
+                       VerticalOptions="StartAndExpand" />
+                </Grid>
+            </Grid>
+        </StackLayout>
+    </Frame>
+</ContentView>
+    

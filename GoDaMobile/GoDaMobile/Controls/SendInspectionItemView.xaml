@@ -1,0 +1,302 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ContentView xmlns="http://xamarin.com/schemas/2014/forms" 
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:b="clr-namespace:GoDaMobile.Behaviors"
+             xmlns:c="clr-namespace:GoDaMobile.Controls"
+             xmlns:vm="clr-namespace:GoDaMobile.ViewModel"
+             xmlns:converter="clr-namespace:GoDaMobile.Converters"
+             x:Class="GoDaMobile.Controls.SendInspectionItemView">
+
+    <!-- テスト用 -->
+    <!--<ContentView.BindingContext>
+        <vm:SendPageItemViewModel />
+    </ContentView.BindingContext>-->
+    
+    <ContentView.Resources>
+        <ResourceDictionary Source="../ColorsResourceDictionary.xaml" />
+    </ContentView.Resources>
+
+    <c:GestureGrid RowSpacing="0" ColumnSpacing="0" x:Name="GustureGridData"
+                   InputTransparent="False"
+                   CascadeInputTransparent="True"
+                   Margin="0"
+                   IsEnabled="{Binding IsReadOnly, Converter={converter:InverseBoolConverter}}"
+                   Tapped="{Binding ItemTappedCommand}"
+                   SwipeLeft="{Binding ItemSwipeLeftCommand}"
+                   SwipeRight="{Binding ItemSwipeRightCommand}"
+                   BackgroundColor="{Binding BackgroundColor}">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="20" />
+            <RowDefinition Height="20" />
+            <RowDefinition Height="20" />
+            <RowDefinition Height="20" />
+            <RowDefinition Height="20" />
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="2.2*" />
+            <ColumnDefinition Width="3*" />
+            <ColumnDefinition Width="1*" />
+            <ColumnDefinition Width="1*" />
+            <ColumnDefinition Width="1*" />
+            <ColumnDefinition Width="1*" />
+            <ColumnDefinition Width="1*" />
+        </Grid.ColumnDefinitions>
+
+        <Label Grid.Row="0" Grid.Column="1"
+               InputTransparent="True"
+               VerticalOptions="EndAndExpand"
+               HorizontalOptions="EndAndExpand"   
+               TextColor="Red"
+               Text="{Binding StaffStr}" />
+
+        <!-- 1行目 ○、▲、●、△ -->
+        <Label Grid.Row="0" Grid.Column="4"
+               InputTransparent="True"
+               VerticalOptions="Center"
+               HorizontalOptions="Center"
+               FontSize="Medium"
+               Text="{Binding Sign}" />
+
+
+        <!-- 受注番号 -->
+        <c:OrderNoLabel Grid.Row="1" Grid.Column="0" Grid.RowSpan="2"
+                        OrderNo="{Binding ReceiveOrderNo}"
+                        LineNo="{Binding ReceiveOrderLineNo}"
+                        InputTransparent="True"
+                        VerticalOptions="Start"
+                        HorizontalOptions="Start" >
+        </c:OrderNoLabel>
+
+        <!-- オペレータコード, 発注種別, 得意先名 -->
+        <Label Grid.Row="1" Grid.Column="1" Grid.RowSpan="2"
+               InputTransparent="True"
+               LineBreakMode="CharacterWrap"
+               VerticalOptions="Start"
+               HorizontalOptions="StartAndExpand">
+            <Label.FormattedText>
+                <FormattedString>
+                    <Span Text="{Binding OperatorCode}" TextColor="Red" FontAttributes="Bold" />
+                    <Span Text="{Binding PurchaseTypeName}" TextColor="Red" FontAttributes="Bold" />
+                    <Span Text=" " />
+                    <Span Text="{Binding OperatorName}" TextColor="{StaticResource TextColor}" />
+                </FormattedString>
+            </Label.FormattedText>
+        </Label>
+
+        <!-- 発注残ラベル -->
+        <Label Grid.Row="1" Grid.Column="2"
+               InputTransparent="True"
+               VerticalOptions="Center"
+               HorizontalOptions="Center"
+               Text="発残" />
+
+        <!-- 検数ラベル -->
+        <Label Grid.Row="1" Grid.Column="3"
+               InputTransparent="True"
+               VerticalOptions="Center"
+               HorizontalOptions="Center"
+               Text="検数" />
+
+        <!-- 仕数ラベル -->
+        <Label Grid.Row="1" Grid.Column="4"
+               InputTransparent="True"
+               VerticalOptions="Center"
+               HorizontalOptions="Center"
+               Text="仕数" />
+
+        <!-- 受残ラベル -->
+        <Label Grid.Row="1" Grid.Column="5"
+               InputTransparent="True"
+               VerticalOptions="Center"
+               HorizontalOptions="Center"
+               Text="受残" />
+
+        <!-- 売数加算ボタン -->
+        <Button Grid.Row="1" Grid.Column="6"
+                InputTransparent="False"
+                Text="＋"
+                IsEnabled="{Binding IsReadOnly, Converter={converter:InverseBoolConverter}}"
+                Command="{Binding CountUpCommand}"               
+                Margin="0" Padding="0"
+                BackgroundColor="{StaticResource ButtonColor}"
+                VerticalOptions="CenterAndExpand"
+                HorizontalOptions="CenterAndExpand" />
+
+        <!-- 2行目 -->
+
+        <!-- 得意先名 -->
+        <Label Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="2"
+               FontSize="Medium"
+               Text="{Binding CustomerName}"
+               InputTransparent="True"
+               VerticalOptions="Center"
+               HorizontalOptions="StartAndExpand" >
+        </Label>
+
+        <!-- 発注残 -->
+        <Frame Grid.Row="2" Grid.Column="2" Grid.RowSpan="2"
+               InputTransparent="True"
+               BackgroundColor="{StaticResource EntryBackgroundColor}"
+               BorderColor="{StaticResource EntryBorderColor}"
+               Padding="0">
+
+            <Label Text="{Binding NumberOfOrderRemaining}"
+                   FontAttributes="Bold"
+                   FontSize="Default"
+                   TextColor="{StaticResource TextColor}"
+                   VerticalOptions="Center"
+                   HorizontalOptions="Center" />
+
+        </Frame>
+
+        <!-- 検数 -->
+        <Frame Grid.Row="2" Grid.Column="3" Grid.RowSpan="2"
+               InputTransparent="True"
+               BackgroundColor="{StaticResource EntryBackgroundColor}"
+               BorderColor="{StaticResource EntryBorderColor}"
+               Padding="0">
+
+            <Label Text="{Binding NumberOfInspection}"
+                   FontAttributes="Bold"
+                   FontSize="Default"
+                   TextColor="{StaticResource TextColor}"
+                   VerticalOptions="Center"
+                   HorizontalOptions="Center" />
+
+        </Frame>
+
+        <!-- 仕数 -->
+        <Frame Grid.Row="2" Grid.Column="4" Grid.RowSpan="2"
+               InputTransparent="True"
+               BackgroundColor="{Binding PurchaseBackgroundColor}"
+               BorderColor="{StaticResource EntryBorderColor}"
+               Padding="0">
+
+            <Label Text="{Binding NumberOfPurchase}"
+                   FontAttributes="Bold"
+                   FontSize="Default"
+                   TextColor="{StaticResource TextColor}"
+                   VerticalOptions="Center"
+                   HorizontalOptions="Center" />
+
+        </Frame>
+
+        <!-- 受残数 -->
+        <Frame Grid.Row="2" Grid.Column="5" Grid.RowSpan="2"
+               InputTransparent="True"
+               BackgroundColor="{StaticResource EntryBackgroundColor}"
+               BorderColor="{StaticResource EntryBorderColor}"
+               Padding="0">
+
+            <Label Text="{Binding NumberOfRemaining}"
+                   x:Name="NumofRemain"
+                   FontAttributes="Bold"
+                   FontSize="Default"
+                   TextColor="{StaticResource TextColor}"
+                   VerticalOptions="Center"
+                   HorizontalOptions="Center" />
+        </Frame>
+
+        <!-- 売数 -->
+        <Frame Grid.Row="2" Grid.Column="6" Grid.RowSpan="2"
+               InputTransparent="True"
+               CornerRadius="0"
+               BorderColor="{Binding NumberOfSoldBorderColor}"
+               BackgroundColor="{Binding NumberOfSoldBackgroundColor}"
+               Padding="0">
+
+            <c:DataGridEntry Text="{Binding NumberOfSold, Mode=TwoWay}"
+                             Keyboard="Numeric"
+                             x:Name="NumofSold"
+                             FontAttributes="Bold"
+                             FontSize="Large"
+                             TextColor="{Binding NumberOfSoldTextColor}"
+                             IsReadOnly="{Binding IsReadOnly}"                            
+                             VerticalOptions="Center"
+                             HorizontalOptions="FillAndExpand"
+                             HorizontalTextAlignment="End">
+
+                <c:DataGridEntry.Behaviors>
+                    <b:EventTriggerBehavior EventName="TextChanged">
+                        <b:InvokeCommandAction Command="{Binding NumberOfSoldChangedCommand}" />
+                    </b:EventTriggerBehavior>
+                </c:DataGridEntry.Behaviors>
+
+            </c:DataGridEntry>
+
+        </Frame>
+
+
+
+        <!-- 3行目 -->
+
+        <!-- 得意先コード -->
+        <Label Grid.Row="3" Grid.Column="0"
+               FontSize="Medium"
+               Text="{Binding CustomerCode}"
+               InputTransparent="True"
+               VerticalOptions="Center"
+               HorizontalOptions="StartAndExpand">
+        </Label>
+
+        <Label Grid.Row="3" Grid.Column="1" Grid.ColumnSpan="2"
+               FontSize="14"              
+               Text="{Binding Note}"
+               TextColor="White" FontAttributes="Bold"
+               InputTransparent="True"
+               VerticalOptions="Center"
+               HorizontalOptions="StartAndExpand" >
+        </Label>
+        <!-- 4行目 -->
+
+        <!-- 発注No -->
+        <c:OrderNoLabel Grid.Row="4" Grid.Column="0"
+                        OrderNo="{Binding PurchaseOrderNo}"
+                        LineNo="{Binding PurchaseOrderLineNo}"
+                        InputTransparent="True"
+                        VerticalOptions="End"
+                        HorizontalOptions="Start"
+                        TextColor="{StaticResource TextColor}" >
+        </c:OrderNoLabel>
+
+        <!-- 仕入先名 -->
+        <Label Grid.Row="4" Grid.Column="1"
+               Text="{Binding PurchaseName}"
+               InputTransparent="True"
+               LineBreakMode="CharacterWrap"
+               VerticalOptions="End"
+               HorizontalOptions="Start" >
+        </Label>
+
+
+        <!-- 受注数 -->
+        <Label Grid.Row="4" Grid.Column="5"
+               InputTransparent="True"
+               VerticalOptions="Center"
+               HorizontalOptions="Center">
+            <Label.FormattedText>
+                <FormattedString>
+                    <Span Text="(" />
+                    <Span Text="{Binding NumberOfReceived}" />
+                    <Span Text=")" />
+                </FormattedString>
+            </Label.FormattedText>
+        </Label>
+
+
+        <!-- 売数減算ボタン -->
+        <Button Grid.Row="4" Grid.Column="6"
+                InputTransparent="False"
+                Text="－"
+                Margin="0" Padding="0"
+                IsEnabled="{Binding IsReadOnly, Converter={converter:InverseBoolConverter}}"
+                Command="{Binding CountDownCommand}"
+                BackgroundColor="{StaticResource ButtonColor}"
+                VerticalOptions="CenterAndExpand"
+                HorizontalOptions="CenterAndExpand" />
+
+
+    </c:GestureGrid>
+
+</ContentView>

@@ -1,0 +1,85 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ContentView xmlns="http://xamarin.com/schemas/2014/forms" 
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:c="clr-namespace:GoDaMobile.Controls"
+             x:Class="GoDaMobile.Controls.SendInspectionScrollView">
+
+    <ContentView.Resources>
+        <ResourceDictionary Source="../ColorsResourceDictionary.xaml" />
+    </ContentView.Resources>
+
+    <StackLayout Orientation="Vertical">
+
+        <Grid RowSpacing="0" ColumnSpacing="0"
+              BackgroundColor="{StaticResource LabelColor}">
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="1*" />
+                <ColumnDefinition Width="1.5*" />
+                <ColumnDefinition Width="2*" />
+                <ColumnDefinition Width="1*" />
+                <ColumnDefinition Width="1*" />
+            </Grid.ColumnDefinitions>
+
+            <!-- 1行目 -->
+            <Label Grid.Row="0" Grid.Column="0"
+                   Text="受注No"
+                   VerticalOptions="Center" />
+
+            <Label Grid.Row="0" Grid.Column="2"
+                   Text="担当"
+                   VerticalOptions="Center" />
+
+            <!-- 2行目 -->
+            <Label Grid.Row="1" Grid.Column="0"
+                   Text="発注No"
+                   VerticalOptions="Center" />
+
+            <Label Grid.Row="1" Grid.Column="2"
+                   Text="仕入先名"
+                   VerticalOptions="Center" />
+
+            <Label Grid.Row="1" Grid.Column="3"
+                   Text="(受数)"
+                   VerticalOptions="Center" />
+
+            <Label Grid.Row="1" Grid.Column="4"
+                   Text="売数"
+                   VerticalOptions="Center"
+                   HorizontalOptions="Center" />
+
+        </Grid>
+
+        <ScrollView x:Name="ScrollView"
+                    Orientation="Vertical"
+                    VerticalOptions="FillAndExpand"
+                    HorizontalOptions="FillAndExpand"
+                    VerticalScrollBarVisibility="Always">
+
+            <StackLayout Orientation="Vertical"
+                         Spacing="0" x:Name="GridData">
+
+                <c:DataGridControl ItemsSource="{Binding Items}" x:Name="GridItems"
+                                   
+                                   VerticalOptions="FillAndExpand">
+                    <c:DataGridControl.ItemsPanel>
+                        <StackLayout />
+                    </c:DataGridControl.ItemsPanel>
+                    <c:DataGridControl.ItemTemplate>
+                        <DataTemplate>
+                            <c:SendInspectionItemView BindingContext="{Binding}" />
+                        </DataTemplate>
+                    </c:DataGridControl.ItemTemplate>
+
+                </c:DataGridControl>
+            </StackLayout>
+
+        </ScrollView>
+
+    </StackLayout>
+    
+</ContentView>

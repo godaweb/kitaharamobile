@@ -1,0 +1,258 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ContentView xmlns="http://xamarin.com/schemas/2014/forms" 
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:d="http://xamarin.com/schemas/2014/forms/design"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d"
+             xmlns:b="clr-namespace:GoDaMobile.Behaviors"
+             xmlns:c="clr-namespace:GoDaMobile.Controls"
+             xmlns:vm="clr-namespace:GoDaMobile.ViewModel"
+             xmlns:converter="clr-namespace:GoDaMobile.Converters"
+             x:Class="GoDaMobile.Controls.PickingNoSaleItemView">
+    <ContentView.Resources>
+        <ResourceDictionary Source="../ColorsResourceDictionary.xaml">
+            <Color x:Key="CheckBoxColor">#2196F3</Color>
+        </ResourceDictionary>
+    </ContentView.Resources>
+
+    <c:GestureGrid RowSpacing="0" ColumnSpacing="0" Padding="0"
+                   InputTransparent="False"
+                   CascadeInputTransparent="True"
+                   Margin="0"
+                   Tapped="{Binding ItemTappedCommand}"
+                   SwipeLeft="{Binding ItemSwipeLeftCommand}"
+                   SwipeRight="{Binding ItemSwipeRightCommand}"
+                   BackgroundColor="White">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="25" />
+            <RowDefinition Height="25" />
+            <RowDefinition Height="25" />
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="6*" />
+            <ColumnDefinition Width="6*" />
+            <ColumnDefinition Width="6*" />
+            <ColumnDefinition Width="4*" />
+            <ColumnDefinition Width="4*" />
+            <ColumnDefinition Width="5*" />
+            <ColumnDefinition Width="7*" />
+        </Grid.ColumnDefinitions>
+
+        <!-- 1行目 -->
+        <!-- 最新発注ラベル -->
+        <Grid Grid.Row="0" Grid.Column="0"
+                   BackgroundColor="{StaticResource LabelColor}"
+                   Padding="1">
+            <Label Text="最新発注"
+                   FontSize="Micro"
+                   IsVisible="false"
+                   VerticalOptions="Center"
+                   HorizontalOptions="Center" />
+        </Grid>
+
+        <!-- 現在庫ラベル  指示書-->
+        <Grid Grid.Row="0" Grid.Column="1"
+                   BackgroundColor="{StaticResource LabelColor}"
+                   Padding="1">
+            <Label Text="指示書"                     
+                   VerticalOptions="Center"
+                   HorizontalOptions="Center" />
+        </Grid>
+
+        <!-- 最新可能ラベル-->
+        <Grid Grid.Row="0" Grid.Column="2"
+                   BackgroundColor="{StaticResource LabelColor}"
+                   Padding="1">
+            <Label Text="最新可能"
+                      IsVisible="false"
+                   FontSize="Micro"
+                   VerticalOptions="Center"
+                   HorizontalOptions="Center" />
+        </Grid>
+        <Grid Grid.Row="0" Grid.Column="3"
+                   BackgroundColor="{StaticResource LabelColor}"
+                   Padding="1">
+            <Label Text="1"
+                   FontSize="Micro"
+                   VerticalOptions="Center"
+                   HorizontalOptions="Center" />
+        </Grid>
+        <Grid Grid.Row="0" Grid.Column="4" Grid.ColumnSpan="2"
+                   BackgroundColor="{StaticResource LabelColor}"
+                   Padding="1">
+            <Label Text=""
+                   FontSize="Micro"
+                   VerticalOptions="Center"
+                   HorizontalOptions="Center" />
+        </Grid>
+        <!-- 出荷数加算ボタン -->
+        <Button Grid.Row="0" Grid.Column="6"
+                InputTransparent="False"
+                Text="＋"
+                FontSize="Large"
+                IsEnabled="{Binding IsReadOnly, Converter={converter:InverseBoolConverter}}"
+                Command="{Binding CountUpCommand}"
+                Margin="0" Padding="0"
+                BackgroundColor="{StaticResource ButtonColor}"
+                VerticalOptions="CenterAndExpand"
+                HorizontalOptions="CenterAndExpand" />
+
+        <!-- 2行目 -->
+        <!-- 発注残 -->
+        <Grid Grid.Row="1" Grid.Column="0" BackgroundColor="White">
+            <Label
+               Text="{Binding OrderedResting}"
+               FontSize="Large"
+               InputTransparent="True"
+               VerticalOptions="Center"
+               HorizontalOptions="CenterAndExpand" />
+        </Grid>
+
+        <!-- 在庫数 -->
+        <Grid Grid.Row="1" Grid.Column="1" BackgroundColor="White">
+            <Label
+               Text="{Binding StoredQty}"
+                TextColor="{Binding StoredQtyTextColor}"
+               FontSize="Large"
+               InputTransparent="True"
+               VerticalOptions="Center"
+               HorizontalOptions="CenterAndExpand" />
+        </Grid>
+
+        <!-- 可能数 -->
+        <Grid Grid.Row="1" Grid.Column="2" BackgroundColor="White">
+            <Label
+               Text="{Binding ShippableQty}"
+               FontSize="Large"
+                TextColor="{Binding ShippableQtyTextColor}"
+               InputTransparent="True"
+               VerticalOptions="Center"
+               HorizontalOptions="CenterAndExpand" />
+        </Grid>
+
+        <!-- ﾁｪｯｸ -->
+        <CheckBox Grid.Row="1" Grid.Column="3"
+               Color="{StaticResource CheckBoxColor}"
+               BackgroundColor="#ffffcc"
+               IsChecked="{Binding Checked}"
+               InputTransparent="True"
+               VerticalOptions="Center"
+               HorizontalOptions="StartAndExpand" />
+        <!-- 完了フラグ -->
+        <CheckBox Grid.Row="1" Grid.Column="4"
+              Color="Red"
+               BackgroundColor="#ffffcc"
+               IsChecked="{Binding CheckedFlag}"
+                  IsVisible="{Binding IsVisibleflag}"
+               InputTransparent="True"
+               VerticalOptions="Center"
+               HorizontalOptions="StartAndExpand" />
+
+        <!-- 受注数 -->
+        <Grid Grid.Row="1" Grid.Column="5" BackgroundColor="{Binding ProductBackgroundColor}" Padding="-1">
+            <Label
+                Text="{Binding OrderedQty}"
+                BackgroundColor="{Binding ProductBackgroundColor}"
+                TextColor="Red"
+                FontSize="Large"
+                InputTransparent="True"
+                VerticalOptions="Start"
+                HorizontalOptions="CenterAndExpand" />
+        </Grid>
+        <!-- 出荷数 -->
+        <Frame Grid.Row="1" Grid.Column="6"
+               InputTransparent="True"
+               CornerRadius="0"
+               BorderColor="{Binding ShippingQtyBorderColor}"
+               BackgroundColor="{Binding ShippingQtyBackgroundColor}"
+               Padding="0">
+            <c:DataGridEntry x:Name="ShippingQtyEntry"
+                             Text="{Binding ShippingQty, Mode=TwoWay}"
+                             Keyboard="Numeric"
+                             FontAttributes="Bold"
+                             FontSize="Large"
+                             MaxLength="4"
+                             TextColor="{Binding ShippingQtyTextColor}"
+                             IsReadOnly="{Binding IsReadOnly}"
+                             WidthRequest="150"
+                             VerticalOptions="Center"
+                             HorizontalOptions="Center"
+                             HorizontalTextAlignment="Center">
+                <c:DataGridEntry.Behaviors>
+                    <b:EventTriggerBehavior EventName="TextChanged">
+                        <!--<b:InvokeCommandAction Command="{Binding ShippingQtyChangedCommand}"
+                                               CommandParameter="{Reference ShippingQtyEntry}" />-->
+                    </b:EventTriggerBehavior>
+                </c:DataGridEntry.Behaviors>
+            </c:DataGridEntry>
+        </Frame>
+
+        <!-- 3行目 -->
+        <!-- 最新発注 LatestOrderedQty-->
+        <Grid Grid.Row="2" Grid.Column="0" BackgroundColor="White">
+            <Label 
+               Text="{Binding LatestOrderedQty}"
+               FontSize="Medium"         
+               InputTransparent="True"
+               VerticalOptions="Center"
+               HorizontalOptions="CenterAndExpand" />
+        </Grid>
+
+        <!-- 現在庫 -->
+        <Grid Grid.Row="2" Grid.Column="1" BackgroundColor="White">
+            <Label 
+               Text="{Binding StoredQtyRightNow}"
+               FontSize="Medium"
+               InputTransparent="True"
+               VerticalOptions="Center"
+               HorizontalOptions="CenterAndExpand" />
+        </Grid>
+
+        <!-- 最新可能 -->
+        <Grid Grid.Row="2" Grid.Column="2" BackgroundColor="White">
+            <Label 
+               Text="{Binding CalculatedQty}"
+                TextColor="{Binding CalculatedQtyTextColor}"
+               FontSize="Medium"
+               InputTransparent="True"
+               VerticalOptions="Center"
+               HorizontalOptions="CenterAndExpand" />
+        </Grid>
+        <!-- 3行目 -->
+        <!-- 最新発注 LatestOrderedQty-->
+        <Grid Grid.Row="2" Grid.Column="3" Grid.ColumnSpan="2" BackgroundColor="{Binding BackgroundColorSaleCodeLabel}">
+            <Label 
+               Text="{Binding SaleCodeLabel}"
+               TextColor="White"
+               FontSize="Small"
+               InputTransparent="True"
+               VerticalOptions="Center"
+               HorizontalOptions="CenterAndExpand" />
+        </Grid>
+
+        <Grid Grid.Row="2" Grid.Column="5" BackgroundColor="{Binding BackgroundColorInsLabel}">
+            <Label 
+               Text="{Binding InspectedLabel}"
+                TextColor="White"
+               FontSize="Small"
+               InputTransparent="True"
+               VerticalOptions="Center"
+               HorizontalOptions="CenterAndExpand" />
+        </Grid>
+
+        <!-- 出荷数減算ボタン -->
+        <Button Grid.Row="2" Grid.Column="6"
+                InputTransparent="False"
+                Text="ー"
+                FontSize="Medium"
+                
+                Margin="0" Padding="0"
+                IsEnabled="{Binding IsReadOnly, Converter={converter:InverseBoolConverter}}"
+                Command="{Binding CountDownCommand}"
+                BackgroundColor="{StaticResource ButtonColor}"
+                VerticalOptions="CenterAndExpand"
+                HorizontalOptions="CenterAndExpand"               
+               />
+    </c:GestureGrid>
+</ContentView>

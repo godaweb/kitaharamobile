@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<pages:PopupPage xmlns="http://xamarin.com/schemas/2014/forms"
+                 xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                 xmlns:c="clr-namespace:GoDaMobile.Controls"
+                 xmlns:b="clr-namespace:GoDaMobile.Behaviors"
+                 xmlns:vm="clr-namespace:GoDaMobile.ViewModel"
+                 xmlns:pages="clr-namespace:Rg.Plugins.Popup.Pages;assembly=Rg.Plugins.Popup"
+                 x:Class="GoDaMobile.Pages.OperatorPopupPage"
+                 x:Name="page">
+
+    <pages:PopupPage.BindingContext>
+        <vm:OperatorPopupPageViewModel Page="{x:Reference page}" />
+    </pages:PopupPage.BindingContext>
+    
+    <ContentPage.Content>
+        
+        <StackLayout VerticalOptions="Center"
+                     HorizontalOptions="Center"
+                     BackgroundColor="White"
+                     Padding="20">
+            
+            <Label Text="オペレーター番号を入力してください" />
+            <Frame BorderColor="Black"
+                   Padding="0">
+                
+                <c:DataGridEntry x:Name="OperatorCodeEntry"
+                                 Keyboard="Numeric"
+                                 FontSize="Large"
+                                 Text="{Binding OperatorCode, Mode=TwoWay}">
+                    <c:DataGridEntry.Behaviors>
+                        <b:EventTriggerBehavior EventName="TextChanged">
+                            <b:InvokeCommandAction Command="{Binding OperatorCodeTextChanged}" />
+                        </b:EventTriggerBehavior>
+                    </c:DataGridEntry.Behaviors>
+                </c:DataGridEntry>
+                
+            </Frame>
+            <Button Text="OK"
+                    Command="{Binding OkButtonTapped}"
+                    CommandParameter="{x:Reference OperatorCodeEntry}"/>
+
+        </StackLayout>
+        
+    </ContentPage.Content>
+</pages:PopupPage>

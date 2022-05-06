@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:c="clr-namespace:GoDaMobile.Controls"
+             xmlns:b="clr-namespace:GoDaMobile.Behaviors"
+             xmlns:vm="clr-namespace:GoDaMobile.ViewModel"
+             x:Class="GoDaMobile.Pages.PickingNoSaleReg"
+              x:Name="Page"
+             Title="ピッキング専用/売上登録なし">
+    <ContentPage.BindingContext>
+        <vm:PickingPageViewModel Page="{Reference Page}" />
+    </ContentPage.BindingContext>
+    <ContentPage.Behaviors>
+        <b:EventTriggerBehavior EventName="Appearing">
+            <b:InvokeCommandAction Command="{Binding AppearingCommand}" />
+        </b:EventTriggerBehavior>
+        <b:EventTriggerBehavior EventName="Disappearing">
+            <b:InvokeCommandAction Command="{Binding DisappearingCommand}" />
+        </b:EventTriggerBehavior>
+    </ContentPage.Behaviors>
+    <ContentPage.ToolbarItems>
+        <ToolbarItem Text="{Binding Settings.Operator.Name}"
+                     Command="{Binding ChangeOperatorCommand}" />
+        <ToolbarItem Text="設定"
+                     Order="Secondary"
+                     Command="{Binding OpenSettingCommand}" />
+        <ToolbarItem Text="終了"
+                     Order="Secondary"
+                     Command="{Binding ExitCommand}" />
+        <ToolbarItem Text="バージョン情報"
+                     Order="Secondary"
+                     Command="{Binding OpenVersionCommand}" />
+    </ContentPage.ToolbarItems>
+    <StackLayout Spacing="0">
+        <c:PickingNoSaleDetailView x:Name="Detail"
+                                 BindingContext="{Binding}" />
+        <c:PickingNoSaleScrollView x:Name="Details"
+                                    BindingContext="{Binding}"
+                                    Margin="0" />
+    </StackLayout>
+</ContentPage>

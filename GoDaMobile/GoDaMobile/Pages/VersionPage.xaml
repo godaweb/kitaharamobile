@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:GoDaMobile.ViewModel"
+             x:Class="GoDaMobile.Pages.VersionPage">
+
+    <ContentPage.BindingContext>
+        <vm:VersionPageViewModel />
+    </ContentPage.BindingContext>
+    
+    <ContentPage.Content>
+        <StackLayout>
+
+            <Label VerticalOptions="CenterAndExpand" 
+                   HorizontalOptions="CenterAndExpand">
+
+                <Label.FormattedText>
+                    <FormattedString>
+                        <Span Text="パッケージ名" FontAttributes="Bold" TextColor="Black" />
+                        <Span Text="：" />
+                        <Span Text="{Binding PackageName}" />
+                    </FormattedString>
+                </Label.FormattedText>
+
+            </Label>
+
+            <Label VerticalOptions="CenterAndExpand" 
+                   HorizontalOptions="CenterAndExpand">
+
+                <Label.FormattedText>
+                    <FormattedString>
+                        <Span Text="バージョン名" FontAttributes="Bold" TextColor="Black" />
+                        <Span Text="：" />
+                        <Span Text="{Binding VersionName}" />
+                    </FormattedString>
+                </Label.FormattedText>
+
+            </Label>
+
+            <Label VerticalOptions="CenterAndExpand" 
+                   HorizontalOptions="CenterAndExpand">
+
+                <Label.FormattedText>
+                    <FormattedString>
+                        <Span Text="バージョンコード" FontAttributes="Bold" TextColor="Black" />
+                        <Span Text="：" />
+                        <Span Text="{Binding VersionCode}" />
+                    </FormattedString>
+                </Label.FormattedText>
+
+            </Label>
+
+            <Label VerticalOptions="CenterAndExpand" 
+                   HorizontalOptions="CenterAndExpand">
+
+                <Label.FormattedText>
+                    <FormattedString>
+                        <Span Text="アセンブリバージョン" FontAttributes="Bold" TextColor="Black" />
+                        <Span Text="：" />
+                        <Span Text="{Binding AssemblyVersion}" />
+                    </FormattedString>
+                </Label.FormattedText>
+
+            </Label>
+
+
+            <Label VerticalOptions="CenterAndExpand" 
+                   HorizontalOptions="CenterAndExpand">
+
+                <Label.FormattedText>
+                    <FormattedString>
+                        <Span Text="更新日時" FontAttributes="Bold" TextColor="Black" />
+                        <Span Text="：" />
+                        <Span Text="{Binding BuildTime}" />
+                    </FormattedString>
+                </Label.FormattedText>
+
+            </Label>
+
+        </StackLayout>
+    </ContentPage.Content>
+</ContentPage>

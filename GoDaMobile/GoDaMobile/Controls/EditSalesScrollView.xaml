@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ContentView xmlns="http://xamarin.com/schemas/2014/forms" 
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:c="clr-namespace:GoDaMobile.Controls"
+             x:Class="GoDaMobile.Controls.EditSalesScrollView">
+    <ContentView.Resources>
+        <ResourceDictionary Source="../ColorsResourceDictionary.xaml" />
+    </ContentView.Resources>
+    <Frame BackgroundColor="{StaticResource TextColor}"
+           CornerRadius="0"
+           Padding="0,1,0,1">
+        <StackLayout Orientation="Vertical">
+            <Grid RowSpacing="0" ColumnSpacing="0"
+              BackgroundColor="{StaticResource LabelColor}">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="24" />
+                    <RowDefinition Height="24" />
+                    <RowDefinition Height="24" />
+                    <RowDefinition Height="24" />
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="7*" />
+                    <ColumnDefinition Width="7*" />
+                    <ColumnDefinition Width="7*" />
+                    <ColumnDefinition Width="8*" />
+                    <ColumnDefinition Width="5*" />
+                </Grid.ColumnDefinitions>
+
+                <!-- 1行目 -->
+                <Label Grid.Row="0" Grid.Column="0"
+                   Text="受注No"
+                   VerticalOptions="Center" />
+                <Label Grid.Row="0" Grid.Column="1"
+                   Text="担当"
+                   VerticalOptions="Center" />
+
+                <!-- 2行目 -->
+                <Label Grid.Row="1" Grid.Column="0"
+                   Text="得意先CD"
+                   VerticalOptions="Center" />
+                <Label Grid.Row="1" Grid.Column="1"
+                   Text="得意先名"
+                   VerticalOptions="Center" />
+
+                <!-- 3行目 -->
+                <Label Grid.Row="2" Grid.Column="0"
+                   Text="メーカー名"
+                   VerticalOptions="Center" />
+                <Label Grid.Row="2" Grid.Column="1"
+                   Text="品名"
+                   VerticalOptions="Center"/>
+
+                <!-- 4行目 -->
+                <Label Grid.Row="3" Grid.Column="0"
+                   Text="発注No"
+                   VerticalOptions="Center" />
+                <Label Grid.Row="3" Grid.Column="1"
+                   Text="仕入先名"
+                   VerticalOptions="Center" />
+                <Label Grid.Row="3" Grid.Column="2"
+                   Text="JANCD"
+                   VerticalOptions="Center" />
+                <Label Grid.Row="3" Grid.Column="3"
+                   Text="スキャン日付"
+                   VerticalOptions="Center" />
+                <Label Grid.Row="3" Grid.Column="4"
+                   Text="検品数"
+                   VerticalOptions="Center"
+                   HorizontalOptions="Center" />
+            </Grid>
+
+            <!-- リスト部分 -->
+            <ScrollView x:Name="ScrollView"
+                    Orientation="Vertical"
+                    VerticalOptions="FillAndExpand"
+                    HorizontalOptions="FillAndExpand"
+                    VerticalScrollBarVisibility="Always">
+            <StackLayout Orientation="Vertical"
+                         Spacing="0">
+                <c:DataGridControl ItemsSource="{Binding Items}"
+                                   VerticalOptions="FillAndExpand">
+                    <c:DataGridControl.ItemTemplate>
+                        <DataTemplate>
+                            <c:EditInspectionItemView BindingContext="{Binding}" />
+                        </DataTemplate>
+                    </c:DataGridControl.ItemTemplate>
+                </c:DataGridControl>
+            </StackLayout>
+        </ScrollView>
+        </StackLayout>
+    </Frame>
+</ContentView>
+    

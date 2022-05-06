@@ -1,0 +1,136 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ContentView xmlns="http://xamarin.com/schemas/2014/forms" 
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:c="clr-namespace:GoDaMobile.Controls"
+             xmlns:b="clr-namespace:GoDaMobile.Behaviors"
+             x:Class="GoDaMobile.Controls.ShippingConfirmScrollView">
+    <ContentView.Resources>
+        <ResourceDictionary Source="../ColorsResourceDictionary.xaml" />
+    </ContentView.Resources>
+    <StackLayout Orientation="Vertical">
+        <Grid RowSpacing="0" ColumnSpacing="0"
+              BackgroundColor="{StaticResource LabelColor}">
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="30" />
+                <RowDefinition Height="120" />
+                <RowDefinition Height="50" />
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="3*" />
+                <ColumnDefinition Width="3*" />
+                <ColumnDefinition Width="3*" />
+                <ColumnDefinition Width="3*" />
+                <ColumnDefinition Width="3*" />
+                <ColumnDefinition Width="3*" />
+            </Grid.ColumnDefinitions>
+
+            <!-- 1行目 -->
+            <Label Grid.Row="0" Grid.Column="0"
+                   Text="可能数"
+                   VerticalOptions="Center" />
+
+            <Label Grid.Row="0" Grid.Column="1"
+                   Text="発残"
+                   VerticalOptions="Center" />
+
+            <!-- 検数-->
+            <Label Grid.Row="0" Grid.Column="2"
+                   Text="{Binding Count}" 
+                   VerticalOptions="Center" />
+
+            <Label Grid.Row="0" Grid.Column="3"
+                   Text="仕入数"
+                   VerticalOptions="Center" />
+
+            <Label Grid.Row="0" Grid.Column="4"
+                   Text="受注数"
+                   VerticalOptions="Center" />
+
+            <Label Grid.Row="0" Grid.Column="5"
+                   Text="出荷数"
+                   VerticalOptions="Center"
+                   HorizontalOptions="Center" />
+
+            <ScrollView x:Name="ScrollView" Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="6"
+                    Orientation="Vertical"
+                    VerticalOptions="FillAndExpand"
+                    HorizontalOptions="FillAndExpand"
+                    BackgroundColor="{StaticResource LabelColor}"
+                    VerticalScrollBarVisibility="Always">
+                <StackLayout Orientation="Vertical"
+                             Spacing="0">
+                    <c:DataGridControl ItemsSource="{Binding Items}"
+                                       VerticalOptions="FillAndExpand">
+                        <c:DataGridControl.ItemTemplate>
+                            <DataTemplate>
+                                <c:ShipingConfirmItemView BindingContext="{Binding}" />
+                            </DataTemplate>
+                        </c:DataGridControl.ItemTemplate>
+                    </c:DataGridControl>
+                </StackLayout>
+            </ScrollView>
+            <Button Grid.Row="2" Grid.Column="0"
+                BackgroundColor="{Binding ButtonColor}"
+                Padding="0"
+                Margin="2"
+                TextColor="{StaticResource TextColor}"
+                Text="次へ"
+                Command="{Binding NextCommand}" />
+            <Button Grid.Row="2" Grid.Column="1"
+                BackgroundColor="{Binding ButtonColor}"
+                Padding="0"
+                Margin="2"
+                TextColor="{StaticResource TextColor}"
+                Text="クリア"
+                Command="{Binding ClearCommand}" />
+            <Grid Grid.Row="2" Grid.Column="2" Grid.ColumnSpan="2">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="20" />
+                    <RowDefinition Height="25" />
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="9*" />
+                </Grid.ColumnDefinitions>
+                <Label Grid.Row="0" Grid.Column="0" 
+                    Text="前日受注残"
+                   TextColor="{StaticResource TextColor}"
+                   FontSize="Small"
+                   VerticalOptions="Center"
+                   HorizontalOptions="Center"/>
+                <Frame Grid.Row="1" Grid.Column="0" 
+               InputTransparent="True"
+               BackgroundColor="{StaticResource EntryBackgroundColor}"
+               BorderColor="{StaticResource EntryBorderColor}"
+               Padding="0">
+                    <Label 
+                    Text="{Binding OrderLogDayBefore}"
+                   TextColor="{StaticResource TextColor}"
+                   FontSize="Small"
+                   VerticalOptions="Center"
+                   HorizontalOptions="Center"/>
+                </Frame>
+            </Grid>
+            <Label Grid.Row="2" Grid.Column="4"  Text="{Binding NumberOrder}"
+                   Padding="0"
+                   FontAttributes="Bold"
+                   FontSize="Small"
+                   TextColor="{StaticResource TextColor}"
+                   VerticalOptions="Start"
+                   HorizontalOptions="Center"/>
+
+            <Frame Grid.Row="2" Grid.Column="5" 
+               InputTransparent="True"
+               BackgroundColor="{StaticResource EntryBackgroundColor}"
+               BorderColor="{StaticResource EntryBorderColor}"
+               Padding="0">
+                <Label Text="{Binding Remark}"
+                   FontAttributes="Bold"
+                   FontSize="Large"
+                   TextColor="{StaticResource TextColor}"
+                   VerticalOptions="Center"
+                   HorizontalOptions="Center" />
+            </Frame>
+        </Grid>
+    </StackLayout>
+</ContentView>

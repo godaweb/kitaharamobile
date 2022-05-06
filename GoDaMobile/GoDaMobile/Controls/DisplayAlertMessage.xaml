@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+
+    <pages:PopupPage xmlns="http://xamarin.com/schemas/2014/forms"
+                 xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                 xmlns:c="clr-namespace:GoDaMobile.Controls"
+                 xmlns:b="clr-namespace:GoDaMobile.Behaviors"
+                 xmlns:vm="clr-namespace:GoDaMobile.ViewModel"
+                 xmlns:pages="clr-namespace:Rg.Plugins.Popup.Pages;assembly=Rg.Plugins.Popup"
+                 x:Class="GoDaMobile.Controls.DisplayAlertMessage"
+                 x:Name="page">
+    <pages:PopupPage.BindingContext>
+        <vm:DisplayAlertViewModel Page="{x:Reference page}" />
+    </pages:PopupPage.BindingContext>
+
+    <ContentPage.Content>
+
+        <StackLayout VerticalOptions="Center"
+                     HorizontalOptions="Center"
+                     BackgroundColor="Pink"
+                     HeightRequest="180"
+                     WidthRequest="250"
+                     Padding="10">
+            <Label Text=""
+                   TextColor="Black"                   
+                   VerticalOptions="StartAndExpand"
+                   HorizontalOptions="StartAndExpand">
+            </Label>
+            <Label Text="受注数以上出荷できません！！"
+                   TextColor="Red"
+                   FontSize="15"
+                   VerticalOptions="StartAndExpand"
+                   HorizontalOptions="StartAndExpand">
+            </Label>
+            <Button Text="OK"
+                    Command="{Binding OkButtonTapped}"
+                    BackgroundColor="Pink"
+                    TextColor="Red"
+                    FontSize="15"
+                    VerticalOptions="EndAndExpand"
+                    HorizontalOptions="EndAndExpand" />
+            <Label></Label>
+
+        </StackLayout>
+
+    </ContentPage.Content>
+</pages:PopupPage>
