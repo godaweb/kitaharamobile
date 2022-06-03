@@ -211,6 +211,7 @@
                            HorizontalOptions="CenterAndExpand">
                         </Label>
                     </Frame>
+                    
                     <Frame Grid.Row="3" Grid.Column="3" Grid.ColumnSpan="2"
                        HorizontalOptions="FillAndExpand"
                        BackgroundColor="{Binding BackgroundColorSaleCodeLabel}" 
