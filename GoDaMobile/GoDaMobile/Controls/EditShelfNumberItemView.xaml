@@ -239,7 +239,7 @@
                VerticalOptions="Center"
                HorizontalOptions="CenterAndExpand" />
         </Grid>
-        <Grid Grid.Row="2" Grid.Column="5"  BackgroundColor="{Binding BackgroundColorInsLabel}">
+        <!-- <Grid Grid.Row="2" Grid.Column="5"  BackgroundColor="{Binding BackgroundColorInsLabel}">
             <Label 
                Text="{Binding SaleCodeLabel}"
                 TextColor="White"
@@ -247,7 +247,7 @@
                InputTransparent="True"
                VerticalOptions="Center"
                HorizontalOptions="CenterAndExpand" />
-        </Grid>
+        </Grid>-->
 
 
         <!-- 出荷数減算ボタン -->

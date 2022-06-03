@@ -57,7 +57,8 @@ namespace GoDaMobile.ViewModel
         public string AnswerName { get; set; }
         public string DisplayCode { get; set; }
         public string StaffCode { get; set; }
-        //  public bool RCheckdata { get; set; } // 20210227
+        public string SaleCodeLabel { get; set; } // 20220510
+
     }
 
     public class EditShelfNumberPageViewModel : PageViewModel<ShelfNumerSaleInspectionPage>
@@ -176,7 +177,7 @@ namespace GoDaMobile.ViewModel
 
         private string displaycode;
         private string staffcode;
-
+        private string salecodelabel; // 20220510
 
         /// <summary>
         /// 特定の背景色
@@ -190,7 +191,7 @@ namespace GoDaMobile.ViewModel
         public Color backcolorforProcessNumber = Color.White; //20201210
         public Color backgroundColorInspe = Color.Pink; //20220315
         public Color backgroundColorDollar = Color.Pink; // 20220317
-
+      
         public EditShelfNumberPageViewModel parent;
 
         public Color BackgroundColor
@@ -404,6 +405,26 @@ namespace GoDaMobile.ViewModel
             set
             {
                 answername = value;
+                OnPropertyChanged();
+            }
+        }
+        //20220510
+        public string SaleCodeLabel
+        {
+            get => salecodelabel;
+            set
+            {
+                salecodelabel = value;
+                OnPropertyChanged();
+            }
+        }
+        private Color SaleCodeLabelColor = Color.White; 
+        public Color BackgroundColorSaleCodeLabel 
+        {
+            get => SaleCodeLabelColor;
+            set
+            {
+                SaleCodeLabelColor = value;
                 OnPropertyChanged();
             }
         }
@@ -1786,8 +1807,9 @@ namespace GoDaMobile.ViewModel
                         ShippingQtyBackgroundColor = localShippingQty > 0 ? Color.Pink : Color.White,
                         ShippingQtyTextColor = localShippingQty > 0 ? Color.Red : Color.Black,
                         StoredQtyTextColor = storeqty < 0 ? Color.Red : Color.Black ,// 20201221
-                        SaleCodeLabel = (string)rowCache["売上区分コード"] == "4" ? "直送です !" : "", //20211207
-                        BackgroundColorSaleCodeLabel = (string)rowCache["売上区分コード"] == "4" ? Color.Red : Color.White // 20211207
+                        
+                       // SaleCodeLabel = (string)rowCache["売上区分コード"] == "4" ? "直送です !" : "", //20211207
+                       // BackgroundColorSaleCodeLabel = (string)rowCache["売上区分コード"] == "4" ? Color.Red : Color.White // 20211207
                     };
 
                     items.Clear();
@@ -1986,6 +2008,7 @@ namespace GoDaMobile.ViewModel
             OrderedId = "";
             DisplayNoCode = "";
             AnswerName = "";
+            SaleCodeLabel = ""; // 20220510
             CheckedData = false; // added by TTW 20200219
             NextLocationNumber = ""; // 20201109
             NextProductName = "";
@@ -3261,8 +3284,8 @@ namespace GoDaMobile.ViewModel
                         ShippingQtyBackgroundColor = localShippingQty > 0 ? Color.Pink : Color.White,
                         ShippingQtyTextColor = localShippingQty > 0 ? Color.Red : Color.Black,
                         StoredQtyTextColor = storeqty < 0 ? Color.Red : Color.Black, // 20201221
-                        SaleCodeLabel = (string)rowCache["売上区分コード"] == "4" ? "直送です !" : "", //20211207
-                        BackgroundColorSaleCodeLabel = (string)rowCache["売上区分コード"] == "4" ? Color.Red : Color.White // 20211207
+                        //SaleCodeLabel = (string)rowCache["売上区分コード"] == "4" ? "直送です !" : "", //20211207
+                        //BackgroundColorSaleCodeLabel = (string)rowCache["売上区分コード"] == "4" ? Color.Red : Color.White // 20211207
                     };
                     items.Clear();
                     items.Add(item);
@@ -3356,8 +3379,8 @@ namespace GoDaMobile.ViewModel
                     ShippingQtyBackgroundColor = localShippingQty > 0 ? Color.Pink : Color.White,
                     ShippingQtyTextColor = localShippingQty > 0 ? Color.Red : Color.Black,
                     StoredQtyTextColor = storeqty < 0 ? Color.Red : Color.Black,// 20201221
-                    SaleCodeLabel = (string)rowCache["売上区分コード"] == "4" ? "直送です !" : "", //20211207
-                    BackgroundColorSaleCodeLabel = (string)rowCache["売上区分コード"] == "4" ? Color.Red : Color.White // 20211207
+                    //SaleCodeLabel = (string)rowCache["売上区分コード"] == "4" ? "直送です !" : "", //20211207
+                    //BackgroundColorSaleCodeLabel = (string)rowCache["売上区分コード"] == "4" ? Color.Red : Color.White // 20211207
                
                         
                     };
@@ -3393,6 +3416,8 @@ namespace GoDaMobile.ViewModel
             //else
             //    AnswerName = "";
             AnswerName = row["回答名"].ToString(); //20220318
+            SaleCodeLabel = row["売上区分コード"].ToString() == "4" ? "直送" : ""; // 20220510
+            BackgroundColorSaleCodeLabel = row["売上区分コード"].ToString() == "4" ? Color.Red : Color.White; // 20220510
             ShippingQty_Count = 0;//20200612
             ShippingQty_Count_R = 0;
             ProcessNumber = row["処理番号"].ToString(); // 20201211

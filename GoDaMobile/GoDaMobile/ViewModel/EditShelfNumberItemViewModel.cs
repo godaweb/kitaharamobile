@@ -77,7 +77,7 @@ namespace GoDaMobile.ViewModel
         ///     Tドラスタ指示書データ連番を取得または設定します。
         /// </summary>
         public int RowId { get; set; }
-        public string SaleCodeLabel { get; set; }  //20211207
+     //   public string SaleCodeLabel { get; set; }  //20211207
 
         /// <summary>
         ///     発注残を取得または設定します。
@@ -277,16 +277,16 @@ namespace GoDaMobile.ViewModel
             }
         }
 
-        private Color SaleCodeLabelColor = Color.White; // 20211207
-        public Color BackgroundColorSaleCodeLabel // 20211207
-        {
-            get => SaleCodeLabelColor;
-            set
-            {
-                SaleCodeLabelColor = value;
-                OnPropertyChanged();
-            }
-        }
+        //private Color SaleCodeLabelColor = Color.White; // 20211207
+        //public Color BackgroundColorSaleCodeLabel // 20211207
+        //{
+        //    get => SaleCodeLabelColor;
+        //    set
+        //    {
+        //        SaleCodeLabelColor = value;
+        //        OnPropertyChanged();
+        //    }
+        //}
 
         public Color StoredQtyTextColor // 20201221
         {
