@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "6B1WQAFZ2Fov3lxq307iCC6KBMMs40ShSfdakofjGTN1dfP02av89VjPNu/ZKPN5zwSD25kt2AtB/tpW+BBzEQ==",
+  "dgSpecHash": "EvHoq3fjp1ORFJZHVg8bHprqOvqC50NHm6rLdqy9q+j4GahxDKCFkKlCjQmidzqilgacO3vryiuOZaI+PVvH+A==",
   "success": true,
   "projectFilePath": "C:\\Project Files\\XamarinProject\\goda-mobile-master_V8\\GoDaMobile\\GoDaMobile\\GoDaMobile.csproj",
   "expectedPackageFiles": [
@@ -12,6 +12,7 @@
     "C:\\Users\\Administrator\\.nuget\\packages\\microsoft.netcore.targets\\1.1.0\\microsoft.netcore.targets.1.1.0.nupkg.sha512",
     "C:\\Users\\Administrator\\.nuget\\packages\\microsoft.win32.registry\\4.7.0\\microsoft.win32.registry.4.7.0.nupkg.sha512",
     "C:\\Users\\Administrator\\.nuget\\packages\\netstandard.library\\2.0.3\\netstandard.library.2.0.3.nupkg.sha512",
+    "C:\\Users\\Administrator\\.nuget\\packages\\newtonsoft.json\\12.0.2\\newtonsoft.json.12.0.2.nupkg.sha512",
     "C:\\Users\\Administrator\\.nuget\\packages\\rg.plugins.popup\\1.2.0.223\\rg.plugins.popup.1.2.0.223.nupkg.sha512",
     "C:\\Users\\Administrator\\.nuget\\packages\\runtime.native.system.data.sqlclient.sni\\4.7.0\\runtime.native.system.data.sqlclient.sni.4.7.0.nupkg.sha512",
     "C:\\Users\\Administrator\\.nuget\\packages\\runtime.win-arm64.runtime.native.system.data.sqlclient.sni\\4.4.0\\runtime.win-arm64.runtime.native.system.data.sqlclient.sni.4.4.0.nupkg.sha512",
