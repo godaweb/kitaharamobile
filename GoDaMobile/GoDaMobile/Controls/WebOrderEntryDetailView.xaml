@@ -1,0 +1,490 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ContentView xmlns="http://xamarin.com/schemas/2014/forms" 
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:c="clr-namespace:GoDaMobile.Controls"
+             xmlns:b="clr-namespace:GoDaMobile.Behaviors"
+             x:Name="Page"
+             x:Class="GoDaMobile.Controls.WebOrderEntryDetailView">
+    <ContentView.Resources>
+        <ResourceDictionary>
+            <Color x:Key="LabelColor">#00FFFF</Color>
+            <Color x:Key="RowColor">#87CEFA</Color>
+            <Color x:Key="ButtonColor">#FFC000</Color>
+        </ResourceDictionary>
+    </ContentView.Resources>
+
+    <Grid x:Name="MainGrid"
+          RowSpacing="0" ColumnSpacing="0"
+          Margin="0" Padding="0"
+          VerticalOptions="FillAndExpand"
+          HorizontalOptions="Start">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="30" />
+            <RowDefinition Height="30" />
+            <RowDefinition Height="30" />
+            <RowDefinition Height="30" />
+            <RowDefinition Height="30" />
+            <RowDefinition Height="30" />
+            <RowDefinition Height="30" />
+            <RowDefinition Height="30" />
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="4*" />
+            <ColumnDefinition Width="2*" />
+            <ColumnDefinition Width="3*" />
+            <ColumnDefinition Width="3*" />
+            <ColumnDefinition Width="3*" />
+            <ColumnDefinition Width="3*" />
+            <ColumnDefinition Width="4*" />
+        </Grid.ColumnDefinitions>
+
+        <!--  確定 -->
+        <Button Grid.Row="0" Grid.Column="6" 
+                    BackgroundColor="{StaticResource ButtonColor}"
+                    Padding="0"
+                    Margin="2"
+                    TextColor="Black"
+                    Text="CLOSE"
+                    Command="{Binding EndTappedCommand}" />
+        <!-- JAN -->
+        <Frame Grid.Row="0" Grid.Column="0"
+                   BackgroundColor="#00FFFF"
+                   CornerRadius="0"
+                   Padding="0">
+
+            <Label Text="バーコード"
+                       TextColor="Black"
+                       HorizontalOptions="Start"
+                       VerticalOptions="Center">
+
+                <Label.GestureRecognizers>
+                    <TapGestureRecognizer NumberOfTapsRequired="1"
+                                              Command="{Binding JanCodeLabelTappedCommand}"
+                                              CommandParameter="{x:Reference JANEntry}"/>
+                </Label.GestureRecognizers>
+
+            </Label>
+
+        </Frame>
+        <!-- JANコード -->
+        <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="5"
+                   BorderColor="Black"
+                   CornerRadius="0"
+                   Padding="0">
+
+            <c:DataGridJanEntry
+                    x:Name="JANEntry"
+                    ReturnCommand="{Binding JanCodeReturnCommand}"
+                    ReturnCommandParameter="{Reference JANEntry}"
+                    Text="{Binding JAN, Mode=TwoWay}"
+                    Keyboard="Numeric"
+                    MaxLength="15"
+                    HorizontalOptions="FillAndExpand"
+                    VerticalOptions="CenterAndExpand"
+                    FontSize="20"
+                    FontAttributes="Bold">
+
+                <c:DataGridJanEntry.Behaviors>
+                    <b:EventTriggerBehavior EventName="TextChanged">
+                        <b:InvokeCommandAction Command="{Binding JanChanged}"
+                                                   CommandParameter="{Reference JANEntry}"/>
+                    </b:EventTriggerBehavior>
+                </c:DataGridJanEntry.Behaviors>
+
+            </c:DataGridJanEntry>
+
+        </Frame>
+
+
+        <!-- 商品名 -->
+        <Frame Grid.Row="1" Grid.Column="0"
+                   BackgroundColor="{StaticResource LabelColor}"
+                   CornerRadius="0"
+                   Padding="0">
+
+            <Label Text="商品名"
+                       TextColor="Black"
+                       VerticalOptions="Center"
+                       HorizontalOptions="Start" />
+
+        </Frame>
+        <!-- 商品名 -->
+        <Frame Grid.Row="1" Grid.Column="1" Grid.ColumnSpan="5"
+                   CornerRadius="0"
+                   Padding="2">
+
+            <Label Text="{Binding ProductName}"
+                       TextColor="Black"
+                   FontSize="Medium"
+                       VerticalOptions="Center" />
+
+        </Frame>
+        <!--  進む -->
+        <Button Grid.Row="1" Grid.Column="6" 
+                    BackgroundColor="{StaticResource ButtonColor}"
+                    Padding="0"
+                    Margin="2"
+                    TextColor="Black"
+                    Text="進む"
+                    IsEnabled="{Binding Nextbtn}"
+                    Command="{Binding NextCommand}" />
+
+        <!-- MC -->
+        <Frame Grid.Row="2" Grid.Column="0"
+                   BackgroundColor="{StaticResource LabelColor}"
+                   CornerRadius="0"
+                   Padding="0">
+
+            <Label Text="MC"
+                       TextColor="Black"
+                       VerticalOptions="Center"
+                       HorizontalOptions="Start" />
+
+        </Frame>
+        <Frame Grid.Row="2" Grid.Column="1" Grid.ColumnSpan="2"
+                   CornerRadius="0"
+                   Padding="2">
+
+            <Label Text="{Binding MC}"
+                   FontSize="Medium"
+                       TextColor="Black"
+                       VerticalOptions="Center" />
+
+        </Frame>
+        <!--担当 -->
+        <Grid Grid.Row="2" Grid.Column="3" Grid.ColumnSpan="3" ColumnSpacing="0" Margin="0" Grid.RowSpan="2" BackgroundColor="White">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="30" />
+            </Grid.RowDefinitions>
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="4*" />
+                <ColumnDefinition Width="4*" />
+            </Grid.ColumnDefinitions>
+            <Frame Grid.Row="0" Grid.Column="0"
+                   BackgroundColor="#00FFFF"
+                   CornerRadius="0"
+                   Padding="0">
+
+                <Label Text="担当"
+                       TextColor="Black"
+                       HorizontalOptions="Center"
+                       VerticalOptions="Center">
+
+                    <Label.GestureRecognizers>
+                        <TapGestureRecognizer NumberOfTapsRequired="1"
+                                              Command="{Binding StaffCodeTappedCommand}"
+                                              CommandParameter="{x:Reference StaffEntry}"/>
+                    </Label.GestureRecognizers>
+
+                </Label>
+
+            </Frame>
+            <Frame Grid.Row="0" Grid.Column="1" 
+                   BorderColor="Black"
+                   CornerRadius="0"
+                   Padding="0">
+
+                <c:DataGridEntry
+                    x:Name="StaffEntry"
+                    ReturnCommand="{Binding StaffCodeReturnCommand}"
+                    ReturnCommandParameter="{Reference StaffEntry}"
+                    Text="{Binding StaffCD, Mode=TwoWay}"
+                    Keyboard="Numeric"
+                    MaxLength="15"
+                    HorizontalOptions="FillAndExpand"
+                    VerticalOptions="CenterAndExpand"
+                    FontSize="20"
+                    FontAttributes="Bold">
+
+                    <c:DataGridEntry.Behaviors>
+                        <b:EventTriggerBehavior EventName="TextChanged">
+                            <b:InvokeCommandAction Command="{Binding StaffChanged}"
+                                                   CommandParameter="{Reference StaffEntry}"/>
+                        </b:EventTriggerBehavior>
+                    </c:DataGridEntry.Behaviors>
+                </c:DataGridEntry>
+            </Frame>
+        </Grid>
+        <!--  戻り -->
+        <Button Grid.Row="2" Grid.Column="6" 
+                    BackgroundColor="{StaticResource ButtonColor}"
+                    Padding="0"
+                    Margin="2"
+                    TextColor="Black"
+                    Text="戻り"
+                    IsEnabled="{Binding Backbtn}"
+                    Command="{Binding BackCommand}" />
+
+        <!-- 得意先 -->
+        <Frame Grid.Row="3" Grid.Column="0"
+                   BackgroundColor="#00FFFF"
+                   CornerRadius="0"
+                   Padding="0">
+
+            <Label Text="得意先"
+                       TextColor="Black"
+                       HorizontalOptions="Start"
+                       VerticalOptions="Center">
+
+                <Label.GestureRecognizers>
+                    <TapGestureRecognizer NumberOfTapsRequired="1"
+                                              Command="{Binding CustomerLabelTappedCommand}"
+                                              CommandParameter="{x:Reference CustomerEntry}"/>
+                </Label.GestureRecognizers>
+
+            </Label>
+
+        </Frame>
+        <Frame Grid.Row="3" Grid.Column="1" Grid.ColumnSpan="2"
+                   BorderColor="Black"
+                   CornerRadius="0"
+                   Padding="0">
+
+            <c:DataGridCustomerCodeEntry
+                    x:Name="CustomerEntry"
+                    ReturnCommand="{Binding CustomerCodeReturnCommand}"
+                    ReturnCommandParameter="{Reference CustomerEntry}"
+                    Text="{Binding CustomerCD, Mode=TwoWay}"
+                    Keyboard="Numeric"
+                    MaxLength="10"
+                    HorizontalOptions="FillAndExpand"
+                    VerticalOptions="CenterAndExpand"
+                    FontSize="20"
+                    FontAttributes="Bold">
+
+                <c:DataGridCustomerCodeEntry.Behaviors>
+                    <b:EventTriggerBehavior EventName="TextChanged">
+                        <b:InvokeCommandAction Command="{Binding CustomerChanged}"
+                                                   CommandParameter="{Reference CustomerEntry}"/>
+                    </b:EventTriggerBehavior>
+                </c:DataGridCustomerCodeEntry.Behaviors>
+
+            </c:DataGridCustomerCodeEntry>
+
+        </Frame>
+        <Frame Grid.Row="3" Grid.Column="3" Grid.ColumnSpan="3"
+                   BorderColor="Black"
+                   CornerRadius="0"
+                   Padding="0">
+
+            <c:DataGridEntry
+                    x:Name="CustomerNameEntry"
+                    ReturnCommand="{Binding StaffCodeReturnCommand}"
+                    ReturnCommandParameter="{Reference CustomerNameEntry}"
+                    Text="{Binding CustomerName, Mode=TwoWay}"
+                    HorizontalOptions="FillAndExpand"
+                    VerticalOptions="CenterAndExpand"
+                    FontSize="15"
+                    FontAttributes="Bold">
+                <c:DataGridEntry.Behaviors>
+                    <b:EventTriggerBehavior EventName="TextChanged">
+                        <b:InvokeCommandAction Command="{Binding CustomerNameChanged}"
+                                                   CommandParameter="{Reference CustomerNameEntry}"/>
+                    </b:EventTriggerBehavior>
+                </c:DataGridEntry.Behaviors>
+            </c:DataGridEntry>
+        </Frame>
+        <!--クリア-->
+        <Button Grid.Row="3" Grid.Column="6"
+                    BackgroundColor="Red"
+                    Padding="0"
+                    Margin="2"
+                    TextColor="White"
+                    Text="クリア"
+                    Command="{Binding ClearCommand}" />
+
+        <!--  確定 -->
+        <Button Grid.Row="4" Grid.Column="6" Grid.RowSpan="2"
+                    BackgroundColor="LightPink"
+                    Padding="0"
+                    Margin="2"
+                    TextColor="Black"
+                    Text="確定"
+                    Command="{Binding SaveTappedCommand}" />
+        <!-- 備考 -->
+        <Frame Grid.Row="4" Grid.Column="0"
+                   BackgroundColor="#00FFFF"
+                   CornerRadius="0"
+                   Padding="0">
+            <Label Text="備考"
+                       TextColor="Black"
+                       HorizontalOptions="Start"
+                       VerticalOptions="Center">
+                <Label.GestureRecognizers>
+                    <TapGestureRecognizer NumberOfTapsRequired="1"
+                                              Command="{Binding RemarkLabelTappedCommand}"
+                                              CommandParameter="{x:Reference RemarkEntry}"/>
+                </Label.GestureRecognizers>
+            </Label>
+        </Frame>
+
+        <!-- 出荷日指示待ち -->
+        <Frame Grid.Row="4" Grid.Column="1" Grid.ColumnSpan="5"
+                   BorderColor="Black"
+                   CornerRadius="0"
+                   Padding="0">
+
+            <c:DataGridEntry
+                    x:Name="RemarkEntry"
+                    ReturnCommand="{Binding JanCodeReturnCommand}"
+                    ReturnCommandParameter="{Reference RemarkEntry}"
+                    Text="{Binding Remark, Mode=TwoWay}"
+                    HorizontalOptions="FillAndExpand"
+                    VerticalOptions="CenterAndExpand"
+                    FontSize="20"
+                    FontAttributes="Bold">
+
+                <c:DataGridEntry.Behaviors>
+                    <b:EventTriggerBehavior EventName="TextChanged">
+                        <b:InvokeCommandAction Command="{Binding RemarkChanged}"
+                                                   CommandParameter="{Reference RemarkEntry}"/>
+                    </b:EventTriggerBehavior>
+                </c:DataGridEntry.Behaviors>
+
+            </c:DataGridEntry>
+
+        </Frame>
+        <!--回答名-->
+        <Frame Grid.Row="5" Grid.Column="0"
+                   BackgroundColor="#00FFFF"
+                   CornerRadius="0"
+                   Padding="0">
+            <Label Text="回答名"
+                       TextColor="Black"
+                       HorizontalOptions="Start"
+                       VerticalOptions="Center">
+                <Label.GestureRecognizers>
+                    <TapGestureRecognizer NumberOfTapsRequired="1"
+                                              Command="{Binding RemarkLabelTappedCommand}"
+                                              CommandParameter="{x:Reference RemarkEntry}"/>
+                </Label.GestureRecognizers>
+            </Label>
+        </Frame>
+        <!-- 出荷日指示待ち -->
+        <Frame Grid.Row="5" Grid.Column="1" Grid.ColumnSpan="5"
+                   BorderColor="Black"
+                   CornerRadius="0"
+                   Padding="0">
+
+            <c:DataGridEntry
+                    x:Name="AnswerNameEntry"
+                    ReturnCommand="{Binding AnswerNameReturnCommand}"
+                    ReturnCommandParameter="{Reference AnswerNameEntry}"
+                    Text="{Binding AnswerName, Mode=TwoWay}"
+                    HorizontalOptions="FillAndExpand"
+                    VerticalOptions="CenterAndExpand"
+                    FontSize="Medium"
+                    FontAttributes="Bold">
+
+                <c:DataGridEntry.Behaviors>
+                    <b:EventTriggerBehavior EventName="TextChanged">
+                        <b:InvokeCommandAction Command="{Binding AnswerNameChanged}"
+                                                   CommandParameter="{Reference AnswerNameEntry}"/>
+                    </b:EventTriggerBehavior>
+                </c:DataGridEntry.Behaviors>
+
+            </c:DataGridEntry>
+
+        </Frame>
+        <Grid Grid.Row="6" Grid.Column="0" Grid.ColumnSpan="7" ColumnSpacing="0" Margin="0" Grid.RowSpan="2" BackgroundColor="White">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="30" />
+                <RowDefinition Height="30" />
+            </Grid.RowDefinitions>
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="4*" />
+                <ColumnDefinition Width="4*" />
+                <ColumnDefinition Width="4*" />
+                <ColumnDefinition Width="4*" />
+                <ColumnDefinition Width="4*" />
+                <ColumnDefinition Width="4*" />
+            </Grid.ColumnDefinitions>
+
+            <!--Labels-->
+            <Frame Grid.Row="0" Grid.Column="0"  CornerRadius="0" Padding="0" BackgroundColor="#00FFFF">
+                <Label Text="受注数" 
+                       VerticalOptions="Center"
+                       HorizontalOptions="FillAndExpand" />
+            </Frame>
+            <Frame Grid.Row="0" Grid.Column="1"  CornerRadius="0" Padding="0" BackgroundColor="#00FFFF">
+                <Label Text="受注残" 
+                       VerticalOptions="Center"
+                       HorizontalOptions="FillAndExpand" />
+            </Frame>
+            <Frame Grid.Row="0" Grid.Column="2"  CornerRadius="0" Padding="0" BackgroundColor="#00FFFF">
+                <Label Text="可能数" 
+                       VerticalOptions="Center"
+                       HorizontalOptions="FillAndExpand" />
+            </Frame>
+            <Frame Grid.Row="0" Grid.Column="3"  CornerRadius="0" Padding="0" BackgroundColor="#00FFFF">
+                <Label Text="在庫数" 
+                       VerticalOptions="Center"
+                       HorizontalOptions="FillAndExpand" />
+            </Frame>
+            <Frame Grid.Row="0" Grid.Column="4" CornerRadius="0" Padding="0" BackgroundColor="#00FFFF">
+                <Label Text="発注残" 
+                       VerticalOptions="Center"
+                       HorizontalOptions="FillAndExpand" />
+            </Frame>
+            <Frame Grid.Row="0" Grid.Column="5" CornerRadius="0" Padding="0" BackgroundColor="#00FFFF">
+                <Label Text="棚番"
+                       VerticalOptions="Center"
+                       HorizontalOptions="FillAndExpand" />
+            </Frame>
+
+            <!-- Items -->
+
+            <Frame Grid.Row="1" Grid.Column="0" 
+                   BorderColor="Black"
+                   CornerRadius="0"
+                   Padding="0">
+                <c:DataGridEntry
+                    x:Name="OrderReceivedEntry"
+                    ReturnCommand="{Binding OrderReceivedReturnCommand}"
+                    ReturnCommandParameter="{Reference OrderReceivedEntry}"
+                    Text="{Binding OrderReceived, Mode=TwoWay}"
+                    Keyboard="Numeric"
+                    VerticalOptions="Center"
+                    HorizontalOptions="FillAndExpand"
+                    HorizontalTextAlignment="End"
+                    FontSize="20"
+                    MaxLength="10"
+                    FontAttributes="Bold">
+                    <c:DataGridEntry.Behaviors>
+                        <b:EventTriggerBehavior EventName="TextChanged">
+                            <b:InvokeCommandAction Command="{Binding OrderReceivedChanged}"
+                                                   CommandParameter="{Reference OrderReceivedEntry}"/>
+                        </b:EventTriggerBehavior>
+                    </c:DataGridEntry.Behaviors>
+                </c:DataGridEntry>
+            </Frame>
+            <Label Text="{Binding BackOrder}"  Grid.Row="1" Grid.Column="1"
+                       WidthRequest="20"
+                       FontSize="Medium"
+                       VerticalOptions="Center"
+                       HorizontalOptions="Center" />
+            <Label Text="{Binding PossibleNumber}"  Grid.Row="1" Grid.Column="2" 
+                        VerticalOptions="Center"
+                        FontSize="Medium"
+                        HorizontalOptions="Center" />
+            <Label Text="{Binding StockQuantity}"  Grid.Row="1" Grid.Column="3"
+                        VerticalOptions="Center"
+                        FontSize="Medium"
+                        HorizontalOptions="Center" />
+            <Label Text="{Binding OrderBacklog}"  Grid.Row="1" Grid.Column="4"
+                        VerticalOptions="Center"
+                        FontSize="Medium"
+                        HorizontalOptions="Center" />
+            <Label Text="{Binding ShelfNumber}"  Grid.Row="1" Grid.Column="5"
+                        VerticalOptions="Center"
+                        FontSize="Medium"
+                        HorizontalOptions="StartAndExpand" />
+
+        </Grid>
+
+    </Grid>
+</ContentView>

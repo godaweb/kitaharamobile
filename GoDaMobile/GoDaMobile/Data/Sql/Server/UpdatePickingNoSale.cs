@@ -88,12 +88,13 @@ namespace GoDaMobile.Data.Sql.Server
             string staffcd = conditions.StaffCode1 != "" && conditions.StaffCode1 != null ? " T受注ファイル.担当者コード in ('" + conditions.StaffCode1 + "'" : "";
             staffcd += conditions.StaffCode2 != "" && conditions.StaffCode2 != null ? ",'" + conditions.StaffCode2 + "'" : "";
             staffcd += conditions.StaffCode3 != "" && conditions.StaffCode3 != null ? ",'" + conditions.StaffCode3 + "'" : "";
+            staffcd += conditions.StaffCode4 != "" && conditions.StaffCode4 != null ? ",'" + conditions.StaffCode4 + "'" : ""; // 20220726
             staffcd += staffcd != "" ? ") and " : "";
             cond += staffcd != "" ? staffcd : "";
 
             cond += conditions.LocationNumber != "" && conditions.LocationNumber != null ? " T受注ファイル.棚番 ='" + conditions.LocationNumber + "'  and " : ""; //20211004
-            string str = "";
-            str = @" delete from TempT売上集荷検品データ where OP='" + OPcode + @"'
+            string str = ""; //delete from TempT売上集荷検品データ where OP='" + OPcode + @"'
+            str = @" 
  Insert into TempT売上集荷検品データ
  SELECT 
   ROW_NUMBER() OVER( Order by (case when isnumeric(left(C.棚番,1)) = 1 
@@ -156,6 +157,23 @@ T受注ファイル.メーカーコード ,T受注ファイル.商品コード,T
             {
                 return true;
             }
+        }
+
+        public static string CheckDatainTemp(this ISqlServerConnection connection, string staff1, string staff2, string staff3, string staff4, string orderdate, string op)
+        {
+            string res = "";
+            orderdate = DateTime.Now.ToString("yyyy/MM/dd");
+            string str = @" select * from TempT売上集荷検品データ
+left join Tオペレーターマスタ on TempT売上集荷検品データ.OP = Tオペレーターマスタ.オペレーターコード  
+where OP='"+op+@"' 
+and TempT売上集荷検品データ.担当者コード in ('"+staff1+"','"+staff2+"','"+staff3+"','"+staff4+@"')
+";  //and TempT売上集荷検品データ.受注日 ='"+ orderdate + "'
+            using (var tb = connection.ExecuteQuery(str))
+                if (tb.Rows.Count != 0)
+                {
+                    res = tb.Rows[0]["オペレーター名"].ToString();
+                }
+            return res;
         }
     }
 }

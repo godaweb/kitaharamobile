@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+              xmlns:c="clr-namespace:GoDaMobile.Controls"
+              xmlns:b="clr-namespace:GoDaMobile.Behaviors"
+              xmlns:vm="clr-namespace:GoDaMobile.ViewModel"
+              x:Name="Page"
+             x:Class="GoDaMobile.Pages.WebOrderEntryPage"
+              Title="WEB受注入力">
+    <ContentPage.BindingContext>
+        <vm:WebOrderEntryPageViewModel Page="{Reference Page}" />
+    </ContentPage.BindingContext>
+    <ContentPage.Behaviors>
+        <b:EventTriggerBehavior EventName="Appearing">
+            <b:InvokeCommandAction Command="{Binding AppearingCommand}" />
+        </b:EventTriggerBehavior>
+        <b:EventTriggerBehavior EventName="Disappearing">
+            <b:InvokeCommandAction Command="{Binding DisappearingCommand}" />
+        </b:EventTriggerBehavior>
+    </ContentPage.Behaviors>
+
+    <ContentPage.ToolbarItems>
+        <ToolbarItem Text="{Binding Settings.Operator.Name}" Command="{Binding ChangeOperator}" />
+        <ToolbarItem Order="Secondary" Text="設定" Icon="cog.png" Command="{Binding OpenSettingCommand}" />
+        <ToolbarItem Order="Secondary" Text="終了" Command="{Binding Exit}" />
+        <ToolbarItem Order="Secondary" Text="WEB受注入力" Command="{Binding OpenVersionCommand}" />
+    </ContentPage.ToolbarItems>
+
+    <ContentPage.Resources>
+        <ResourceDictionary>
+            <Color x:Key="LabelColor">#00FFFF</Color>
+            <Color x:Key="RowColor">#87CEFA</Color>
+            <Color x:Key="ButtonColor">#FFC000</Color>
+        </ResourceDictionary>
+    </ContentPage.Resources>
+
+    <StackLayout Spacing="0">
+        <c:WebOrderEntryDetailView x:Name="Detail" BindingContext="{Binding}"/>
+        <c:WebOrderEntryScrollView x:Name="Details"  BindingContext="{Binding}" />
+    </StackLayout>
+</ContentPage>

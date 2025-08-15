@@ -127,5 +127,1390 @@ namespace GoDaMobile.Data.Sql.Server
             return res;
         }
 
+        public static DataRow[] SearchProductInquiryDataold(this ISqlServerConnection connection, string productcode, string customercode, string staffcode)
+        {            
+            string today = DateTime.Parse(DateTime.Now.ToString()).ToString("yyyy/MM/dd");
+            string lastdate = DateTime.Parse(today).AddYears(-1).ToString("yyyy/MM/dd");
+            customercode = String.IsNullOrEmpty(customercode) ? "" : "0010" + customercode;//20220728
+            string wh = String.IsNullOrEmpty(customercode) ? "" : " and A.得意先コード = '" + customercode + "' ";
+            wh += String.IsNullOrEmpty(staffcode) ? "" : " and A.担当者コード='" + staffcode + "' ";
+            string wh1 = String.IsNullOrEmpty(customercode) ? "" : " and A.得意先コード = '" + customercode + "' ";
+            wh1 += String.IsNullOrEmpty(staffcode) ? "" : " and A.仕入担当者コード='" + staffcode + "' ";
+            string sql = @"SELECT
+  cast(W_商品別受注出荷照会.受注日 as date) as 受注日,
+  W_商品別受注出荷照会.受注連番,
+  W_商品別受注出荷照会.商品コード,
+  W_商品別受注出荷照会.得意先コード,
+  W_商品別受注出荷照会.略名,
+  W_商品別受注出荷照会.受注番号,
+  W_商品別受注出荷照会.受注行番号,
+ -- CASE WHEN W_商品別受注出荷照会＿出荷.売上伝票番号 IS NULL THEN W_商品別受注出荷照会.明細摘要 ELSE W_商品別受注出荷照会＿出荷.明細摘要 END AS 摘要,
+  W_商品別受注出荷照会.受注数,
+  W_商品別受注出荷照会.受注残,
+  W_商品別受注出荷照会.発注数,
+  W_商品別受注出荷照会.売上累計数,
+  W_商品別受注出荷照会.仕入累計数,
+  W_商品別受注出荷照会.回答納期,
+  W_商品別受注出荷照会.回答名,
+ -- W_商品別受注出荷照会＿出荷.売上日,
+  W_商品別受注出荷照会＿出荷.売上伝票番号,
+  W_商品別受注出荷照会＿出荷.数量,
+  W_商品別受注出荷照会.発注番号,
+  W_商品別受注出荷照会.売上区分コード,
+  W_商品別受注出荷照会.仕入合計,
+  W_商品別受注出荷照会.担当者コード,
+  W_商品別受注出荷照会.発注区分  
+ 
+FROM
+(
+(
+SELECT  TOP 200
+  A.受注連番, 
+  A.商品コード,
+  A.受注日,
+  A.得意先コード,
+  C.略名,
+  RTRIM(LTRIM(STR(A.受注番号)))+'-'+RTRIM(LTRIM(STR(A.受注行番号))) AS 受注番号,
+ -- A.受注番号 as Test,--ttw
+  A.受注行番号,
+  A.明細摘要,
+  MAX(A.受注数)-MAX(A.売上累計数) AS 受注残,
+  MAX(A.受注数) AS 受注数,
+  MAX(A.売上累計数) AS 売上累計数,
+  MAX(B.発注数) AS 発注数,
+  MAX(B.仕入累計数) AS 仕入累計数,
+  A.回答納期,A.回答名,
+  A.発注番号,
+  A.売上区分コード,
+  SUM(D.数量) AS 仕入合計,
+  A.担当者コード AS 担当者コード,
+  CASE WHEN A.発注番号 = 0 THEN '' ELSE 'E' END AS 発注区分
+FROM T受注ファイル AS A 
+LEFT JOIN T発注ファイル AS B 
+ON A.受注行番号 = B.発注行番号 
+AND A.受注番号 = B.受注番号 
+LEFT JOIN T仕入明細ファイル AS D 
+ON B.発注行番号 = D.発注行番号 
+AND B.発注番号 = D.発注番号 
+LEFT JOIN T得意先マスタ AS C 
+ON A.得意先コード = C.得意先コード 
+WHERE A.商品コード='" + productcode + @"' " + wh + "  and A.受注日>='" + lastdate + "' and A.受注日<='" + today + @"' 
+GROUP BY
+  A.受注日,
+  A.得意先コード,
+  C.略名,
+  A.受注番号,
+  A.商品コード,
+  A.受注行番号,
+  A.受注連番,
+  A.明細摘要,
+  A.売上区分コード,
+  A.回答納期,A.回答名,
+  A.発注番号,
+  A.担当者コード
+ORDER BY 
+  A.受注日 DESC , 
+  A.受注番号 DESC
+)
+UNION
+(
+SELECT  TOP 200 
+  A.発注連番 AS 受注連番,
+  A.商品コード,
+  A.発注日 AS 受注日,
+  '999999' AS 得意先コード,
+  MAX(C.事業所名) AS 略名,
+  null AS 受注番号,
+ -- null AS Test,--ttw
+  A.発注行番号 AS 受注行番号,
+  A.明細摘要 AS 明細摘要,
+  MAX(A.発注数)-MAX(A.仕入累計数) AS 受注残,
+  MAX(A.発注数) AS 受注数,
+  MAX(A.仕入累計数) AS 売上累計数,
+  MAX(A.発注数) AS 発注数,
+  MAX(A.仕入累計数) AS 仕入累計数,
+  A.回答納期,A.回答名,
+  A.発注番号,
+  0 AS 売上区分コード,
+  SUM(B.数量) AS 仕入合計,
+  A.仕入担当者コード AS 担当者コード,
+  'M' AS 発注区分 
+FROM T発注ファイル AS A 
+LEFT JOIN T仕入明細ファイル AS B 
+ON A.発注行番号 = B.発注行番号
+AND A.発注番号 = B.発注番号
+LEFT JOIN T事業所マスタ AS C
+ON A.事業所コード = C.事業所コード 
+WHERE A.商品コード='" + productcode + @"' " + wh1 + " and A.発注日>='" + lastdate + "' and A.発注日<='" + today + @"'
+AND A.受注番号 = 0 
+GROUP BY 
+  A.発注日,
+  A.発注番号,
+  A.商品コード,
+  A.発注行番号,
+  A.発注連番,
+  A.明細摘要,
+  A.回答納期,A.回答名,
+  A.仕入担当者コード 
+)
+) AS W_商品別受注出荷照会
+LEFT JOIN 
+(
+(
+SELECT
+  W_商品別受注出荷照会.商品コード,
+  W_商品別受注出荷照会.受注連番,
+  W_商品別受注出荷照会.得意先コード,
+  W_商品別受注出荷照会.受注番号,
+  W_商品別受注出荷照会.受注行番号, 
+  T売上明細ファイル.売上日,
+  T売上明細ファイル.数量,
+  T売上明細ファイル.明細摘要, 
+  T売上明細ファイル.売上伝票番号,
+  W_商品別受注出荷照会.売上区分コード
+FROM --W_商品別受注出荷照会 
+(
+SELECT
+  受注連番,
+  商品コード, 
+  受注日,
+  得意先コード,
+  略名, 
+  受注番号,
+  受注行番号,
+  明細摘要,
+  受注数-売上累計数 AS 受注残,
+  受注数,
+  売上累計数, 
+  発注数,
+  仕入累計数,
+  回答納期,回答名,
+  発注番号,
+  売上区分コード,
+  仕入合計,
+  担当者コード,
+  発注区分
+FROM
+(
+SELECT  TOP 40
+  A.受注連番, 
+  A.商品コード,
+  A.受注日,
+  A.得意先コード,
+  C.略名,
+  A.受注番号,
+  A.受注行番号,
+  A.明細摘要,
+  MAX(A.受注数) AS 受注数,
+  MAX(A.売上累計数) AS 売上累計数,
+  MAX(B.発注数) AS 発注数,
+  MAX(B.仕入累計数) AS 仕入累計数,
+  A.回答納期,A.回答名,
+  A.発注番号,
+  A.売上区分コード,
+  SUM(D.数量) AS 仕入合計,
+  A.担当者コード AS 担当者コード,
+  CASE WHEN A.発注番号 = 0 THEN '' ELSE 'E' END AS 発注区分
+FROM T受注ファイル AS A 
+LEFT JOIN T発注ファイル AS B 
+ON A.受注行番号 = B.発注行番号 
+AND A.受注番号 = B.受注番号 
+LEFT JOIN T仕入明細ファイル AS D 
+ON B.発注行番号 = D.発注行番号 
+AND B.発注番号 = D.発注番号 
+LEFT JOIN T得意先マスタ AS C 
+ON A.得意先コード = C.得意先コード 
+WHERE A.商品コード='" + productcode + @"' " + wh + " and A.受注日>='" + lastdate + "' and A.受注日<='" + today + @"'
+GROUP BY
+  A.受注日,
+  A.得意先コード,
+  C.略名,
+  A.受注番号,
+  A.商品コード,
+  A.受注行番号,
+  A.受注連番,
+  A.明細摘要,
+  A.売上区分コード,
+  A.回答納期,A.回答名,
+  A.発注番号,
+  A.担当者コード
+ORDER BY 
+  A.受注日 DESC , 
+  A.受注番号 DESC
+)AS Q_商品別受注出荷履歴照会
+)AS W_商品別受注出荷照会 
+INNER JOIN T売上明細ファイル ON W_商品別受注出荷照会.受注連番 = T売上明細ファイル.受注連番
+WHERE W_商品別受注出荷照会.売上区分コード<>0
+) 
+UNION
+(
+SELECT
+  W_商品別受注出荷照会.商品コード,
+  W_商品別受注出荷照会.受注連番,
+  W_商品別受注出荷照会.得意先コード,
+  W_商品別受注出荷照会.受注番号,
+  W_商品別受注出荷照会.受注行番号, 
+  T仕入明細ファイル.仕入日,
+  T仕入明細ファイル.数量,
+  T仕入明細ファイル.明細摘要,
+  T仕入明細ファイル.仕入伝票番号,
+  W_商品別受注出荷照会.売上区分コード
+FROM --W_商品別受注出荷照会 
+(
+SELECT
+  受注連番,
+  商品コード, 
+  受注日,
+  得意先コード,
+  略名, 
+  受注番号,
+  受注行番号,
+  明細摘要,
+  受注数-売上累計数 AS 受注残,
+  受注数,
+  売上累計数, 
+  発注数,
+  仕入累計数,
+  回答納期,回答名,
+  発注番号,
+  売上区分コード,
+  仕入合計,
+  担当者コード,
+  発注区分
+FROM
+(
+SELECT  TOP 400 
+  A.発注連番 AS 受注連番,
+  A.商品コード,
+  A.発注日 AS 受注日,
+  '999999' AS 得意先コード,
+  MAX(C.事業所名) AS 略名,
+  NULL AS 受注番号,
+  A.発注行番号 AS 受注行番号,
+  A.明細摘要 AS 明細摘要,
+  MAX(A.発注数) AS 受注数,
+  MAX(A.仕入累計数) AS 売上累計数,
+  MAX(A.発注数) AS 発注数,
+  MAX(A.仕入累計数) AS 仕入累計数,
+  A.回答納期,A.回答名,
+  A.発注番号,
+  0 AS 売上区分コード,
+  SUM(B.数量) AS 仕入合計,
+  A.仕入担当者コード AS 担当者コード,
+  'M' AS 発注区分 
+FROM T発注ファイル AS A 
+LEFT JOIN T仕入明細ファイル AS B 
+ON A.発注行番号 = B.発注行番号
+AND A.発注番号 = B.発注番号
+LEFT JOIN T事業所マスタ AS C
+ON A.事業所コード = C.事業所コード 
+WHERE A.商品コード='" + productcode + @"' " + wh1 + " and A.発注日>='" + lastdate + "' and A.発注日<='" + today + @"'
+AND A.受注番号 = 0 
+GROUP BY 
+  A.発注日,
+  A.発注番号,
+  A.商品コード,
+  A.発注行番号,
+  A.発注連番,
+  A.明細摘要,
+  A.回答納期,A.回答名,
+  A.仕入担当者コード 
+ORDER BY 
+  A.発注日 DESC,
+  A.発注番号 DESC
+)AS Q_商品別受注出荷履歴照会＿発注
+)AS W_商品別受注出荷照会 
+INNER JOIN T仕入明細ファイル ON W_商品別受注出荷照会.受注連番 = T仕入明細ファイル.発注連番
+WHERE W_商品別受注出荷照会.売上区分コード=0
+)
+) AS W_商品別受注出荷照会＿出荷
+ON W_商品別受注出荷照会.受注連番 = W_商品別受注出荷照会＿出荷.受注連番
+ORDER BY
+ W_商品別受注出荷照会.受注日 DESC,
+ W_商品別受注出荷照会.受注番号 DESC,
+ W_商品別受注出荷照会＿出荷.売上日,
+ W_商品別受注出荷照会＿出荷.売上伝票番号  "; // 20200723
+            System.Diagnostics.Debug.WriteLine(sql.ToString());
+
+            using (var dt = connection.ExecuteQuery(sql.ToString()))
+            {
+                var rows = new DataRow[dt.Rows.Count];
+                dt.Rows.CopyTo(rows, 0);
+                return rows;
+            }
+        }
+
+        public static DataRow[] SearchProductInquiryDataold1(this ISqlServerConnection connection, string productcode, string customercode, string staffcode)
+        {
+            string today = DateTime.Parse(DateTime.Now.ToString()).ToString("yyyy/MM/dd");
+            string lastdate = DateTime.Parse(today).AddMonths(-6).ToString("yyyy/MM/dd");
+            customercode = String.IsNullOrEmpty(customercode) ? "" : !String.IsNullOrEmpty(customercode) && customercode.Length <= 3 ? "0010" + customercode : customercode;//20220728
+            string wh = String.IsNullOrEmpty(customercode) ? "" : " and A.得意先コード = '" + customercode + "' ";
+            wh += String.IsNullOrEmpty(staffcode) ? "" : " and A.担当者コード='" + staffcode + "' ";
+            string wh1 = String.IsNullOrEmpty(customercode) ? "" : " and A.得意先コード = '" + customercode + "' ";
+            wh1 += String.IsNullOrEmpty(staffcode) ? "" : " and A.仕入担当者コード='" + staffcode + "' ";
+            string sql = @"SELECT top 20
+  cast(W_商品別受注出荷照会.受注日 as date) as 受注日,
+  W_商品別受注出荷照会.受注連番,
+  W_商品別受注出荷照会.商品コード,
+  W_商品別受注出荷照会.得意先コード,
+  W_商品別受注出荷照会.略名,
+  W_商品別受注出荷照会.受注番号,
+  W_商品別受注出荷照会.受注行番号,
+ -- CASE WHEN W_商品別受注出荷照会＿出荷.売上伝票番号 IS NULL THEN W_商品別受注出荷照会.明細摘要 ELSE W_商品別受注出荷照会＿出荷.明細摘要 END AS 摘要,
+  W_商品別受注出荷照会.受注数,
+  W_商品別受注出荷照会.受注残,
+  W_商品別受注出荷照会.発注数,
+  W_商品別受注出荷照会.売上累計数,
+  W_商品別受注出荷照会.仕入累計数,
+  W_商品別受注出荷照会.回答納期,
+  W_商品別受注出荷照会.回答名,
+ -- W_商品別受注出荷照会＿出荷.売上日,
+ -- W_商品別受注出荷照会＿出荷.売上伝票番号,
+ -- W_商品別受注出荷照会＿出荷.数量,
+  W_商品別受注出荷照会.発注番号,
+  W_商品別受注出荷照会.売上区分コード,
+  W_商品別受注出荷照会.仕入合計,
+  W_商品別受注出荷照会.担当者コード,
+  W_商品別受注出荷照会.発注区分  
+ 
+FROM
+(
+(
+SELECT  TOP 200
+  A.受注連番, 
+  A.商品コード,
+  A.受注日,
+  A.得意先コード,
+  C.略名,
+  RTRIM(LTRIM(STR(A.受注番号)))+'-'+RTRIM(LTRIM(STR(A.受注行番号))) AS 受注番号,
+ -- A.受注番号 as Test,--ttw
+  A.受注行番号,
+  A.明細摘要,
+  MAX(A.受注数)-MAX(A.売上累計数) AS 受注残,
+  MAX(A.受注数) AS 受注数,
+  MAX(A.売上累計数) AS 売上累計数,
+  MAX(B.発注数) AS 発注数,
+  MAX(B.仕入累計数) AS 仕入累計数,
+  A.回答納期,A.回答名,
+  A.発注番号,
+  A.売上区分コード,
+  0 AS 仕入合計,
+  A.担当者コード AS 担当者コード,
+  CASE WHEN A.発注番号 = 0 THEN '' ELSE 'E' END AS 発注区分
+FROM T受注ファイル AS A 
+LEFT JOIN T発注ファイル AS B 
+ON A.受注行番号 = B.発注行番号 
+AND A.受注番号 = B.受注番号 
+--LEFT JOIN T仕入明細ファイル AS D 
+--ON B.発注行番号 = D.発注行番号 
+--AND B.発注番号 = D.発注番号 
+LEFT JOIN T得意先マスタ AS C 
+ON A.得意先コード = C.得意先コード 
+WHERE A.商品コード='" + productcode + "' " + wh + "  and A.受注日>='" + lastdate + "' and A.受注日<='" + today + @"' 
+GROUP BY
+  A.受注日,
+  A.得意先コード,
+  C.略名,
+  A.受注番号,
+  A.商品コード,
+  A.受注行番号,
+  A.受注連番,
+  A.明細摘要,
+  A.売上区分コード,
+  A.回答納期,A.回答名,
+  A.発注番号,
+  A.担当者コード
+ORDER BY 
+  A.受注日 DESC , 
+  A.受注番号 DESC
+)
+UNION
+(
+SELECT  TOP 200 
+  A.発注連番 AS 受注連番,
+  A.商品コード,
+  A.発注日 AS 受注日,
+  '999999' AS 得意先コード,
+  MAX(C.事業所名) AS 略名,
+  null AS 受注番号,
+ -- null AS Test,--ttw
+  A.発注行番号 AS 受注行番号,
+  A.明細摘要 AS 明細摘要,
+  MAX(A.発注数)-MAX(A.仕入累計数) AS 受注残,
+  MAX(A.発注数) AS 受注数,
+  MAX(A.仕入累計数) AS 売上累計数,
+  MAX(A.発注数) AS 発注数,
+  MAX(A.仕入累計数) AS 仕入累計数,
+  A.回答納期,A.回答名,
+  A.発注番号,
+  0 AS 売上区分コード,
+  0 AS 仕入合計,
+  A.仕入担当者コード AS 担当者コード,
+  'M' AS 発注区分 
+FROM T発注ファイル AS A 
+--LEFT JOIN T仕入明細ファイル AS B 
+--ON A.発注行番号 = B.発注行番号
+--AND A.発注番号 = B.発注番号
+LEFT JOIN T事業所マスタ AS C
+ON A.事業所コード = C.事業所コード 
+WHERE A.商品コード='" + productcode + "' " + wh1 + " and A.発注日>='" + lastdate + "' and A.発注日<='" + today + @"' 
+AND A.受注番号 = 0 
+GROUP BY 
+  A.発注日,
+  A.発注番号,
+  A.商品コード,
+  A.発注行番号,
+  A.発注連番,
+  A.明細摘要,
+  A.回答納期,A.回答名,
+  A.仕入担当者コード 
+)
+) AS W_商品別受注出荷照会
+LEFT JOIN 
+(
+(
+SELECT
+  W_商品別受注出荷照会.商品コード,
+  W_商品別受注出荷照会.受注連番,
+  W_商品別受注出荷照会.得意先コード,
+  W_商品別受注出荷照会.受注番号,
+  W_商品別受注出荷照会.受注行番号, 
+  W_商品別受注出荷照会.売上区分コード
+FROM  
+(
+SELECT
+  受注連番,
+  商品コード, 
+  受注日,
+  得意先コード,
+  略名, 
+  受注番号,
+  受注行番号,
+  明細摘要,
+  受注数-売上累計数 AS 受注残,
+  受注数,
+  売上累計数, 
+  発注数,
+  仕入累計数,
+  回答納期,回答名,
+  発注番号,
+  売上区分コード,
+  仕入合計,
+  担当者コード,
+  発注区分
+FROM
+(
+SELECT  TOP 40
+  A.受注連番, 
+  A.商品コード,
+  A.受注日,
+  A.得意先コード,
+  C.略名,
+  A.受注番号,
+  A.受注行番号,
+  A.明細摘要,
+  MAX(A.受注数) AS 受注数,
+  MAX(A.売上累計数) AS 売上累計数,
+  MAX(B.発注数) AS 発注数,
+  MAX(B.仕入累計数) AS 仕入累計数,
+  A.回答納期,A.回答名,
+  A.発注番号,
+  A.売上区分コード,
+  0 AS 仕入合計,
+  A.担当者コード AS 担当者コード,
+  CASE WHEN A.発注番号 = 0 THEN '' ELSE 'E' END AS 発注区分
+FROM T受注ファイル AS A 
+LEFT JOIN T発注ファイル AS B 
+ON A.受注行番号 = B.発注行番号 
+AND A.受注番号 = B.受注番号 
+LEFT JOIN T得意先マスタ AS C 
+ON A.得意先コード = C.得意先コード 
+WHERE A.商品コード='" + productcode + "' " + wh + " and A.受注日>='" + lastdate + "' and A.受注日<='" + today + @"' 
+GROUP BY
+  A.受注日,
+  A.得意先コード,
+  C.略名,
+  A.受注番号,
+  A.商品コード,
+  A.受注行番号,
+  A.受注連番,
+  A.明細摘要,
+  A.売上区分コード,
+  A.回答納期,A.回答名,
+  A.発注番号,
+  A.担当者コード
+ORDER BY 
+  A.受注日 DESC , 
+  A.受注番号 DESC
+)AS Q_商品別受注出荷履歴照会
+)AS W_商品別受注出荷照会 
+
+) 
+UNION
+(
+SELECT
+  W_商品別受注出荷照会.商品コード,
+  W_商品別受注出荷照会.受注連番,
+  W_商品別受注出荷照会.得意先コード,
+  W_商品別受注出荷照会.受注番号,
+  W_商品別受注出荷照会.受注行番号, 
+  W_商品別受注出荷照会.売上区分コード
+FROM 
+(
+SELECT
+  受注連番,
+  商品コード, 
+  受注日,
+  得意先コード,
+  略名, 
+  受注番号,
+  受注行番号,
+  明細摘要,
+  受注数-売上累計数 AS 受注残,
+  受注数,
+  売上累計数, 
+  発注数,
+  仕入累計数,
+  回答納期,回答名,
+  発注番号,
+  売上区分コード,
+  仕入合計,
+  担当者コード,
+  発注区分
+FROM
+(
+SELECT  TOP 400 
+  A.発注連番 AS 受注連番,
+  A.商品コード,
+  A.発注日 AS 受注日,
+  '999999' AS 得意先コード,
+  MAX(C.事業所名) AS 略名,
+  NULL AS 受注番号,
+  A.発注行番号 AS 受注行番号,
+  A.明細摘要 AS 明細摘要,
+  MAX(A.発注数) AS 受注数,
+  MAX(A.仕入累計数) AS 売上累計数,
+  MAX(A.発注数) AS 発注数,
+  MAX(A.仕入累計数) AS 仕入累計数,
+  A.回答納期,A.回答名,
+  A.発注番号,
+  0 AS 売上区分コード,
+  0 AS 仕入合計,
+  A.仕入担当者コード AS 担当者コード,
+  'M' AS 発注区分 
+FROM T発注ファイル AS A 
+LEFT JOIN T事業所マスタ AS C
+ON A.事業所コード = C.事業所コード 
+WHERE A.商品コード='" + productcode + "' " + wh1 + " and A.発注日>='" + lastdate + "' and A.発注日<='" + today + @"' 
+AND A.受注番号 = 0 
+GROUP BY 
+  A.発注日,
+  A.発注番号,
+  A.商品コード,
+  A.発注行番号,
+  A.発注連番,
+  A.明細摘要,
+  A.回答納期,A.回答名,
+  A.仕入担当者コード 
+ORDER BY 
+  A.発注日 DESC,
+  A.発注番号 DESC
+)AS Q_商品別受注出荷履歴照会＿発注
+)AS W_商品別受注出荷照会 
+WHERE W_商品別受注出荷照会.売上区分コード=0
+)
+) AS W_商品別受注出荷照会＿出荷
+ON W_商品別受注出荷照会.受注連番 = W_商品別受注出荷照会＿出荷.受注連番
+ORDER BY
+ W_商品別受注出荷照会.受注日 DESC,
+ W_商品別受注出荷照会.受注番号 DESC  "; // 20200723
+            System.Diagnostics.Debug.WriteLine(sql.ToString());
+
+            using (var dt = connection.ExecuteQuery(sql.ToString()))
+            {
+                var rows = new DataRow[dt.Rows.Count];
+                dt.Rows.CopyTo(rows, 0);
+                return rows;
+            }
+        }
+
+        public static DataRow[] InsertTempProductold(this ISqlServerConnection connection, string productcode, string customercode, string staffcode, string opcode)
+        {
+            string today = DateTime.Parse(DateTime.Now.ToString()).ToString("yyyy/MM/dd");
+            string lastdate = DateTime.Parse(today).AddMonths(-6).ToString("yyyy/MM/dd");
+            customercode = String.IsNullOrEmpty(customercode) ? "" : !String.IsNullOrEmpty(customercode) && customercode.Length <= 3 ? "0010" + customercode : customercode;//20220728
+            string wh = String.IsNullOrEmpty(customercode) ? "" : " and A.得意先コード = '" + customercode + "' ";
+            wh += String.IsNullOrEmpty(staffcode) ? "" : " and A.担当者コード='" + staffcode + "' ";
+            string wh1 = "";// String.IsNullOrEmpty(customercode) ? "" : " and A.得意先コード = '" + customercode + "' ";
+            wh1 += String.IsNullOrEmpty(staffcode) ? "" : " and A.仕入担当者コード='" + staffcode + "' ";
+            string sql = @" delete from Temp商品問合せ where OP='" + opcode + @"'
+insert into Temp商品問合せ 
+SELECT  ROW_NUMBER() OVER(ORDER BY W_商品別受注出荷照会.受注日 DESC,
+ W_商品別受注出荷照会.受注番号 DESC) AS Row#,
+  cast(W_商品別受注出荷照会.受注日 as date) as 受注日,
+  W_商品別受注出荷照会.受注連番,
+  W_商品別受注出荷照会.商品コード,
+  W_商品別受注出荷照会.得意先コード,
+  W_商品別受注出荷照会.略名,
+  W_商品別受注出荷照会.受注数,
+  W_商品別受注出荷照会.受注残,
+  W_商品別受注出荷照会.発注数,
+  W_商品別受注出荷照会.売上累計数,
+  W_商品別受注出荷照会.仕入累計数,
+  W_商品別受注出荷照会.回答納期,
+  W_商品別受注出荷照会.回答名,
+  W_商品別受注出荷照会.売上区分コード,
+  W_商品別受注出荷照会.仕入合計,
+  W_商品別受注出荷照会.担当者コード,
+  W_商品別受注出荷照会.発注区分  ,
+  '" + opcode + @"' as OP
+FROM
+(
+(
+SELECT  TOP 200
+  A.受注連番, 
+  A.商品コード,
+  A.受注日,
+  A.得意先コード,
+  C.略名,
+  RTRIM(LTRIM(STR(A.受注番号)))+'-'+RTRIM(LTRIM(STR(A.受注行番号))) AS 受注番号,
+  A.受注行番号,
+  A.明細摘要,
+  MAX(A.受注数)-MAX(A.売上累計数) AS 受注残,
+  MAX(A.受注数) AS 受注数,
+  MAX(A.売上累計数) AS 売上累計数,
+  MAX(B.発注数) AS 発注数,
+  MAX(B.仕入累計数) AS 仕入累計数,
+  A.回答納期,A.回答名,
+  A.発注番号,
+  A.売上区分コード,
+  0 AS 仕入合計,
+  A.担当者コード AS 担当者コード,
+  CASE WHEN A.発注番号 = 0 THEN '' ELSE 'E' END AS 発注区分
+FROM T受注ファイル AS A 
+LEFT JOIN T発注ファイル AS B 
+ON A.受注行番号 = B.発注行番号 
+AND A.受注番号 = B.受注番号 
+--LEFT JOIN T仕入明細ファイル AS D 
+--ON B.発注行番号 = D.発注行番号 
+--AND B.発注番号 = D.発注番号 
+LEFT JOIN T得意先マスタ AS C 
+ON A.得意先コード = C.得意先コード 
+WHERE A.商品コード='" + productcode + "' " + wh + " and A.受注日>='" + lastdate + "' and A.受注日<='" + today + @"' 
+GROUP BY
+  A.受注日,
+  A.得意先コード,
+  C.略名,
+  A.受注番号,
+  A.商品コード,
+  A.受注行番号,
+  A.受注連番,
+  A.明細摘要,
+  A.売上区分コード,
+  A.回答納期,A.回答名,
+  A.発注番号,
+  A.担当者コード
+ORDER BY 
+  A.受注日 DESC , 
+  A.受注番号 DESC
+)
+UNION
+(
+SELECT  TOP 200 
+  A.発注連番 AS 受注連番,
+  A.商品コード,
+  A.発注日 AS 受注日,
+  '999999' AS 得意先コード,
+  MAX(C.事業所名) AS 略名,
+  null AS 受注番号,
+  A.発注行番号 AS 受注行番号,
+  A.明細摘要 AS 明細摘要,
+  MAX(A.発注数)-MAX(A.仕入累計数) AS 受注残,
+  MAX(A.発注数) AS 受注数,
+  MAX(A.仕入累計数) AS 売上累計数,
+  MAX(A.発注数) AS 発注数,
+  MAX(A.仕入累計数) AS 仕入累計数,
+  A.回答納期,A.回答名,
+  A.発注番号,
+  0 AS 売上区分コード,
+  0 AS 仕入合計,
+  A.仕入担当者コード AS 担当者コード,
+  'M' AS 発注区分 
+FROM T発注ファイル AS A 
+LEFT JOIN T事業所マスタ AS C
+ON A.事業所コード = C.事業所コード 
+WHERE A.商品コード='" + productcode + "' " + wh1 + " and A.発注日>='" + lastdate + "' and A.発注日<='" + today + @"' 
+AND A.受注番号 = 0 
+GROUP BY 
+  A.発注日,
+  A.発注番号,
+  A.商品コード,
+  A.発注行番号,
+  A.発注連番,
+  A.明細摘要,
+  A.回答納期,A.回答名,
+  A.仕入担当者コード 
+)
+) AS W_商品別受注出荷照会
+ORDER BY
+ W _商品別受注出荷照会.受注日 DESC,
+ W_商品別受注出荷照会.受注番号 DESC 
+
+select * from Temp商品問合せ  where OP='" + opcode + @"'  order by RowNo
+
+"; // 20200723
+            System.Diagnostics.Debug.WriteLine(sql.ToString());
+            using (var dt = connection.ExecuteQuery(sql.ToString()))
+            {
+                var rows = new DataRow[dt.Rows.Count];
+                dt.Rows.CopyTo(rows, 0);
+                return rows;
+            }
+        }
+
+        public static DataRow[] InsertTempProductold1(this ISqlServerConnection connection, string productcode, string customercode, string staffcode, string opcode)
+        {
+            string today = DateTime.Parse(DateTime.Now.ToString()).ToString("yyyy/MM/dd");
+            string lastdate = DateTime.Parse(today).AddMonths(-6).ToString("yyyy/MM/dd");
+            customercode = String.IsNullOrEmpty(customercode) ? "" : !String.IsNullOrEmpty(customercode) && customercode.Length <= 3 ? "0010" + customercode : customercode;//20220728
+            string wh = String.IsNullOrEmpty(customercode) ? "" : " and A.得意先コード = '" + customercode + "' ";
+            wh += String.IsNullOrEmpty(staffcode) ? "" : " and A.担当者コード='" + staffcode + "' ";
+            string wh1 = "";// String.IsNullOrEmpty(customercode) ? "" : " and A.得意先コード = '" + customercode + "' ";
+            wh1 += String.IsNullOrEmpty(staffcode) ? "" : " and A.仕入担当者コード='" + staffcode + "' ";
+            string sql = @" delete from Temp商品問合せ where OP='" + opcode + @"'
+insert into Temp商品問合せ 
+SELECT  ROW_NUMBER() OVER(ORDER BY W_商品別受注出荷照会.受注日 DESC,
+ W_商品別受注出荷照会.受注番号 DESC) AS Row#,
+  cast(W_商品別受注出荷照会.受注日 as date) as 受注日,
+  W_商品別受注出荷照会.受注連番,
+  W_商品別受注出荷照会.商品コード,
+  W_商品別受注出荷照会.得意先コード,
+  W_商品別受注出荷照会.略名,
+  W_商品別受注出荷照会.受注数,
+  W_商品別受注出荷照会.受注残,
+  W_商品別受注出荷照会.発注数,
+  W_商品別受注出荷照会.売上累計数,
+  W_商品別受注出荷照会.仕入累計数,
+  W_商品別受注出荷照会.回答納期,
+  W_商品別受注出荷照会.回答名,
+  W_商品別受注出荷照会.売上区分コード,
+  W_商品別受注出荷照会.仕入合計,
+  W_商品別受注出荷照会.担当者コード,
+  W_商品別受注出荷照会.発注区分  ,
+  W_商品別受注出荷照会＿出荷.数量,
+'" + opcode + @"' as OP
+FROM
+(
+(
+SELECT  TOP 200
+  A.受注連番, 
+  A.商品コード,
+  A.受注日,
+  A.得意先コード,
+  C.略名,
+  RTRIM(LTRIM(STR(A.受注番号)))+'-'+RTRIM(LTRIM(STR(A.受注行番号))) AS 受注番号,
+  A.受注番号 as Test,--ttw
+  A.受注行番号,
+  A.明細摘要,
+  MAX(A.受注数)-MAX(A.売上累計数) AS 受注残,
+  MAX(A.受注数) AS 受注数,
+  MAX(A.売上累計数) AS 売上累計数,
+  MAX(B.発注数) AS 発注数,
+  MAX(B.仕入累計数) AS 仕入累計数,
+  A.回答納期,A.回答名,
+  A.発注番号,
+  A.売上区分コード,
+  SUM(D.数量) AS 仕入合計,
+  A.担当者コード AS 担当者コード,
+  CASE WHEN A.発注番号 = 0 THEN '' ELSE 'E' END AS 発注区分
+FROM T受注ファイル AS A 
+LEFT JOIN T発注ファイル AS B 
+ON A.受注行番号 = B.発注行番号 
+AND A.受注番号 = B.受注番号 
+LEFT JOIN T仕入明細ファイル AS D 
+ON B.発注行番号 = D.発注行番号 
+AND B.発注番号 = D.発注番号 
+LEFT JOIN T得意先マスタ AS C 
+ON A.得意先コード = C.得意先コード 
+WHERE A.商品コード='" + productcode + "' " + wh + " and A.受注日>='" + lastdate + "' and A.受注日<='" + today + @"'
+GROUP BY
+  A.受注日,
+  A.得意先コード,
+  C.略名,
+  A.受注番号,
+  A.商品コード,
+  A.受注行番号,
+  A.受注連番,
+  A.明細摘要,
+  A.売上区分コード,
+  A.回答納期,A.回答名,
+  A.発注番号,
+  A.担当者コード
+ORDER BY 
+  A.受注日 DESC , 
+  A.受注番号 DESC
+)
+UNION
+(
+SELECT  TOP 200 
+  A.発注連番 AS 受注連番,
+  A.商品コード,
+  A.発注日 AS 受注日,
+  '999999' AS 得意先コード,
+  MAX(C.事業所名) AS 略名,
+  null AS 受注番号,
+  null AS Test,--ttw
+  A.発注行番号 AS 受注行番号,
+  A.明細摘要 AS 明細摘要,
+  MAX(A.発注数)-MAX(A.仕入累計数) AS 受注残,
+  MAX(A.発注数) AS 受注数,
+  MAX(A.仕入累計数) AS 売上累計数,
+  MAX(A.発注数) AS 発注数,
+  MAX(A.仕入累計数) AS 仕入累計数,
+  A.回答納期,A.回答名,
+  A.発注番号,
+  0 AS 売上区分コード,
+  SUM(B.数量) AS 仕入合計,
+  A.仕入担当者コード AS 担当者コード,
+  'M' AS 発注区分 
+FROM T発注ファイル AS A 
+LEFT JOIN T仕入明細ファイル AS B 
+ON A.発注行番号 = B.発注行番号
+AND A.発注番号 = B.発注番号
+LEFT JOIN T事業所マスタ AS C
+ON A.事業所コード = C.事業所コード 
+WHERE A.商品コード='" + productcode + "' " + wh1 + " and A.発注日>='" + lastdate + "' and A.発注日<='" + today + @"'
+AND A.受注番号 = 0 
+GROUP BY 
+  A.発注日,
+  A.発注番号,
+  A.商品コード,
+  A.発注行番号,
+  A.発注連番,
+  A.明細摘要,
+  A.回答納期,A.回答名,
+  A.仕入担当者コード 
+)
+) AS W_商品別受注出荷照会
+LEFT JOIN 
+(
+(
+SELECT
+  W_商品別受注出荷照会.商品コード,
+  W_商品別受注出荷照会.受注連番,
+  W_商品別受注出荷照会.得意先コード,
+  W_商品別受注出荷照会.受注番号,
+  W_商品別受注出荷照会.受注行番号, 
+  T売上明細ファイル.売上日,
+  T売上明細ファイル.数量,
+  T売上明細ファイル.明細摘要, 
+  T売上明細ファイル.売上伝票番号,
+  W_商品別受注出荷照会.売上区分コード
+FROM --W_商品別受注出荷照会 
+(
+SELECT
+  受注連番,
+  商品コード, 
+  受注日,
+  得意先コード,
+  略名, 
+  受注番号,
+  受注行番号,
+  明細摘要,
+  受注数-売上累計数 AS 受注残,
+  受注数,
+  売上累計数, 
+  発注数,
+  仕入累計数,
+  回答納期,回答名,
+  発注番号,
+  売上区分コード,
+  仕入合計,
+  担当者コード,
+  発注区分
+FROM
+(
+SELECT  TOP 40
+  A.受注連番, 
+  A.商品コード,
+  A.受注日,
+  A.得意先コード,
+  C.略名,
+  A.受注番号,
+  A.受注行番号,
+  A.明細摘要,
+  MAX(A.受注数) AS 受注数,
+  MAX(A.売上累計数) AS 売上累計数,
+  MAX(B.発注数) AS 発注数,
+  MAX(B.仕入累計数) AS 仕入累計数,
+  A.回答納期,A.回答名,
+  A.発注番号,
+  A.売上区分コード,
+  SUM(D.数量) AS 仕入合計,
+  A.担当者コード AS 担当者コード,
+  CASE WHEN A.発注番号 = 0 THEN '' ELSE 'E' END AS 発注区分
+FROM T受注ファイル AS A 
+LEFT JOIN T発注ファイル AS B 
+ON A.受注行番号 = B.発注行番号 
+AND A.受注番号 = B.受注番号 
+LEFT JOIN T仕入明細ファイル AS D 
+ON B.発注行番号 = D.発注行番号 
+AND B.発注番号 = D.発注番号 
+LEFT JOIN T得意先マスタ AS C 
+ON A.得意先コード = C.得意先コード 
+WHERE A.商品コード='" + productcode + "' " + wh + " and A.受注日>='" + lastdate + "' and A.受注日<='" + today + @"'
+GROUP BY
+  A.受注日,
+  A.得意先コード,
+  C.略名,
+  A.受注番号,
+  A.商品コード,
+  A.受注行番号,
+  A.受注連番,
+  A.明細摘要,
+  A.売上区分コード,
+  A.回答納期,A.回答名,
+  A.発注番号,
+  A.担当者コード
+ORDER BY 
+  A.受注日 DESC , 
+  A.受注番号 DESC
+)AS Q_商品別受注出荷履歴照会
+)AS W_商品別受注出荷照会 
+INNER JOIN T売上明細ファイル ON W_商品別受注出荷照会.受注連番 = T売上明細ファイル.受注連番
+WHERE W_商品別受注出荷照会.売上区分コード<>0
+) 
+UNION
+(
+SELECT
+  W_商品別受注出荷照会.商品コード,
+  W_商品別受注出荷照会.受注連番,
+  W_商品別受注出荷照会.得意先コード,
+  W_商品別受注出荷照会.受注番号,
+  W_商品別受注出荷照会.受注行番号, 
+  T仕入明細ファイル.仕入日,
+  T仕入明細ファイル.数量,
+  T仕入明細ファイル.明細摘要,
+  T仕入明細ファイル.仕入伝票番号,
+  W_商品別受注出荷照会.売上区分コード
+FROM --W_商品別受注出荷照会 
+(
+SELECT
+  受注連番,
+  商品コード, 
+  受注日,
+  得意先コード,
+  略名, 
+  受注番号,
+  受注行番号,
+  明細摘要,
+  受注数-売上累計数 AS 受注残,
+  受注数,
+  売上累計数, 
+  発注数,
+  仕入累計数,
+  回答納期,回答名,
+  発注番号,
+  売上区分コード,
+  仕入合計,
+  担当者コード,
+  発注区分
+FROM
+(
+SELECT  TOP 400 
+  A.発注連番 AS 受注連番,
+  A.商品コード,
+  A.発注日 AS 受注日,
+  '999999' AS 得意先コード,
+  MAX(C.事業所名) AS 略名,
+  NULL AS 受注番号,
+  A.発注行番号 AS 受注行番号,
+  A.明細摘要 AS 明細摘要,
+  MAX(A.発注数) AS 受注数,
+  MAX(A.仕入累計数) AS 売上累計数,
+  MAX(A.発注数) AS 発注数,
+  MAX(A.仕入累計数) AS 仕入累計数,
+  A.回答納期,A.回答名,
+  A.発注番号,
+  0 AS 売上区分コード,
+  SUM(B.数量) AS 仕入合計,
+  A.仕入担当者コード AS 担当者コード,
+  'M' AS 発注区分 
+FROM T発注ファイル AS A 
+LEFT JOIN T仕入明細ファイル AS B 
+ON A.発注行番号 = B.発注行番号
+AND A.発注番号 = B.発注番号
+LEFT JOIN T事業所マスタ AS C
+ON A.事業所コード = C.事業所コード 
+WHERE A.商品コード='" + productcode + "' " + wh1 + " and A.発注日>='" + lastdate + "' and A.発注日<='" + today + @"'
+AND A.受注番号 = 0 
+GROUP BY 
+  A.発注日,
+  A.発注番号,
+  A.商品コード,
+  A.発注行番号,
+  A.発注連番,
+  A.明細摘要,
+  A.回答納期,A.回答名,
+  A.仕入担当者コード 
+ORDER BY 
+  A.発注日 DESC,
+  A.発注番号 DESC
+)AS Q_商品別受注出荷履歴照会＿発注
+)AS W_商品別受注出荷照会 
+INNER JOIN T仕入明細ファイル ON W_商品別受注出荷照会.受注連番 = T仕入明細ファイル.発注連番
+WHERE W_商品別受注出荷照会.売上区分コード=0
+)
+) AS W_商品別受注出荷照会＿出荷
+ON W_商品別受注出荷照会.受注連番 = W_商品別受注出荷照会＿出荷.受注連番
+ORDER BY
+ W_商品別受注出荷照会.受注日 DESC,
+ W_商品別受注出荷照会.受注番号 DESC,
+ W_商品別受注出荷照会＿出荷.売上日,
+ W_商品別受注出荷照会＿出荷.売上伝票番号;
+
+select * from Temp商品問合せ  where OP='" + opcode + @"'  order by RowNo
+
+"; // 20200723
+            System.Diagnostics.Debug.WriteLine(sql.ToString());
+            using (var dt = connection.ExecuteQuery(sql.ToString()))
+            {
+                var rows = new DataRow[dt.Rows.Count];
+                dt.Rows.CopyTo(rows, 0);
+                return rows;
+            }
+        }
+
+        public static DataRow[] InsertTempProduct(this ISqlServerConnection connection, string productcode, string customercode, string businesscd, string staffcode, string opcode, string page)
+        {
+            string today = DateTime.Parse(DateTime.Now.ToString()).ToString("yyyy/MM/dd");
+            string lastdate = DateTime.Parse(today).AddMonths(-6).ToString("yyyy/MM/dd");
+            customercode = String.IsNullOrEmpty(customercode) ? "" : !String.IsNullOrEmpty(customercode) && customercode.Length <= 3 ? "0010" + customercode : customercode;//20220728
+            string wh = String.IsNullOrEmpty(customercode) ? "" : " and A.得意先コード = '" + customercode + "' ";
+            wh += wh != "" && customercode.Length == 7 ? " or A.得意先コード = '" + businesscd + "'" : "";
+            wh += String.IsNullOrEmpty(staffcode) ? "" : " and A.担当者コード='" + staffcode + "' ";
+            string wh1 = "";
+            wh1 += String.IsNullOrEmpty(staffcode) ? "" : " and A.仕入担当者コード='" + staffcode + "' ";
+            string sql = @" delete from Temp商品問合せ where OP='" + opcode + @"' and Form='" + page + @"'
+insert into Temp商品問合せ 
+SELECT  ROW_NUMBER() OVER(ORDER BY W_商品別受注出荷照会.受注日 DESC,
+ W_商品別受注出荷照会.受注番号 DESC) AS Row#,
+  cast(W_商品別受注出荷照会.受注日 as date) as 受注日,
+  W_商品別受注出荷照会.受注連番,
+  W_商品別受注出荷照会.商品コード,
+ W_商品別受注出荷照会.得意先コード,
+  W_商品別受注出荷照会.略名,
+  W_商品別受注出荷照会.受注数,
+  W_商品別受注出荷照会.受注残,
+  W_商品別受注出荷照会.発注数,
+  W_商品別受注出荷照会.売上累計数,
+  W_商品別受注出荷照会.仕入累計数,
+  W_商品別受注出荷照会.回答納期,
+  W_商品別受注出荷照会.回答名,
+  W_商品別受注出荷照会.売上区分コード,
+  W_商品別受注出荷照会.仕入合計,
+  W_商品別受注出荷照会.担当者コード,
+  W_商品別受注出荷照会.発注区分  ,
+  W_商品別受注出荷照会＿出荷.数量,
+'" + opcode + @"' as OP,
+'" + page + @"' as Form
+FROM
+(
+(
+SELECT  TOP 200
+  A.受注連番, 
+  A.商品コード,
+  A.受注日,
+  A.得意先コード,
+  C.略名,
+  RTRIM(LTRIM(STR(A.受注番号)))+'-'+RTRIM(LTRIM(STR(A.受注行番号))) AS 受注番号,
+  A.受注番号 as Test,--ttw
+  A.受注行番号,
+  A.明細摘要,
+  MAX(A.受注数)-MAX(A.売上累計数) AS 受注残,
+  MAX(A.受注数) AS 受注数,
+  MAX(A.売上累計数) AS 売上累計数,
+  MAX(B.発注数) AS 発注数,
+  MAX(B.仕入累計数) AS 仕入累計数,
+  A.回答納期,A.回答名,
+  A.発注番号,
+  A.売上区分コード,
+  SUM(D.数量) AS 仕入合計,
+  A.担当者コード AS 担当者コード,
+  CASE WHEN A.発注番号 = 0 THEN '' ELSE 'E' END AS 発注区分
+FROM T受注ファイル AS A 
+LEFT JOIN T発注ファイル AS B 
+ON A.受注行番号 = B.発注行番号 
+AND A.受注番号 = B.受注番号 
+LEFT JOIN T仕入明細ファイル AS D 
+ON B.発注行番号 = D.発注行番号 
+AND B.発注番号 = D.発注番号 
+LEFT JOIN T得意先マスタ AS C 
+ON A.得意先コード = C.得意先コード 
+WHERE A.商品コード='" + productcode + "' " + wh + " and A.受注日>='" + lastdate + "' and A.受注日<='" + today + @"'
+GROUP BY
+  A.受注日,
+  A.得意先コード,
+  C.略名,
+  A.受注番号,
+  A.商品コード,
+  A.受注行番号,
+  A.受注連番,
+  A.明細摘要,
+  A.売上区分コード,
+  A.回答納期,A.回答名,
+  A.発注番号,
+  A.担当者コード
+ORDER BY 
+  A.受注日 DESC , 
+  A.受注番号 DESC
+)
+UNION
+(
+SELECT  TOP 200 
+  A.発注連番 AS 受注連番,
+  A.商品コード,
+  A.発注日 AS 受注日,
+  '999999' AS 得意先コード,
+  MAX(C.事業所名) AS 略名,
+  null AS 受注番号,
+  null AS Test,--ttw
+  A.発注行番号 AS 受注行番号,
+  A.明細摘要 AS 明細摘要,
+  MAX(A.発注数)-MAX(A.仕入累計数) AS 受注残,
+  MAX(A.発注数) AS 受注数,
+  MAX(A.仕入累計数) AS 売上累計数,
+  MAX(A.発注数) AS 発注数,
+  MAX(A.仕入累計数) AS 仕入累計数,
+  A.回答納期,A.回答名,
+  A.発注番号,
+  0 AS 売上区分コード,
+  SUM(B.数量) AS 仕入合計,
+  A.仕入担当者コード AS 担当者コード,
+  'M' AS 発注区分 
+FROM T発注ファイル AS A 
+LEFT JOIN T仕入明細ファイル AS B 
+ON A.発注行番号 = B.発注行番号
+AND A.発注番号 = B.発注番号
+LEFT JOIN T事業所マスタ AS C
+ON A.事業所コード = C.事業所コード 
+WHERE A.商品コード='" + productcode + "' " + wh1 + " and A.発注日>='" + lastdate + "' and A.発注日<='" + today + @"'
+AND A.受注番号 = 0 
+GROUP BY 
+  A.発注日,
+  A.発注番号,
+  A.商品コード,
+  A.発注行番号,
+  A.発注連番,
+  A.明細摘要,
+  A.回答納期,A.回答名,
+  A.仕入担当者コード 
+)
+) AS W_商品別受注出荷照会
+LEFT JOIN 
+(
+(
+SELECT
+  W_商品別受注出荷照会.商品コード,
+  W_商品別受注出荷照会.受注連番,
+  W_商品別受注出荷照会.得意先コード,--  case when len (W_商品別受注出荷照会.得意先コード) = 7 then W_商品別受注出荷照会.業態コード else W_商品別受注出荷照会.得意先コード end as 得意先コード,
+  W_商品別受注出荷照会.受注番号,
+  W_商品別受注出荷照会.受注行番号, 
+  T売上明細ファイル.売上日,
+  T売上明細ファイル.数量,
+  T売上明細ファイル.明細摘要, 
+  T売上明細ファイル.売上伝票番号,
+  W_商品別受注出荷照会.売上区分コード
+FROM --W_商品別受注出荷照会 
+(
+SELECT
+  受注連番,
+  商品コード, 
+  受注日,
+  得意先コード,
+  略名, 
+  受注番号,
+  受注行番号,
+  明細摘要,
+  受注数-売上累計数 AS 受注残,
+  受注数,
+  売上累計数, 
+  発注数,
+  仕入累計数,
+  回答納期,回答名,
+  発注番号,
+  売上区分コード,
+  仕入合計,
+  担当者コード,
+  発注区分
+FROM
+(
+SELECT  TOP 40
+  A.受注連番, 
+  A.商品コード,
+  A.受注日,
+  A.得意先コード,
+  C.略名,
+  A.受注番号,
+  A.受注行番号,
+  A.明細摘要,
+  MAX(A.受注数) AS 受注数,
+  MAX(A.売上累計数) AS 売上累計数,
+  MAX(B.発注数) AS 発注数,
+  MAX(B.仕入累計数) AS 仕入累計数,
+  A.回答納期,A.回答名,
+  A.発注番号,
+  A.売上区分コード,
+  SUM(D.数量) AS 仕入合計,
+  A.担当者コード AS 担当者コード,
+  CASE WHEN A.発注番号 = 0 THEN '' ELSE 'E' END AS 発注区分
+FROM T受注ファイル AS A 
+LEFT JOIN T発注ファイル AS B 
+ON A.受注行番号 = B.発注行番号 
+AND A.受注番号 = B.受注番号 
+LEFT JOIN T仕入明細ファイル AS D 
+ON B.発注行番号 = D.発注行番号 
+AND B.発注番号 = D.発注番号 
+LEFT JOIN T得意先マスタ AS C 
+ON A.得意先コード = C.得意先コード 
+WHERE A.商品コード='" + productcode + "' " + wh + " and A.受注日>='" + lastdate + "' and A.受注日<='" + today + @"'
+GROUP BY
+  A.受注日,
+  A.得意先コード,
+  C.略名,
+  A.受注番号,
+  A.商品コード,
+  A.受注行番号,
+  A.受注連番,
+  A.明細摘要,
+  A.売上区分コード,
+  A.回答納期,A.回答名,
+  A.発注番号,
+  A.担当者コード
+ORDER BY 
+  A.受注日 DESC , 
+  A.受注番号 DESC
+)AS Q_商品別受注出荷履歴照会
+)AS W_商品別受注出荷照会 
+INNER JOIN T売上明細ファイル ON W_商品別受注出荷照会.受注連番 = T売上明細ファイル.受注連番
+WHERE W_商品別受注出荷照会.売上区分コード<>0
+) 
+UNION
+(
+SELECT
+  W_商品別受注出荷照会.商品コード,
+  W_商品別受注出荷照会.受注連番,
+  W_商品別受注出荷照会.得意先コード,
+  W_商品別受注出荷照会.受注番号,
+  W_商品別受注出荷照会.受注行番号, 
+  T仕入明細ファイル.仕入日,
+  T仕入明細ファイル.数量,
+  T仕入明細ファイル.明細摘要,
+  T仕入明細ファイル.仕入伝票番号,
+  W_商品別受注出荷照会.売上区分コード
+FROM --W_商品別受注出荷照会 
+(
+SELECT
+  受注連番,
+  商品コード, 
+  受注日,
+  得意先コード,
+  略名, 
+  受注番号,
+  受注行番号,
+  明細摘要,
+  受注数-売上累計数 AS 受注残,
+  受注数,
+  売上累計数, 
+  発注数,
+  仕入累計数,
+  回答納期,回答名,
+  発注番号,
+  売上区分コード,
+  仕入合計,
+  担当者コード,
+  発注区分
+FROM
+(
+SELECT  TOP 400 
+  A.発注連番 AS 受注連番,
+  A.商品コード,
+  A.発注日 AS 受注日,
+  '999999' AS 得意先コード,
+  MAX(C.事業所名) AS 略名,
+  NULL AS 受注番号,
+  A.発注行番号 AS 受注行番号,
+  A.明細摘要 AS 明細摘要,
+  MAX(A.発注数) AS 受注数,
+  MAX(A.仕入累計数) AS 売上累計数,
+  MAX(A.発注数) AS 発注数,
+  MAX(A.仕入累計数) AS 仕入累計数,
+  A.回答納期,A.回答名,
+  A.発注番号,
+  0 AS 売上区分コード,
+  SUM(B.数量) AS 仕入合計,
+  A.仕入担当者コード AS 担当者コード,
+  'M' AS 発注区分 
+FROM T発注ファイル AS A 
+LEFT JOIN T仕入明細ファイル AS B 
+ON A.発注行番号 = B.発注行番号
+AND A.発注番号 = B.発注番号
+LEFT JOIN T事業所マスタ AS C
+ON A.事業所コード = C.事業所コード 
+WHERE A.商品コード='" + productcode + "' " + wh1 + " and A.発注日>='" + lastdate + "' and A.発注日<='" + today + @"'
+AND A.受注番号 = 0 
+GROUP BY 
+  A.発注日,
+  A.発注番号,
+  A.商品コード,
+  A.発注行番号,
+  A.発注連番,
+  A.明細摘要,
+  A.回答納期,A.回答名,
+  A.仕入担当者コード 
+ORDER BY 
+  A.発注日 DESC,
+  A.発注番号 DESC
+)AS Q_商品別受注出荷履歴照会＿発注
+)AS W_商品別受注出荷照会 
+INNER JOIN T仕入明細ファイル ON W_商品別受注出荷照会.受注連番 = T仕入明細ファイル.発注連番
+WHERE W_商品別受注出荷照会.売上区分コード=0
+)
+) AS W_商品別受注出荷照会＿出荷
+ON W_商品別受注出荷照会.受注連番 = W_商品別受注出荷照会＿出荷.受注連番
+ORDER BY
+ W_商品別受注出荷照会.受注日 DESC,
+ W_商品別受注出荷照会.受注番号 DESC,
+ W_商品別受注出荷照会＿出荷.売上日,
+ W_商品別受注出荷照会＿出荷.売上伝票番号;
+
+";
+            string str = "select * from Temp商品問合せ  where OP='" + opcode + @"' and Form='" + page + @"'  order by RowNo";
+            System.Diagnostics.Debug.WriteLine(sql.ToString());
+            using (var dt = connection.ExecuteQuery(sql.ToString()))
+            {
+                var datatable = connection.ExecuteQuery(str.ToString());
+                var rows = new DataRow[datatable.Rows.Count];
+                datatable.Rows.CopyTo(rows, 0);
+                return rows;
+            }
+        }
+
+
+        public static DataRow[] SearchProductInquiryData(this ISqlServerConnection connection, string opcode, int strpoint, int endpoint, string page)
+        {
+            string sql = "select * from Temp商品問合せ  where OP='" + opcode + "' and Form='"+page+"' and  RowNo>=" + strpoint + " and RowNo<=" + endpoint + "  order by RowNo";
+
+            System.Diagnostics.Debug.WriteLine(sql.ToString());
+
+            using (var dt = connection.ExecuteQuery(sql.ToString()))
+            {
+                var rows = new DataRow[dt.Rows.Count];
+                dt.Rows.CopyTo(rows, 0);
+                return rows;
+            }
+        }
+
     }
 }

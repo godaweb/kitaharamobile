@@ -1,0 +1,1033 @@
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csprojAssemblyReference.cache
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Interop.Accessibility.dll
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.ResolveComReference.cache
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\App.xaml.g.cs
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\ColorsResourceDictionary.xaml.g.cs
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandItemView.xaml.g.cs
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandProductDetailView.xaml.g.cs
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandScrollView.xaml.g.cs
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionItemView.xaml.g.cs
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionScrollView.xaml.g.cs
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditProductDetailView.xaml.g.cs
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesItemView.xaml.g.cs
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesProductDetailView.xaml.g.cs
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesScrollView.xaml.g.cs
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridItemView.xaml.g.cs
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridView.xaml.g.cs
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ProductDetailView.xaml.g.cs
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionItemView.xaml.g.cs
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionScrollView.xaml.g.cs
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendProductDetailView.xaml.g.cs
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\CheckHolderPage.xaml.g.cs
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ConnectingPopupPage.xaml.g.cs
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditDriversStandPage.xaml.g.cs
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditPage.xaml.g.cs
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditSalesPage.xaml.g.cs
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\LoadingPage.xaml.g.cs
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\MainPage.xaml.g.cs
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\OperatorPopupPage.xaml.g.cs
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ReceivePage.xaml.g.cs
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SendPage.xaml.g.cs
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SettingPage.xaml.g.cs
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\VersionPage.xaml.g.cs
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CoreCompileInputs.cache
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfoInputs.cache
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfo.cs
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.dll
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.pdb
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.deps.json
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.dll
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.pdb
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.dll
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.pdb
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\Interop.Accessibility.dll
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CopyComplete
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\XamlC.stamp
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.deps.json
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.dll
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.pdb
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.dll
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.pdb
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\Interop.Accessibility.dll
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csprojAssemblyReference.cache
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Interop.Accessibility.dll
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.ResolveComReference.cache
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\ColorsResourceDictionary.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandItemView.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandProductDetailView.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandScrollView.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionItemView.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionScrollView.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditProductDetailView.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesItemView.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesProductDetailView.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesScrollView.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridItemView.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridView.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ProductDetailView.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionItemView.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionScrollView.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendProductDetailView.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\CheckHolderPage.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ConnectingPopupPage.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditDriversStandPage.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditPage.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditSalesPage.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\LoadingPage.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\MainPage.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\OperatorPopupPage.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ReceivePage.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SendPage.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SettingPage.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\VersionPage.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CoreCompileInputs.cache
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfoInputs.cache
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfo.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\XamlC.stamp
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CopyComplete
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.dll
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.pdb
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.deps.json
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.dll
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.pdb
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.dll
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.pdb
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\Interop.Accessibility.dll
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csprojAssemblyReference.cache
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Interop.Accessibility.dll
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.ResolveComReference.cache
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\ColorsResourceDictionary.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandItemView.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandProductDetailView.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandScrollView.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionItemView.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionScrollView.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditProductDetailView.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesItemView.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesProductDetailView.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesScrollView.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridItemView.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridView.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ProductDetailView.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionItemView.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionScrollView.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendProductDetailView.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\CheckHolderPage.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ConnectingPopupPage.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditDriversStandPage.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditPage.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditSalesPage.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\LoadingPage.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\MainPage.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\OperatorPopupPage.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ReceivePage.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SendPage.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SettingPage.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\VersionPage.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CoreCompileInputs.cache
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfoInputs.cache
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfo.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\XamlC.stamp
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CopyComplete
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.dll
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.pdb
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.deps.json
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.dll
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.pdb
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.dll
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.pdb
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\Interop.Accessibility.dll
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csprojAssemblyReference.cache
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Interop.Accessibility.dll
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.ResolveComReference.cache
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\ColorsResourceDictionary.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandItemView.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandProductDetailView.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandScrollView.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionItemView.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionScrollView.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditProductDetailView.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesItemView.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesProductDetailView.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesScrollView.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridItemView.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridView.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ProductDetailView.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionItemView.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionScrollView.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendProductDetailView.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\CheckHolderPage.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ConnectingPopupPage.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditDriversStandPage.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditPage.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditSalesPage.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\LoadingPage.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\MainPage.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\OperatorPopupPage.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ReceivePage.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SendPage.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SettingPage.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\VersionPage.xaml.g.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CoreCompileInputs.cache
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfoInputs.cache
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfo.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\XamlC.stamp
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CopyComplete
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.dll
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.pdb
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.deps.json
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.dll
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.pdb
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.dll
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.pdb
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\Interop.Accessibility.dll
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csprojAssemblyReference.cache
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Interop.Accessibility.dll
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.ResolveComReference.cache
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\ColorsResourceDictionary.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandItemView.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandProductDetailView.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandScrollView.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionItemView.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionScrollView.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditProductDetailView.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesItemView.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesProductDetailView.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesScrollView.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridItemView.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridView.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ProductDetailView.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionItemView.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionScrollView.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendProductDetailView.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\CheckHolderPage.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ConnectingPopupPage.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditDriversStandPage.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditPage.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditSalesPage.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\LoadingPage.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\MainPage.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\OperatorPopupPage.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ReceivePage.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SendPage.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SettingPage.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\VersionPage.xaml.g.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CoreCompileInputs.cache
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfoInputs.cache
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfo.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\XamlC.stamp
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CopyComplete
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.dll
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.pdb
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.deps.json
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.pdb
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.pdb
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\Interop.Accessibility.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csprojAssemblyReference.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Interop.Accessibility.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.ResolveComReference.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\ColorsResourceDictionary.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandItemView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandProductDetailView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandScrollView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionItemView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionScrollView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditProductDetailView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesItemView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesProductDetailView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesScrollView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridItemView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ProductDetailView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionItemView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionScrollView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendProductDetailView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\CheckHolderPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ConnectingPopupPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditDriversStandPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditSalesPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\LoadingPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\MainPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\OperatorPopupPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ReceivePage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SendPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SettingPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\VersionPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CoreCompileInputs.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfoInputs.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfo.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\XamlC.stamp
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CopyComplete
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.pdb
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.deps.json
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.pdb
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.pdb
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\Interop.Accessibility.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csprojAssemblyReference.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Interop.Accessibility.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.ResolveComReference.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\ColorsResourceDictionary.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandItemView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandProductDetailView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandScrollView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionItemView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionScrollView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditProductDetailView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesItemView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesProductDetailView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesScrollView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridItemView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ProductDetailView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionItemView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionScrollView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendProductDetailView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\CheckHolderPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ConnectingPopupPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditDriversStandPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditSalesPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\LoadingPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\MainPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\OperatorPopupPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ReceivePage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SendPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SettingPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\VersionPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CoreCompileInputs.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfoInputs.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfo.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\XamlC.stamp
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CopyComplete
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.pdb
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.deps.json
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.pdb
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.pdb
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\Interop.Accessibility.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csprojAssemblyReference.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Interop.Accessibility.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.ResolveComReference.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\ColorsResourceDictionary.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandItemView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandProductDetailView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandScrollView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionItemView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionScrollView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditProductDetailView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesItemView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesProductDetailView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesScrollView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridItemView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ProductDetailView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionItemView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionScrollView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendProductDetailView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\CheckHolderPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ConnectingPopupPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditDriversStandPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditSalesPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\LoadingPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\MainPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\OperatorPopupPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ReceivePage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SendPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SettingPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\VersionPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CoreCompileInputs.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfoInputs.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfo.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\XamlC.stamp
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CopyComplete
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.pdb
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.deps.json
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.dll
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.pdb
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.dll
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.pdb
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\Interop.Accessibility.dll
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csprojAssemblyReference.cache
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Interop.Accessibility.dll
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.ResolveComReference.cache
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\App.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\ColorsResourceDictionary.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandItemView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandProductDetailView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandScrollView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionItemView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionScrollView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditProductDetailView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesItemView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesProductDetailView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesScrollView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridItemView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ProductDetailView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionItemView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionScrollView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendProductDetailView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\CheckHolderPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ConnectingPopupPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditDriversStandPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditSalesPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\LoadingPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\MainPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\OperatorPopupPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ReceivePage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SendPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SettingPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\VersionPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CoreCompileInputs.cache
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfoInputs.cache
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfo.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\XamlC.stamp
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CopyComplete
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.dll
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.pdb
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.deps.json
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.dll
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.pdb
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.dll
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.pdb
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\Interop.Accessibility.dll
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csprojAssemblyReference.cache
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Interop.Accessibility.dll
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.ResolveComReference.cache
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\App.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\ColorsResourceDictionary.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandItemView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandProductDetailView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandScrollView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionItemView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionScrollView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditProductDetailView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesItemView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesProductDetailView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesScrollView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridItemView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ProductDetailView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionItemView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionScrollView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendProductDetailView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\CheckHolderPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ConnectingPopupPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditDriversStandPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditSalesPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\LoadingPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\MainPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\OperatorPopupPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ReceivePage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SendPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SettingPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\VersionPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CoreCompileInputs.cache
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfoInputs.cache
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfo.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\XamlC.stamp
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CopyComplete
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.dll
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.pdb
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.deps.json
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.dll
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.pdb
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.dll
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.pdb
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\Interop.Accessibility.dll
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csprojAssemblyReference.cache
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Interop.Accessibility.dll
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.ResolveComReference.cache
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\App.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\ColorsResourceDictionary.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandItemView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandProductDetailView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandScrollView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionItemView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionScrollView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditProductDetailView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesItemView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesProductDetailView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesScrollView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridItemView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ProductDetailView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionItemView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionScrollView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendProductDetailView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\CheckHolderPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ConnectingPopupPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditDriversStandPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditSalesPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\LoadingPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\MainPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\OperatorPopupPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ReceivePage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SendPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SettingPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\VersionPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CoreCompileInputs.cache
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfoInputs.cache
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfo.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\XamlC.stamp
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CopyComplete
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.dll
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.pdb
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandProductDetailView1.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandScrollView1.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditDriversStandPage1.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.deps.json
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.dll
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.pdb
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.dll
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.pdb
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\Interop.Accessibility.dll
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csprojAssemblyReference.cache
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Interop.Accessibility.dll
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.ResolveComReference.cache
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\App.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\ColorsResourceDictionary.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandItemView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandProductDetailView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandProductDetailView1.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandScrollView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandScrollView1.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionItemView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionScrollView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditProductDetailView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesItemView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesProductDetailView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesScrollView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridItemView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ProductDetailView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionItemView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionScrollView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendProductDetailView.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\CheckHolderPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ConnectingPopupPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditDriversStandPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditDriversStandPage1.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditSalesPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\LoadingPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\MainPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\OperatorPopupPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ReceivePage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SendPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SettingPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\VersionPage.xaml.g.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CoreCompileInputs.cache
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfoInputs.cache
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfo.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\XamlC.stamp
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CopyComplete
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.dll
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.pdb
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandItemView1.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.deps.json
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.pdb
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.pdb
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\Interop.Accessibility.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csprojAssemblyReference.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Interop.Accessibility.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.ResolveComReference.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\ColorsResourceDictionary.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandItemView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandItemView1.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandProductDetailView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandProductDetailView1.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandScrollView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandScrollView1.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionItemView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionScrollView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditProductDetailView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesItemView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesProductDetailView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesScrollView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridItemView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ProductDetailView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ScanDataDetailView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ScanDataItemView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ScanInspectionItemView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionItemView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionScrollView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendProductDetailView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\CheckHolderPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ConnectingPopupPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditDriversStandPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditDriversStandPage1.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditSalesPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\LoadingPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\MainPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\OperatorPopupPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ReceivePage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ScanDataCorrectionPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SendPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SettingPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\VersionPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CoreCompileInputs.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfoInputs.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfo.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\XamlC.stamp
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CopyComplete
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.pdb
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.deps.json
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.dll
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.pdb
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.dll
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.pdb
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\Interop.Accessibility.dll
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csprojAssemblyReference.cache
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Interop.Accessibility.dll
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.ResolveComReference.cache
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\ColorsResourceDictionary.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandItemView.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandItemView1.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandProductDetailView.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandProductDetailView1.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandScrollView.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandScrollView1.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionItemView.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionScrollView.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditProductDetailView.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesItemView.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesProductDetailView.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesScrollView.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridItemView.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridView.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ProductDetailView.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ScanDataDetailView.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ScanDataItemView.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ScanInspectionItemView.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionItemView.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionScrollView.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendProductDetailView.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\CheckHolderPage.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ConnectingPopupPage.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditDriversStandPage.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditDriversStandPage1.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditPage.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditSalesPage.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\LoadingPage.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\MainPage.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\OperatorPopupPage.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ReceivePage.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ScanDataCorrectionPage.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SendPage.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SettingPage.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\VersionPage.xaml.g.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CoreCompileInputs.cache
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfoInputs.cache
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfo.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\XamlC.stamp
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CopyComplete
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.dll
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.pdb
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csprojAssemblyReference.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Interop.Accessibility.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.ResolveComReference.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\ColorsResourceDictionary.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\DisplayAlertMessage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\DisplayAlertMessageCD.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandItemView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandProductDetailView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandScrollView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionItemView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionScrollView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditProductDetailView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesItemView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesProductDetailView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesScrollView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridItemView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InventoryCheckDetailView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InventoryCheckItemView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InventoryCheckScrollView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ProductDetailView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SaleInspectionDetailView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SaleInspectionScrollView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ScanDataDetailView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ScanDataItemView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ScanInspectionItemView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionItemView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionScrollView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendProductDetailView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ShipingConfirmItemView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ShippingConfirmDetailView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ShippingConfirmScrollView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\CheckHolderPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ConnectingPopupPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditDriversStandPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditSalesPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\InventoryCheckPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\LoadingPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\MainPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\OperatorPopupPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ReceivePage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SaleInspectionPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ScanDataCorrectionPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SendPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SettingPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ShippingConfirmPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\VersionPage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfoInputs.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfo.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CoreCompileInputs.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.deps.json
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.pdb
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.pdb
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\Interop.Accessibility.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\BarcodeIssuanceDetailView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\BarcodeIssuancePage.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\XamlC.stamp
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CopyComplete
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.pdb
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditShelfNumberDetailView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditShelfNumberItemView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditShelfNumberScrollView.xaml.g.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ShelfNumerSaleInspectionPage.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.deps.json
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.dll
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.pdb
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.dll
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.pdb
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\Interop.Accessibility.dll
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csprojAssemblyReference.cache
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Interop.Accessibility.dll
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.ResolveComReference.cache
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\ColorsResourceDictionary.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\BarcodeIssuanceDetailView.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\DisplayAlertMessage.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\DisplayAlertMessageCD.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandItemView.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandProductDetailView.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandScrollView.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionItemView.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionScrollView.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditProductDetailView.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesItemView.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesProductDetailView.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesScrollView.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditShelfNumberDetailView.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditShelfNumberItemView.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditShelfNumberScrollView.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridItemView.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridView.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InventoryCheckDetailView.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InventoryCheckItemView.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InventoryCheckScrollView.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ProductDetailView.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SaleInspectionDetailView.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SaleInspectionScrollView.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ScanDataDetailView.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ScanDataItemView.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ScanInspectionItemView.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionItemView.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionScrollView.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendProductDetailView.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ShipingConfirmItemView.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ShippingConfirmDetailView.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ShippingConfirmScrollView.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\BarcodeIssuancePage.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\CheckHolderPage.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ConnectingPopupPage.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditDriversStandPage.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditPage.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditSalesPage.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\InventoryCheckPage.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\LoadingPage.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\MainPage.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\OperatorPopupPage.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ReceivePage.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SaleInspectionPage.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ScanDataCorrectionPage.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SendPage.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SettingPage.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ShelfNumerSaleInspectionPage.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ShippingConfirmPage.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\VersionPage.xaml.g.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfoInputs.cache
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfo.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CoreCompileInputs.cache
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\XamlC.stamp
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CopyComplete
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.dll
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.pdb
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditShelfNumberRowItemView.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.deps.json
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.dll
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.pdb
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.dll
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.pdb
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\Interop.Accessibility.dll
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.AssemblyReference.cache
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Interop.Accessibility.dll
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.ResolveComReference.cache
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.GeneratedMSBuildEditorConfig.editorconfig
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\ColorsResourceDictionary.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\BarcodeIssuanceDetailView.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\DisplayAlertMessage.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\DisplayAlertMessageCD.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandItemView.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandProductDetailView.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandScrollView.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionItemView.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionScrollView.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditProductDetailView.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesItemView.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesProductDetailView.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesScrollView.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditShelfNumberDetailView.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditShelfNumberItemView.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditShelfNumberRowItemView.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditShelfNumberScrollView.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridItemView.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridView.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InventoryCheckDetailView.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InventoryCheckItemView.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InventoryCheckScrollView.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\PickingNoSaleDetailView.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\PickingNoSaleItemView.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\PickingNoSaleRowItemView.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\PickingNoSaleScrollView.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ProductDetailView.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SaleInspectionDetailView.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SaleInspectionScrollView.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ScanDataDetailView.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ScanDataItemView.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ScanInspectionItemView.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionItemView.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionScrollView.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendProductDetailView.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ShipingConfirmItemView.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ShippingConfirmDetailView.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ShippingConfirmScrollView.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\BarcodeIssuancePage.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\CheckHolderPage.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ConnectingPopupPage.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditDriversStandPage.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditPage.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditSalesPage.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\InventoryCheckPage.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\LoadingPage.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\MainPage.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\OperatorPopupPage.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\PickingNoSaleReg.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ReceivePage.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SaleInspectionPage.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ScanDataCorrectionPage.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SendPage.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SettingPage.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ShelfNumerSaleInspectionPage.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ShippingConfirmPage.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\VersionPage.xaml.g.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfoInputs.cache
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfo.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CoreCompileInputs.cache
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\XamlC.stamp
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CopyComplete
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.dll
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.pdb
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.deps.json
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.dll
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.pdb
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.dll
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.pdb
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\Interop.Accessibility.dll
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csprojAssemblyReference.cache
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Interop.Accessibility.dll
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.ResolveComReference.cache
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\ColorsResourceDictionary.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\BarcodeIssuanceDetailView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\DisplayAlertMessage.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\DisplayAlertMessageCD.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandItemView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandProductDetailView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandScrollView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionItemView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionScrollView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditProductDetailView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesItemView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesProductDetailView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesScrollView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditShelfNumberDetailView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditShelfNumberItemView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditShelfNumberRowItemView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditShelfNumberScrollView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridItemView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InventoryCheckDetailView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InventoryCheckItemView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InventoryCheckScrollView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\PickingNoSaleDetailView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\PickingNoSaleItemView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\PickingNoSaleRowItemView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\PickingNoSaleScrollView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ProductDetailView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ProductInquiryDetailView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ProductInquiryItemView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ProductInquiryScrollView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SaleInspectionDetailView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SaleInspectionScrollView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ScanDataDetailView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ScanDataItemView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ScanInspectionItemView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionItemView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionScrollView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendProductDetailView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ShipingConfirmItemView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ShippingConfirmDetailView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ShippingConfirmScrollView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\BarcodeIssuancePage.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\CheckHolderPage.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ConnectingPopupPage.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditDriversStandPage.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditPage.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditSalesPage.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\InventoryCheckPage.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\LoadingPage.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\MainPage.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\OperatorPopupPage.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\PickingNoSaleReg.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ProductInquiryPage.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ReceivePage.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SaleInspectionPage.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ScanDataCorrectionPage.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SendPage.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SettingPage.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ShelfNumerSaleInspectionPage.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ShippingConfirmPage.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\VersionPage.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfoInputs.cache
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfo.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CoreCompileInputs.cache
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\XamlC.stamp
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CopyComplete
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.dll
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.pdb
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\WebOrderEntryDetailView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\WebOrderEntryItemView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\WebOrderEntryScrollView.xaml.g.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\WebOrderEntryPage.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.deps.json
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.dll
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaMobile.pdb
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.dll
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\GoDaSettings.pdb
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\bin\Debug\netstandard2.0\Interop.Accessibility.dll
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Interop.Accessibility.dll
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.ResolveComReference.cache
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\ColorsResourceDictionary.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\BarcodeIssuanceDetailView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\DisplayAlertMessage.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\DisplayAlertMessageCD.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandItemView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandProductDetailView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditDriversStandScrollView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionItemView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditInspectionScrollView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditProductDetailView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesItemView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesProductDetailView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditSalesScrollView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditShelfNumberDetailView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditShelfNumberItemView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditShelfNumberRowItemView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\EditShelfNumberScrollView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridItemView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InspectionGridView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InventoryCheckDetailView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InventoryCheckItemView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\InventoryCheckScrollView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\PickingNoSaleDetailView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\PickingNoSaleItemView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\PickingNoSaleRowItemView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\PickingNoSaleScrollView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ProductDetailView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ProductInquiryDetailView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ProductInquiryItemView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ProductInquiryScrollView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SaleInspectionDetailView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SaleInspectionScrollView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ScanDataDetailView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ScanDataItemView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ScanInspectionItemView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionItemView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendInspectionScrollView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\SendProductDetailView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ShipingConfirmItemView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ShippingConfirmDetailView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\ShippingConfirmScrollView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\WebOrderEntryDetailView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\WebOrderEntryItemView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Controls\WebOrderEntryScrollView.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\BarcodeIssuancePage.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\CheckConnectionPage.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\CheckHolderPage.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ConnectingPopupPage.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditDriversStandPage.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditPage.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\EditSalesPage.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\InventoryCheckPage.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\LoadingPage.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\MainPage.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\MessageDisplayPage.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\MessagePopupPage.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\OperatorPopupPage.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\PickingNoSaleReg.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ProductInquiryPage.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ReceivePage.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SaleInspectionPage.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ScanDataCorrectionPage.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SendPage.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\SettingPage.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ShelfNumerSaleInspectionPage.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\ShippingConfirmPage.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\VersionPage.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\Pages\WebOrderEntryPage.xaml.g.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfoInputs.cache
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.AssemblyInfo.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CoreCompileInputs.cache
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\XamlC.stamp
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.CopyComplete
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.dll
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.pdb
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.csproj.AssemblyReference.cache
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile\obj\Debug\netstandard2.0\GoDaMobile.GeneratedMSBuildEditorConfig.editorconfig

@@ -244,5 +244,21 @@ namespace GoDaMobile.ViewModel
                 await Page.Navigation.PushModalAsync(new NavigatablePage(page), false);
             });
         }
+        public ICommand ProductInquiryCommand
+        {
+            get => new Command(async () =>
+            {
+                var page = new ProductInquiryPage();
+                await Page.Navigation.PushModalAsync(new NavigatablePage(page), false);
+            });
+        }
+        public ICommand WebOrderEntryCommand
+        {
+            get => new Command(async () =>
+            {
+                var page = new WebOrderEntryPage();
+                await Page.Navigation.PushModalAsync(new NavigatablePage(page), false);
+            });
+        }
     }
 }

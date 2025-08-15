@@ -116,8 +116,7 @@ namespace GoDaMobile.Data
                 LastException = ex;
                 Navigation = navigation;
 
-                Disconnected?.Invoke(null, new ConnectEventArgs(null, false));
-
+                Disconnected?.Invoke(null, new ConnectEventArgs(null, false));               
                 throw ex;
             }
         }

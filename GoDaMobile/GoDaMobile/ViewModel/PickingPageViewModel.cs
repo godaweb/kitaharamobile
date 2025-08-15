@@ -9,10 +9,7 @@ using System.Collections.Generic;
 using System.Collections.ObjectModel;
 using System.ComponentModel;
 using System.Data;
-using System.Diagnostics;
-using System.Text;
 using System.Threading.Tasks;
-using System.Timers;
 using System.Windows.Input;
 using Xamarin.Essentials;
 using Xamarin.Forms;
@@ -39,6 +36,7 @@ namespace GoDaMobile.ViewModel
             StaffCode1 = source.StaffCode1;
             StaffCode2 = source.StaffCode2;
             StaffCode3 = source.StaffCode3;
+            StaffCode4 = source.StaffCode4;
             CustomerCodeTo = source.CustomerCodeTo;
         }
 
@@ -62,6 +60,7 @@ namespace GoDaMobile.ViewModel
         public string StaffCode1 { get; set; }
         public string StaffCode2 { get; set; }
         public string StaffCode3 { get; set; }
+        public string StaffCode4 { get; set; }
         public string CustomerCodeTo { get; set; }
     }
 
@@ -186,6 +185,7 @@ namespace GoDaMobile.ViewModel
         public string staffcode1 { get; set; }
         public string staffcode2 { get; set; }
         public string staffcode3 { get; set; }
+        public string staffcode4 { get; set; }
 
 
         /// <summary>
@@ -428,6 +428,15 @@ namespace GoDaMobile.ViewModel
             set
             {
                 staffcode3 = value;
+                OnPropertyChanged();
+            }
+        }
+        public string StaffCode4
+        {
+            get => staffcode4;
+            set
+            {
+                staffcode4 = value;
                 OnPropertyChanged();
             }
         }
@@ -716,6 +725,10 @@ namespace GoDaMobile.ViewModel
                             {
                                 ClearAll();
                                 JAN = string.Empty;
+                                using (var connection = SqlServer.Connect())
+                                {
+                                    connection.DeleteTempData("TempT売上集荷検品データ");
+                                }
                                 await Page.Navigation.PopModalAsync();
                             }
                         }
@@ -723,6 +736,10 @@ namespace GoDaMobile.ViewModel
                         {
                             ClearAll();
                             JAN = string.Empty;
+                            using (var connection = SqlServer.Connect())
+                            {
+                                connection.DeleteTempData("TempT売上集荷検品データ");
+                            }
                             await Page.Navigation.PopModalAsync();
                         }
                     });
@@ -2025,6 +2042,7 @@ namespace GoDaMobile.ViewModel
             StaffCode1 = null;
             StaffCode2 = null;
             StaffCode3 = null;
+            StaffCode4 = null;
             LocationNumber = "";
             whetherEOS = "";
             JAN = "";
@@ -2099,6 +2117,7 @@ namespace GoDaMobile.ViewModel
                 {
                     // 現在の条件を保存
                     whereCache = new WhereConditionsPK(this);
+                    string chkdatainTemp = "";
                     using (var connection = SqlServer.Connect())
                     {
                         // 20200228
@@ -2112,6 +2131,12 @@ namespace GoDaMobile.ViewModel
                         else
                         {
                             var code = GlobalSettings.Instance.Operator.Code;
+                            chkdatainTemp = connection.CheckDatainTemp(staffcode1, staffcode2, staffcode3, staffcode4, orderedDate,code);
+                            if (chkdatainTemp != "")
+                            {
+                                Page.DisplayAlert("", "検品中→" + chkdatainTemp + "", "YES");
+                                return false;
+                            }
                             if (!connection.InsertTempShelfNumberStaff(whereCache, code, BackgroundColor2Day, DisplayCode)) // 20201104_1 20201111
                             {
                                 Page.DisplayAlert("", "データが ありません !", "Ok"); // 20200827
@@ -2944,12 +2969,14 @@ namespace GoDaMobile.ViewModel
                     var stff1 = StaffCode1;
                     var stff2 = StaffCode2;
                     var stff3 = StaffCode3;
+                    var stff4 = StaffCode4;
                     btnExiclick = 0;
                     nextclick = 0;
                     ClearResult();
                     StaffCode1 = stff1;
                     StaffCode2 = stff2;
                     StaffCode3 = stff3;
+                    StaffCode4 = stff4;
                     FocusDisplayCondi(); //20220124
                 }
             });

@@ -1,0 +1,2 @@
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile.Android\obj\Release\71\MonoAndroid,Version=v7.1.AssemblyAttributes.cs
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaMobile.Android\obj\Release\71\GoDaMobile.Android.nuget.stamp

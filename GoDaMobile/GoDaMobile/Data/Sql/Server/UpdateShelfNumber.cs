@@ -79,7 +79,8 @@ namespace GoDaMobile.Data.Sql.Server
             string cond = conditions.CustomerCode != "" && conditions.CustomerCode != null ? " T受注ファイル.得意先コード = '" + conditions.CustomerCode + "' and " : "";
             cond += conditions.StaffCode != "" && conditions.StaffCode != null ? " T受注ファイル.担当者コード='" + conditions.StaffCode + "' and " : "";
             string str = "";
-            str = @" delete from temp受注ファイルB where OP='" + OPcode + @"'
+            //delete from temp受注ファイルB where OP='" + OPcode + @"'
+            str = @" 
  Insert  into temp受注ファイルB
  SELECT 
   ROW_NUMBER() OVER( Order by T受注ファイル.得意先コード,(case when isnumeric(left(C.棚番,1)) = 1 
@@ -129,7 +130,8 @@ T受注ファイル.完了フラグ != 1
 
 
             string str = "";
-            str = @" delete from temp受注ファイルB where OP='" + OPcode + @"'
+//            str = @" delete from temp受注ファイルB where OP='" + OPcode + @"'
+str=@" 
  Insert  into temp受注ファイルB
  SELECT 
   ROW_NUMBER() OVER( Order by T受注ファイル.得意先コード,
@@ -201,6 +203,18 @@ T受注ファイル.メーカーコード ,T受注ファイル.商品コード,T
             {
                 return true;
             }
+        }
+        public static string CheckDatainTemp( this ISqlServerConnection connection  ,string staffcode)
+        {
+            string res = "";
+            string str = @" select  top 1 OP,Tオペレーターマスタ.オペレーター名  from temp受注ファイルB 
+                                 left join Tオペレーターマスタ on temp受注ファイルB.OP = Tオペレーターマスタ.オペレーターコード   where temp受注ファイルB.OP='"+GlobalSettings.Instance.Operator.Code +"' and temp受注ファイルB.担当者コード='" + staffcode+"' "; 
+            using (var tb = connection.ExecuteQuery(str))
+                if (tb.Rows.Count != 0)
+                {
+                    res = tb.Rows[0]["オペレーター名"].ToString();
+                }
+            return res;
         }
     }
 }

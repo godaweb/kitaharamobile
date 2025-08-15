@@ -135,9 +135,9 @@ namespace GoDaMobile.Data.Sql.Server
             string day2str = "  ROW_NUMBER() OVER(ORDER BY Tドラスタ指示書データ.連番 ASC) AS RowNo, ";
             if (day2color == Color.Red)
                 day2str = " ROW_NUMBER() OVER(ORDER BY (isnull(T商品マスタ.現在在庫数,0)-isnull(T商品マスタ.受注残数,0)) desc) AS RowNo, ";
-
+            //delete from TempTドラスタ指示書データ where OP='" + OPcode + @"'
             string str = "";
-            str = @" delete from TempTドラスタ指示書データ where OP='" + OPcode + @"'
+            str = @" 
  Insert  into TempTドラスタ指示書データ 
  SELECT 
  " + day2str + @"

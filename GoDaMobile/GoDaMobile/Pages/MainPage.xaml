@@ -39,76 +39,83 @@
                         Margin="2"
                     Command="{Binding ExitCommand}" />
             </Grid>
-
-            <Button Text="入荷検品"
+            
+            <Grid BackgroundColor="White">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="40" />
+                    <RowDefinition Height="40" />
+                    <RowDefinition Height="40" />
+                    <RowDefinition Height="40" />
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <Button Text="入荷検品" Grid.Row="0" Grid.Column="0"
                     FontAttributes="Bold"
                     FontSize="Medium"
                     BackgroundColor="#92d050"
                     Command="{Binding PickingCommand}"
-                    Padding="8"
-                    Margin="0,0,0,25" />
+                     Margin="0,0,0,0"/>
 
-            <Button Text="売上検品"
+                <Button Text="売上検品" Grid.Row="1" Grid.Column="0"
                     FontAttributes="Bold"
                     FontSize="Medium"
                     BackgroundColor="#FE642E"
                     IsEnabled="False"
                     Command="{Binding CheckReceivedCommand}"
-                    Padding="8"
-                    Margin="0,0,0,0" />
+                     Margin="0,0,0,0"/>
 
-            <Button Text="棚番別売上検品"
+                <Button Text="棚番別売上検品" Grid.Row="2" Grid.Column="0"
                     FontAttributes="Bold"
                     FontSize="Medium"
                     BackgroundColor="RoyalBlue"
                     IsEnabled="False"
                     Command="{Binding ShelfNumberCommand}"
-                    Padding="8"
-                    Margin="0,0,0,0" />
-            <Button Text="ピッキング専用/売上登録なし"
+                     Margin="0,0,0,0" />
+
+                <Button Text="ピッキング専用/売上登録なし"  Grid.Row="3" Grid.Column="0"
                     FontAttributes="Bold"
                     FontSize="Medium"
                     BackgroundColor="#EB984E"
                     IsEnabled="False"
                     Command="{Binding PickingNoSaleCommand}"
-                    Padding="8"
-                    Margin="0,0,0,0" />
-            <Grid>
-                <Button Text="入荷検品修正" Grid.Row="0" Grid.Column="0"
-                    FontAttributes="Bold"
-                    FontSize="Medium"
-                    BackgroundColor="#66ffcc"
-                    IsEnabled="False"
-                    Command="{Binding EditCommand}" 
-                    Padding="8"
-                    Margin="0,0,0,25" />
-
-                <Button Text="売上検品修正" Grid.Row="0" Grid.Column="1"
-                    FontAttributes="Bold"
-                    FontSize="Medium"
-                    BackgroundColor="#ff0000"
-                    IsEnabled="False"
-                    Command="{Binding EditSalesCommand}" 
-                    Padding="8"
-                    Margin="0,0,0,25" />
+                    Margin="0,0,0,0"/>
             </Grid>
+
 
             <Grid BackgroundColor="White">
                 <Grid.RowDefinitions>
                     <RowDefinition Height="50" />
                     <RowDefinition Height="50" />
+                    <RowDefinition Height="50" />
                 </Grid.RowDefinitions>
                 <Grid.ColumnDefinitions>
                     <ColumnDefinition Width="5*" />
+                    <ColumnDefinition Width="5*" />
                 </Grid.ColumnDefinitions>
-                <Button Text="スキャンデータ修正" Grid.Row="0" Grid.Column="0"
+                <Button Text="仮受注入力" Grid.Row="0" Grid.Column="0"
+                    FontAttributes="Bold"
+                    FontSize="Medium"
+                    BackgroundColor="Red"
+                    IsEnabled="False"
+                    Command="{Binding WebOrderEntryCommand}"
+                        />
+                <Button Text="商品問合せ" Grid.Row="0" Grid.Column="1" 
+                    FontAttributes="Bold"
+                    FontSize="Medium"
+                    BackgroundColor="LightBlue"
+                    IsEnabled="False"
+                    Command="{Binding ProductInquiryCommand}"
+                        />
+
+                <Button Text="スキャンデータ修正" Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="2"
                     FontAttributes="Bold"
                     FontSize="Medium"
                     BackgroundColor="#FFFF00"
                     IsEnabled="False"
                     Command="{Binding ScanDataCorrectionCommand}"
                         />
-                <Button Text="バーコード発行" Grid.Row="1" Grid.Column="0"
+                <Button Text="バーコード発行" Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="2"
                     FontAttributes="Bold"
                     FontSize="Medium"
                     BackgroundColor="Blue"
@@ -119,8 +126,7 @@
 
             <Grid BackgroundColor="#d0d0d0">
                 <Grid.RowDefinitions>
-                    <!--<RowDefinition Height="50" />-->
-                    <RowDefinition Height="70" />
+                    <RowDefinition Height="60" />
                     <RowDefinition Height="50" />
                 </Grid.RowDefinitions>
                 <Grid.ColumnDefinitions>
@@ -128,15 +134,7 @@
                     <ColumnDefinition Width="5*" />
                 </Grid.ColumnDefinitions>
 
-                <!-- 1行目 -->
-                <!--<Grid Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="2">
-                    <Label                       
-                       Text="ドラスタ一括処理"
-                       FontSize="Medium"
-                       HorizontalOptions="CenterAndExpand"
-                       VerticalOptions="CenterAndExpand" />
-                </Grid>-->
-                <!-- 2行目 -->
+               
                 <Button Grid.Row="0" Grid.Column="0" x:Name="DriversStandA"
                     Text="1日目専用売上検品"
                     FontAttributes="Bold"
@@ -156,6 +154,7 @@
                     IsEnabled="False"                       
                     Command="{Binding EditDriversStandCommandC}"
                    />
+                
                 <Button Grid.Row="1" Grid.Column="0" x:Name="InventoryCheck"
                     Text="最終在庫確認" 
                     FontAttributes="Bold"
@@ -176,6 +175,27 @@
                     />
             </Grid>
 
+            <Grid>
+                <Button Text="入荷検品修正" Grid.Row="0" Grid.Column="0"
+                    FontAttributes="Bold"
+                    FontSize="Medium"
+                    BackgroundColor="#66ffcc"
+                    IsEnabled="False"
+                    Command="{Binding EditCommand}" 
+                    Padding="8"
+                    Margin="0,0,0,0" />
+
+                <Button Text="売上検品修正" Grid.Row="0" Grid.Column="1"
+                    FontAttributes="Bold"
+                    FontSize="Medium"
+                    BackgroundColor="#ff0000"
+                    IsEnabled="False"
+                    Command="{Binding EditSalesCommand}" 
+                    Padding="8"
+                    Margin="0,0,0,0" />
+            </Grid>
+            
+            
         </StackLayout>
 
     </StackLayout>

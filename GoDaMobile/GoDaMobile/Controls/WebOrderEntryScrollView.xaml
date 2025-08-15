@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ContentView xmlns="http://xamarin.com/schemas/2014/forms" 
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:c="clr-namespace:GoDaMobile.Controls"
+             x:Class="GoDaMobile.Controls.WebOrderEntryScrollView">
+    <ContentView.Resources>
+        <ResourceDictionary Source="../ColorsResourceDictionary.xaml" />
+    </ContentView.Resources>
+    <Frame BackgroundColor="{StaticResource TextColor}"
+           CornerRadius="0"
+           Padding="0,1,0,1">
+        <StackLayout Orientation="Vertical">
+            <Grid RowSpacing="0" ColumnSpacing="0"
+              BackgroundColor="{StaticResource LabelColor}">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="24" />
+                    <RowDefinition Height="24" />
+                </Grid.RowDefinitions>
+
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="8*" />
+                    <ColumnDefinition Width="5*" />
+                    <ColumnDefinition Width="5*" />
+                    <ColumnDefinition Width="8*" />
+                    <ColumnDefinition Width="5*" />
+                    <ColumnDefinition Width="5*" />
+                    <ColumnDefinition Width="5*" />
+                    <ColumnDefinition Width="5*" />
+                    <ColumnDefinition Width="5*" />
+                </Grid.ColumnDefinitions>
+
+                <!-- 1行目 受注番号 -->
+                <Label Grid.Row="0" Grid.Column="0"
+                   Text="得意先名"
+                   VerticalOptions="Center" />
+                <Label Grid.Row="0" Grid.Column="4" Grid.ColumnSpan="3"
+                   Text="回答名" 
+                   VerticalOptions="Center" />
+                <Label Grid.Row="0" Grid.Column="7" Grid.ColumnSpan="2"
+                   Text="受注日"
+                   VerticalOptions="Center" />
+
+
+                <!-- 2行目 発注番号  値-->
+                <Label Grid.Row="1" Grid.Column="0"
+                   Text="得意先"
+                   VerticalOptions="Center" />
+                <Label Grid.Row="1" Grid.Column="1"
+                   Text="担当"
+                   VerticalOptions="Center" />
+                <Label Grid.Row="1" Grid.Column="3"
+                   Text="納期"
+                   VerticalOptions="Center"
+                       HorizontalOptions="Center"/>
+                <Label Grid.Row="1" Grid.Column="5"
+                   Text="発"
+                   VerticalOptions="Center"/>
+                <Label Grid.Row="1" Grid.Column="6"
+                       Text="受注"
+                       VerticalOptions="Center"></Label>
+                <Label Grid.Row="1" Grid.Column="7" 
+                       Text="出荷"
+                       VerticalOptions="Center"></Label>
+                <Label Grid.Row="1" Grid.Column="8" 
+                       Text="受残"
+                       VerticalOptions="Center"></Label>
+            </Grid>
+
+            <!-- リスト部分  DataGridControl-->
+            <ScrollView x:Name="ScrollView"
+                    Orientation="Vertical"
+                    VerticalOptions="FillAndExpand"
+                    HorizontalOptions="FillAndExpand"
+                    BackgroundColor="LightGray"
+                    VerticalScrollBarVisibility="Always">
+                <StackLayout Orientation="Vertical"
+                         Spacing="0">
+                    <c:DataGridControl ItemsSource="{Binding Items}"
+                                   VerticalOptions="FillAndExpand">
+                        <c:DataGridControl.ItemTemplate>
+                            <DataTemplate>
+                                <c:WebOrderEntryItemView BindingContext="{Binding}" />
+                            </DataTemplate>
+                        </c:DataGridControl.ItemTemplate>
+                    </c:DataGridControl>
+                </StackLayout>
+            </ScrollView>
+        </StackLayout>
+    </Frame>
+</ContentView>

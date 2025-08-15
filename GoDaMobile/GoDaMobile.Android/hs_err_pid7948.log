@@ -1,0 +1,120 @@
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (malloc) failed to allocate 35936 bytes for Chunk::new
+# Possible reasons:
+#   The system is out of physical RAM or swap space
+#   The process is running with CompressedOops enabled, and the Java Heap may be blocking the growth of the native heap
+# Possible solutions:
+#   Reduce memory load on the system
+#   Increase physical memory or swap space
+#   Check if swap backing store is full
+#   Decrease Java heap size (-Xmx/-Xms)
+#   Decrease number of Java threads
+#   Decrease Java thread stack sizes (-Xss)
+#   Set larger code cache with -XX:ReservedCodeCacheSize=
+#   JVM is running with Unscaled Compressed Oops mode in which the Java heap is
+#     placed in the first 4GB address space. The Java Heap base address is the
+#     maximum limit for the native heap growth. Please use -XX:HeapBaseMinAddress
+#     to set the Java Heap base and to place the Java Heap above 4GB virtual address.
+# This output file may be truncated or incomplete.
+#
+#  Out of Memory Error (allocation.cpp:389), pid=7948, tid=0x000000000000434c
+#
+# JRE version: OpenJDK Runtime Environment (8.0) (build 1.8.0-25-microsoft-b00)
+# Java VM: OpenJDK 64-Bit Server VM (25.71-b00 mixed mode windows-amd64 compressed oops)
+# Failed to write core dump. Minidumps are not enabled by default on client versions of Windows
+#
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x0000000019a3d000):  JavaThread "C2 CompilerThread0" daemon [_thread_in_native, id=17228, stack(0x000000001a2c0000,0x000000001a3c0000)]
+
+Stack: [0x000000001a2c0000,0x000000001a3c0000]
+[error occurred during error reporting (printing stack bounds), id 0xc0000005]
+
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+
+
+Current CompileTask:
+C2:  15890   43       4       java.io.DataInputStream::readChar (40 bytes)
+
+
+---------------  P R O C E S S  ---------------
+
+Java Threads: ( => current thread )
+  0x0000000019a57000 JavaThread "Service Thread" daemon [_thread_blocked, id=1476, stack(0x000000001a6c0000,0x000000001a7c0000)]
+  0x0000000019a4a000 JavaThread "C1 CompilerThread3" daemon [_thread_in_native, id=23648, stack(0x000000001a5c0000,0x000000001a6c0000)]
+  0x0000000019a42000 JavaThread "C2 CompilerThread2" daemon [_thread_in_vm, id=34664, stack(0x000000001a4c0000,0x000000001a5c0000)]
+  0x0000000019a3f000 JavaThread "C2 CompilerThread1" daemon [_thread_blocked, id=43272, stack(0x000000001a3c0000,0x000000001a4c0000)]
+=>0x0000000019a3d000 JavaThread "C2 CompilerThread0" daemon [_thread_in_native, id=17228, stack(0x000000001a2c0000,0x000000001a3c0000)]
+  0x0000000019a3c800 JavaThread "Attach Listener" daemon [_thread_blocked, id=19492, stack(0x000000001a1c0000,0x000000001a2c0000)]
+  0x00000000199fa000 JavaThread "Signal Dispatcher" daemon [_thread_blocked, id=37924, stack(0x000000001a0c0000,0x000000001a1c0000)]
+  0x00000000199e0800 JavaThread "Finalizer" daemon [_thread_blocked, id=28616, stack(0x0000000019ec0000,0x0000000019fc0000)]
+  0x0000000002c66000 JavaThread "Reference Handler" daemon [_thread_blocked, id=19840, stack(0x0000000019dc0000,0x0000000019ec0000)]
+  0x0000000002b72800 JavaThread "main" [_thread_in_native, id=27268, stack(0x00000000029a0000,0x0000000002aa0000)]
+
+Other Threads:
+  0x0000000017be8800 VMThread [stack: 0x00000000198c0000,0x00000000199c0000] [id=44852]
+  0x0000000019a58000 WatcherThread [stack: 0x000000001a7c0000,0x000000001a8c0000] [id=12080]
+
+VM state:not at safepoint (normal execution)
+
+VM Mutex/Monitor currently owned by a thread: None
+
+heap address: 0x0000000081c00000, size: 2020 MB, Compressed Oops mode: 32-bit
+Narrow klass base: 0x0000000000000000, Narrow klass shift: 3
+Compressed class space size: 1073741824 Address: 0x0000000100000000
+
+Heap:
+ PSYoungGen      total 2048K, used 1194K [0x00000000d5f00000, 0x00000000d6180000, 0x0000000100000000)
+  eden space 1536K, 77% used [0x00000000d5f00000,0x00000000d602a8e8,0x00000000d6080000)
+  from space 512K, 0% used [0x00000000d6100000,0x00000000d6100000,0x00000000d6180000)
+  to   space 512K, 0% used [0x00000000d6080000,0x00000000d6080000,0x00000000d6100000)
+ ParOldGen       total 5632K, used 0K [0x0000000081c00000, 0x0000000082180000, 0x00000000d5f00000)
+  object space 5632K, 0% used [0x0000000081c00000,0x0000000081c00000,0x0000000082180000)
+ Metaspace       used 3384K, capacity 4480K, committed 4480K, reserved 1056768K
+  class space    used 363K, capacity 384K, committed 384K, reserved 1048576K
+
+Card table byte_map: [0x0000000012030000,0x0000000012430000] byte_map_base: 0x0000000011c22000
+
+Marking Bits: (ParMarkBitMap*) 0x00000000510b8f30
+ Begin Bits: [0x0000000012ee0000, 0x0000000014e70000)
+ End Bits:   [0x0000000014e70000, 0x0000000016e00000)
+
+Polling page: 0x00000000025f0000
+
+CodeCache: size=245760Kb used=1143Kb max_used=1143Kb free=244616Kb
+ bounds [0x0000000002c70000, 0x0000000002ee0000, 0x0000000011c70000]
+ total_blobs=289 nmethods=41 adapters=162
+ compilation: enabled
+
+Compilation events (10 events):
+Event: 11.931 Thread 0x0000000019a4a000 nmethod 37 0x0000000002d8c2d0 code [0x0000000002d8c440, 0x0000000002d8c698]
+Event: 11.931 Thread 0x0000000019a4a000   38       3       java.lang.CharacterDataLatin1::toUpperCaseEx (71 bytes)
+Event: 11.931 Thread 0x0000000019a4a000 nmethod 38 0x0000000002d8c750 code [0x0000000002d8c8c0, 0x0000000002d8cb70]
+Event: 13.180 Thread 0x0000000019a4a000   39       3       java.io.BufferedInputStream::getBufIfOpen (21 bytes)
+Event: 13.180 Thread 0x0000000019a4a000 nmethod 39 0x0000000002d8ccd0 code [0x0000000002d8ce40, 0x0000000002d8d088]
+Event: 13.180 Thread 0x0000000019a4a000   40  s    3       java.io.BufferedInputStream::read (49 bytes)
+Event: 13.181 Thread 0x0000000019a4a000 nmethod 40 0x0000000002d8d150 code [0x0000000002d8d2e0, 0x0000000002d8d838]
+Event: 13.181 Thread 0x0000000019a4a000   41       3       java.io.DataInputStream::readChar (40 bytes)
+Event: 13.181 Thread 0x0000000019a4a000 nmethod 41 0x0000000002d8da50 code [0x0000000002d8dbe0, 0x0000000002d8df88]
+Event: 13.181 Thread 0x0000000019a3d000   43       4       java.io.DataInputStream::readChar (40 bytes)
+
+GC Heap History (0 events):
+No events
+
+Deoptimization events (0 events):
+No events
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (8 events):
+Event: 0.911 Thread 0x0000000002b72800 Exception <a 'java/lang/NoSuchMethodError': Method sun.misc.Unsafe.defineClass(Ljava/lang/String;[BII)Ljava/lang/Class; name or signature does not match> (0x00000000d5f07cd8) thrown at [D:\j\worksp~1\openjd~3\jdk8u\hotspot\src\share\vm\prims\jni.cpp, line
+Event: 0.912 Thread 0x0000000002b72800 Exception <a 'java/lang/NoSuchMethodError': Method sun.misc.Unsafe.prefetchRead(Ljava/lang/Object;J)V name or signature does not match> (0x00000000d5f07fc0) thrown at [D:\j\worksp~1\openjd~3\jdk8u\hotspot\src\share\vm\prims\jni.cpp, line 4012]
+Event: 2.329 Thread 0x0000000002b72800 Exception <a 'java/security/PrivilegedActionException'> (0x00000000d5fb62a0) thrown at [D:\j\worksp~1\openjd~3\jdk8u\hotspot\src\share\vm\prims\jvm.cpp, line 1508]
+Event: 2.329 Thread 0x0000000002b72800 Exception <a 'java/security/PrivilegedActionException'> (0x00000000d5fb64b0) thrown at [D:\j\worksp~1\openjd~3\jdk8u\hotspot\src\share\vm\prims\jvm.cpp, line 1508]
+Event: 2.330 Thread 0x0000000002b72800 Exception <a 'java/security/PrivilegedActionException'> (0x00000000d5fc22d8) thrown at [D:\j\worksp~1\openjd~3\jdk8u\hotspot\src\share\vm\prims\jvm.cpp, line 1508]
+Event: 2.330 Thread 0x0000000002b72800 Exception <a 'java/security/PrivilegedActionException'> (0x00000000d5fc24e8) thrown at [D:\j\worksp~1\openjd~3\jdk8u\hotspot\src\share\vm\prims\jvm.cpp, line 1508]
+Event: 2.330 Thread 0x0000000002b72800 Exception <a 'java/security/PrivilegedActionException'> (0x00000000d5fc3c28) thrown at [D:\j\worksp~1\openjd~3\jdk8u\hotspot\src\share\vm\prims\jvm.cpp, line 1508]
+Event: 2.330 Thread 0x0000000002b72800 Exception <a 'java/security/PrivilegedActionException'> (0x00000000d5fc3e38) thrown at [D:\j\worksp~1\openjd~3\jdk8u\hotspot\src\share\vm\prims\jvm.cpp, line 1508]

@@ -1,0 +1,191 @@
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.deps.json
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.dll
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.pdb
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csproj.CoreCompileInputs.cache
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfoInputs.cache
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfo.cs
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\XamlC.stamp
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.dll
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.pdb
+D:\git11\goda-mobile-master_20191027\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csprojAssemblyReference.cache
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.deps.json
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.dll
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.pdb
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csproj.CoreCompileInputs.cache
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfoInputs.cache
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfo.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\XamlC.stamp
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.dll
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.pdb
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csprojAssemblyReference.cache
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.deps.json
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.dll
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.pdb
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csproj.CoreCompileInputs.cache
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfoInputs.cache
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfo.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\XamlC.stamp
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.dll
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.pdb
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200214\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csprojAssemblyReference.cache
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.deps.json
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.dll
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.pdb
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csproj.CoreCompileInputs.cache
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfoInputs.cache
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfo.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\XamlC.stamp
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.dll
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.pdb
+C:\My Data\Projects\GoDa\goda-mobile-master_20200214\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csprojAssemblyReference.cache
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.deps.json
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.dll
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.pdb
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csproj.CoreCompileInputs.cache
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfoInputs.cache
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfo.cs
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\XamlC.stamp
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.dll
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.pdb
+C:\MyData\Projects\Japan Project\goda-mobile-master_20200218\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csprojAssemblyReference.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.deps.json
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.pdb
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csprojAssemblyReference.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csproj.CoreCompileInputs.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfoInputs.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfo.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\XamlC.stamp
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200218\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.pdb
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.deps.json
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.pdb
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csprojAssemblyReference.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csproj.CoreCompileInputs.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfoInputs.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfo.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\XamlC.stamp
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200226\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.pdb
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.deps.json
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.pdb
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csproj.CoreCompileInputs.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfoInputs.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfo.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\XamlC.stamp
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.pdb
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_20200227\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csprojAssemblyReference.cache
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.deps.json
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.dll
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.pdb
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csprojAssemblyReference.cache
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csproj.CoreCompileInputs.cache
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfoInputs.cache
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfo.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\XamlC.stamp
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.dll
+D:\Projects\Japan Development\Project file\goda-mobile-master_20200228\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.pdb
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.deps.json
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.dll
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.pdb
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csproj.CoreCompileInputs.cache
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfoInputs.cache
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfo.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\XamlC.stamp
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.dll
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.pdb
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.deps.json
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.dll
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.pdb
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csprojAssemblyReference.cache
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csproj.CoreCompileInputs.cache
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfoInputs.cache
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfo.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\XamlC.stamp
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.dll
+D:\Projects\Japan Development\Project file\goda-mobile-master1\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.pdb
+D:\Projects\Japan Development\Project file\goda-mobile-master\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csprojAssemblyReference.cache
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.deps.json
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.dll
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.pdb
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csproj.CoreCompileInputs.cache
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfoInputs.cache
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfo.cs
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\XamlC.stamp
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.dll
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.pdb
+D:\Projects\Japan Development\Project file\goda-mobile-master3\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csprojAssemblyReference.cache
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.deps.json
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.dll
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.pdb
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csprojAssemblyReference.cache
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csproj.CoreCompileInputs.cache
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfoInputs.cache
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfo.cs
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\XamlC.stamp
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.dll
+C:\Users\Thiri Thaung Win\Desktop\goda-mobile-master\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.pdb
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.deps.json
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.pdb
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csprojAssemblyReference.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfoInputs.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfo.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csproj.CoreCompileInputs.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\XamlC.stamp
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.pdb
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.deps.json
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.pdb
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csprojAssemblyReference.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfoInputs.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfo.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csproj.CoreCompileInputs.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\XamlC.stamp
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.pdb
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.deps.json
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.dll
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.pdb
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csprojAssemblyReference.cache
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfoInputs.cache
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfo.cs
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csproj.CoreCompileInputs.cache
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\XamlC.stamp
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.dll
+C:\MyData\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.pdb
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.deps.json
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.dll
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.pdb
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csproj.AssemblyReference.cache
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.GeneratedMSBuildEditorConfig.editorconfig
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfoInputs.cache
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfo.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csproj.CoreCompileInputs.cache
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\XamlC.stamp
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.dll
+C:\MyData\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.pdb
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.deps.json
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.dll
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.pdb
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfoInputs.cache
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfo.cs
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csproj.CoreCompileInputs.cache
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\XamlC.stamp
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.dll
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.pdb
+C:\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csprojAssemblyReference.cache
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.deps.json
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.dll
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaSettings\bin\Debug\netstandard2.0\GoDaSettings.pdb
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfoInputs.cache
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.AssemblyInfo.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csproj.CoreCompileInputs.cache
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\XamlC.stamp
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.dll
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.pdb
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.GeneratedMSBuildEditorConfig.editorconfig

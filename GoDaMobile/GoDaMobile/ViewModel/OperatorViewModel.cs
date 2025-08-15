@@ -8,7 +8,7 @@ namespace GoDaMobile.ViewModel
     {
         private string code;
         private string name;
-
+        private string msg;
 
         public string Code
         {
@@ -26,6 +26,16 @@ namespace GoDaMobile.ViewModel
             set
             {
                 name = value;
+                OnPropertyChanged();
+            }
+        }
+
+        public string Msg
+        {
+            get { return msg; }
+            set
+            {
+                msg = value;
                 OnPropertyChanged();
             }
         }

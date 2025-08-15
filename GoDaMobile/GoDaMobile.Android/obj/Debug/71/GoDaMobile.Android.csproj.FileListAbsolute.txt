@@ -1,0 +1,2 @@
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile.Android\obj\Debug\71\MonoAndroid,Version=v7.1.AssemblyAttributes.cs
+C:\My Data\Projects\GoDa\goda-mobile-master_20191027\GoDaMobile\GoDaMobile.Android\obj\Debug\71\GoDaMobile.Android.nuget.stamp

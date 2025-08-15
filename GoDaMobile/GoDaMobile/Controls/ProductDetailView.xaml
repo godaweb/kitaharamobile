@@ -153,7 +153,7 @@
         </Frame>
 
         <!-- メーカー品番 -->
-        <Frame Grid.Row="2" Grid.Column="1" Grid.ColumnSpan="3"
+        <Frame Grid.Row="2" Grid.Column="1" Grid.ColumnSpan="4"
                    CornerRadius="0"
                    Padding="2">
 
@@ -177,7 +177,7 @@
         </Frame>
 
         <!-- 品名 -->
-        <Frame Grid.Row="3" Grid.Column="1" Grid.ColumnSpan="5"
+        <Frame Grid.Row="3" Grid.Column="1" Grid.ColumnSpan="4"
                    CornerRadius="0"
                    Padding="2">
 
@@ -186,7 +186,13 @@
                        VerticalOptions="Center" />
 
         </Frame>
-
+        <Button Grid.Row="3" Grid.Column="5" 
+                    BackgroundColor="Brown"
+                    TextColor="White"
+                    Text="MENU"
+                    Padding="0"
+                    Margin="2"
+                    Command="{Binding MenuTapped}" />
         <!-- 在庫数 -->
         <Frame Grid.Row="4" Grid.Column="0"
                    BackgroundColor="{StaticResource LabelColor}"

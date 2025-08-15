@@ -95,6 +95,8 @@
                 <ColumnDefinition Width="5*" />
                 <ColumnDefinition Width="3*" />
                 <ColumnDefinition Width="5*" />
+                <ColumnDefinition Width="3*" />
+                <ColumnDefinition Width="5*" />
             </Grid.ColumnDefinitions>
             <Frame Grid.Row="0" Grid.Column="0" 
                HorizontalOptions="FillAndExpand"
@@ -195,7 +197,52 @@
                 </c:DataGridEntry>
             </Frame>
 
+            <Frame Grid.Row="0" Grid.Column="6" 
+               HorizontalOptions="FillAndExpand"
+               BackgroundColor="{Binding ButtonColor}"
+               CornerRadius="0"
+               Padding="0">
+                <Label Text="担"
+                   TextColor="{StaticResource TextColor}"
+                   VerticalOptions="CenterAndExpand"
+                   HorizontalOptions="CenterAndExpand">
+                </Label>
+            </Frame>
+            <Frame Grid.Row="0" Grid.Column="7" 
+               BorderColor="{StaticResource EntryBorderColor}"
+                BackgroundColor="{Binding backColorForProcessNumber}"
+               CornerRadius="0"
+               Padding="2">
+                <c:DataGridEntry x:Name="StaffCode4Entry"
+                             Text="{Binding StaffCode4, Mode=TwoWay}"
+                             ReturnCommand="{Binding DisplayCodeReturnCommand}"                            
+                             Keyboard="Numeric"
+                             MaxLength="10"
+                             HorizontalOptions="FillAndExpand"
+                             VerticalOptions="CenterAndExpand"
+                             FontSize="Small">
+                    <c:DataGridEntry.Behaviors>
+                        <b:EventTriggerBehavior EventName="TextChanged">
+                            <b:InvokeCommandAction Command="{Binding DisplayCodeChangedCommand}"
+                                               CommandParameter="{Reference StaffCode4Entry}" />
+                        </b:EventTriggerBehavior>
+                    </c:DataGridEntry.Behaviors>
+                </c:DataGridEntry>
+            </Frame>
+
         </Grid>
+
+        <!-- 終了ボタン -->
+        <Button Grid.Row="1" Grid.Column="8" Grid.RowSpan="3"
+                BackgroundColor="{Binding ButtonColor}"
+                Padding="0"
+                Margin="2"
+                TextColor="{StaticResource TextColor}"
+                Text="絞込"
+                Command="{Binding RunQuery}"
+                />
+
+       
 
         <Grid Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="8" ColumnSpacing="0" Margin="0" BackgroundColor="White">
             <Grid.RowDefinitions>
@@ -314,19 +361,7 @@
 
         <!-- 得意先名 updated by TTW 20200219 -->
 
-
-        <!-- 終了ボタン -->
-        <Button Grid.Row="1" Grid.Column="8" Grid.RowSpan="3"
-                BackgroundColor="{Binding ButtonColor}"
-                Padding="0"
-                Margin="2"
-                TextColor="{StaticResource TextColor}"
-                Text="絞込"
-                Command="{Binding RunQuery}"
-                />
-
         <!-- 担当者 -->
-
 
         <!-- 棚番ラベル -->
         <Frame Grid.Row="4" Grid.Column="0" Grid.RowSpan="2"
@@ -391,7 +426,7 @@
 
 
         <!-- EOSかどうか -->
-        <Frame Grid.Row="4" Grid.Column="4" Grid.ColumnSpan="5" Grid.RowSpan="2"
+        <Frame Grid.Row="4" Grid.Column="4" Grid.ColumnSpan="4" Grid.RowSpan="2"
                CornerRadius="0"
                BorderColor="{StaticResource EntryBorderColor}"
                 BackgroundColor="{Binding backColorForProcessNumber}"
@@ -414,7 +449,13 @@
             </c:DataGridEntry>
         </Frame>
 
-
+        <Button Grid.Row="4" Grid.Column="8" Grid.RowSpan="2"
+                BackgroundColor="{Binding ButtonColor}"
+                Padding="0"
+                Margin="2"
+                TextColor="{StaticResource TextColor}"
+                 Text="終了"                
+                Command="{Binding EndTappedCommand}" />
 
         <!-- 商品名ラベル -->
         <Frame Grid.Row="6" Grid.Column="0" 
@@ -528,7 +569,7 @@
                    VerticalOptions="Center"
                    HorizontalOptions="Start" />
         </Frame>
-
+        
         <Frame Grid.Row="8" Grid.Column="6" Grid.ColumnSpan="3"
                CornerRadius="0"
                Padding="0">
@@ -538,14 +579,7 @@
                VerticalOptions="CenterAndExpand"
                HorizontalOptions="Start" />
         </Frame>
-        <Button Grid.Row="7" Grid.Column="8" Grid.RowSpan="2"
-                BackgroundColor="{Binding ButtonColor}"
-                Padding="0"
-                Margin="2"
-                TextColor="{StaticResource TextColor}"
-                 Text="終了"
-                
-                Command="{Binding EndTappedCommand}" />
+      
         <!-- JANコードラベル -->
         <Frame Grid.Row="9" Grid.Column="0" 
                BackgroundColor="{Binding ButtonColor}"

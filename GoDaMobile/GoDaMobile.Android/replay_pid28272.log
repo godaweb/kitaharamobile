@@ -1,0 +1,10 @@
+JvmtiExport can_access_local_variables 0
+JvmtiExport can_hotswap_or_post_breakpoint 0
+JvmtiExport can_post_on_exceptions 0
+# 112 ciObject found
+ciMethod sun/text/normalizer/NormalizerImpl getNorm32 (I)J 4097 1 5632 0 -1
+ciMethod sun/text/normalizer/IntTrie getCodePointValue (I)I 4097 1 6329 0 0
+ciMethod sun/text/normalizer/Trie getRawOffset (IC)I 4097 1 7839 0 -1
+ciMethod sun/text/normalizer/Trie getBMPOffset (C)I 0 0 1 0 -1
+ciMethod sun/text/normalizer/Trie getCodePointOffset (I)I 4097 1 6905 0 0
+ciMethodData sun/text/normalizer/NormalizerImpl getNorm32 (I)J 2 6020 orig 264 248 205 228 84 0 0 0 0 208 193 25 23 0 0 0 0 120 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 77 68 79 32 101 120 116 114 97 32 100 97 116 97 32 108 111 99 107 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 177 171 0 0 1 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 7 0 2 0 0 0 48 0 0 0 255 255 255 255 5 0 7 0 0 0 0 0 data 6 0x70005 0x2db 0x19886940 0x129c 0x0 0x0 oops 1

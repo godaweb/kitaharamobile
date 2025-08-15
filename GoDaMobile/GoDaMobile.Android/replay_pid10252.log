@@ -1,0 +1,20 @@
+JvmtiExport can_access_local_variables 0
+JvmtiExport can_hotswap_or_post_breakpoint 0
+JvmtiExport can_post_on_exceptions 0
+# 101 ciObject found
+ciMethod java/lang/AbstractStringBuilder newCapacity (I)I 969 1 250 0 -1
+instanceKlass java/lang/Throwable$PrintStreamOrWriter
+instanceKlass sun/text/normalizer/ICUData
+instanceKlass sun/text/normalizer/NormalizerImpl
+instanceKlass sun/text/UCompactIntArray
+instanceKlass sun/text/IntHashtable
+instanceKlass java/text/RBCollationTables$BuildAPI
+instanceKlass java/text/RBTableBuilder
+instanceKlass java/text/RBCollationTables
+instanceKlass sun/util/resources/LocaleData$1
+instanceKlass sun/util/resources/LocaleData
+instanceKlass sun/util/locale/provider/LocaleResources
+instanceKlass java/util/Collections$UnmodifiableList$1
+instanceKlass sun/util/locale/provider/SPILocaleProviderAdapter$1
+instanceKlass java/util/Collections$EmptyIterator
+instanceKlass sun/util/locale/LanguageTag

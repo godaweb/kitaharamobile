@@ -1,0 +1,144 @@
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (malloc) failed to allocate 480104 bytes for AllocateHeap
+# Possible reasons:
+#   The system is out of physical RAM or swap space
+#   The process is running with CompressedOops enabled, and the Java Heap may be blocking the growth of the native heap
+# Possible solutions:
+#   Reduce memory load on the system
+#   Increase physical memory or swap space
+#   Check if swap backing store is full
+#   Decrease Java heap size (-Xmx/-Xms)
+#   Decrease number of Java threads
+#   Decrease Java thread stack sizes (-Xss)
+#   Set larger code cache with -XX:ReservedCodeCacheSize=
+#   JVM is running with Unscaled Compressed Oops mode in which the Java heap is
+#     placed in the first 4GB address space. The Java Heap base address is the
+#     maximum limit for the native heap growth. Please use -XX:HeapBaseMinAddress
+#     to set the Java Heap base and to place the Java Heap above 4GB virtual address.
+# This output file may be truncated or incomplete.
+#
+#  Out of Memory Error (memory/allocation.inline.hpp:61), pid=20076, tid=0x000000000000880c
+#
+# JRE version:  (8.0) (build )
+# Java VM: OpenJDK 64-Bit Server VM (25.71-b00 mixed mode windows-amd64 compressed oops)
+# Failed to write core dump. Minidumps are not enabled by default on client versions of Windows
+#
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x00000000035d2800):  JavaThread "Unknown thread" [_thread_in_vm, id=34828, stack(0x0000000003090000,0x0000000003190000)]
+
+Stack: [0x0000000003090000,0x0000000003190000]
+[error occurred during error reporting (printing stack bounds), id 0xc0000005]
+
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+
+
+---------------  P R O C E S S  ---------------
+
+Java Threads: ( => current thread )
+
+Other Threads:
+
+=>0x00000000035d2800 (exited) JavaThread "Unknown thread" [_thread_in_vm, id=34828, stack(0x0000000003090000,0x0000000003190000)]
+
+VM state:not at safepoint (not fully initialized)
+
+VM Mutex/Monitor currently owned by a thread: None
+
+heap address: 0x0000000081c00000, size: 2020 MB, Compressed Oops mode: 32-bit
+Narrow klass base: 0x0000000000000000, Narrow klass shift: 3
+Compressed class space size: 1073741824 Address: 0x0000000100000000
+
+GC Heap History (0 events):
+No events
+
+Deoptimization events (0 events):
+No events
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (0 events):
+No events
+
+Events (0 events):
+No events
+
+
+Dynamic libraries:
+0x00007ff605300000 - 0x00007ff605307000 	C:\Program Files\Android\Jdk\microsoft_dist_openjdk_1.8.0.25\bin\keytool.EXE
+0x00007ffccd5a0000 - 0x00007ffccd790000 	C:\WINDOWS\SYSTEM32\ntdll.dll
+0x00007ffcccc80000 - 0x00007ffcccd32000 	C:\WINDOWS\System32\KERNEL32.DLL
+0x00007ffccb2c0000 - 0x00007ffccb565000 	C:\WINDOWS\System32\KERNELBASE.dll
+0x00007ffcc8080000 - 0x00007ffcc810f000 	C:\WINDOWS\SYSTEM32\apphelp.dll
+0x00007ffc3a470000 - 0x00007ffc3a902000 	C:\WINDOWS\SYSTEM32\AcLayers.DLL
+0x00007ffccbe20000 - 0x00007ffccbebe000 	C:\WINDOWS\System32\msvcrt.dll
+0x00007ffccc7e0000 - 0x00007ffccc974000 	C:\WINDOWS\System32\USER32.dll
+0x00007ffccb570000 - 0x00007ffccb591000 	C:\WINDOWS\System32\win32u.dll
+0x00007ffccbd40000 - 0x00007ffccbd66000 	C:\WINDOWS\System32\GDI32.dll
+0x00007ffccaed0000 - 0x00007ffccb066000 	C:\WINDOWS\System32\gdi32full.dll
+0x00007ffccb090000 - 0x00007ffccb12e000 	C:\WINDOWS\System32\msvcp_win.dll
+0x00007ffccb130000 - 0x00007ffccb22a000 	C:\WINDOWS\System32\ucrtbase.dll
+0x00007ffccc000000 - 0x00007ffccc052000 	C:\WINDOWS\System32\SHLWAPI.dll
+0x00007ffccc1f0000 - 0x00007ffccc525000 	C:\WINDOWS\System32\combase.dll
+0x00007ffccc610000 - 0x00007ffccc730000 	C:\WINDOWS\System32\RPCRT4.dll
+0x00007ffcca520000 - 0x00007ffcca5a0000 	C:\WINDOWS\System32\bcryptPrimitives.dll
+0x00007ffccc730000 - 0x00007ffccc7d3000 	C:\WINDOWS\System32\ADVAPI32.dll
+0x00007ffccc080000 - 0x00007ffccc117000 	C:\WINDOWS\System32\sechost.dll
+0x0000000000ee0000 - 0x0000000000ee3000 	C:\WINDOWS\SYSTEM32\sfc.dll
+0x00007ffcb3a10000 - 0x00007ffcb3a99000 	C:\WINDOWS\SYSTEM32\WINSPOOL.DRV
+0x00007ffcca460000 - 0x00007ffcca471000 	C:\WINDOWS\System32\kernel.appcore.dll
+0x00007ffccb230000 - 0x00007ffccb256000 	C:\WINDOWS\System32\bcrypt.dll
+0x00007ffcc8c00000 - 0x00007ffcc8cf0000 	C:\WINDOWS\SYSTEM32\PROPSYS.dll
+0x00007ffccd490000 - 0x00007ffccd555000 	C:\WINDOWS\System32\OLEAUT32.dll
+0x00007ffccd3e0000 - 0x00007ffccd489000 	C:\WINDOWS\System32\shcore.dll
+0x00007ffcc9950000 - 0x00007ffcc998a000 	C:\WINDOWS\SYSTEM32\IPHLPAPI.DLL
+0x00007ffcc6150000 - 0x00007ffcc6161000 	C:\WINDOWS\SYSTEM32\sfc_os.DLL
+0x00007ffccc120000 - 0x00007ffccc14e000 	C:\WINDOWS\System32\IMM32.DLL
+0x00007ffcb98f0000 - 0x00007ffcb991f000 	C:\Program Files\Android\Jdk\microsoft_dist_openjdk_1.8.0.25\bin\jli.dll
+0x00007ffcb0820000 - 0x00007ffcb0aa4000 	C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.18362.1198_none_9e820b57e45ad92f\COMCTL32.dll
+0x0000000057180000 - 0x0000000057251000 	C:\Program Files\Android\Jdk\microsoft_dist_openjdk_1.8.0.25\bin\MSVCR100.dll
+0x00000000555e0000 - 0x00000000556b1000 	C:\Program Files\Android\Jdk\microsoft_dist_openjdk_1.8.0.25\jre\bin\msvcr100.dll
+0x00000000541e0000 - 0x0000000054a25000 	C:\Program Files\Android\Jdk\microsoft_dist_openjdk_1.8.0.25\jre\bin\server\jvm.dll
+0x00007ffccc160000 - 0x00007ffccc168000 	C:\WINDOWS\System32\PSAPI.DLL
+0x00007ffcc8df0000 - 0x00007ffcc8dfa000 	C:\WINDOWS\SYSTEM32\VERSION.dll
+0x00007ffcc5f10000 - 0x00007ffcc5f34000 	C:\WINDOWS\SYSTEM32\WINMM.dll
+0x00007ffcc4700000 - 0x00007ffcc472d000 	C:\WINDOWS\SYSTEM32\winmmbase.dll
+0x00007ffccad30000 - 0x00007ffccad7a000 	C:\WINDOWS\System32\cfgmgr32.dll
+0x00007ffcbe120000 - 0x00007ffcbe129000 	C:\WINDOWS\SYSTEM32\WSOCK32.dll
+0x00007ffccbf90000 - 0x00007ffccbfff000 	C:\WINDOWS\System32\WS2_32.dll
+0x00007ffcb9340000 - 0x00007ffcb934f000 	C:\Program Files\Android\Jdk\microsoft_dist_openjdk_1.8.0.25\jre\bin\verify.dll
+0x00007ffc94ad0000 - 0x00007ffc94af9000 	C:\Program Files\Android\Jdk\microsoft_dist_openjdk_1.8.0.25\jre\bin\java.dll
+0x00007ffc94a10000 - 0x00007ffc94a26000 	C:\Program Files\Android\Jdk\microsoft_dist_openjdk_1.8.0.25\jre\bin\zip.dll
+
+VM Arguments:
+jvm_args: -Dapplication.home=C:\Program Files\Android\Jdk\microsoft_dist_openjdk_1.8.0.25 -Xms8m 
+java_command: sun.security.tools.keytool.Main -list -v -keystore C:\\Users\\Thiri Thaung Win\\AppData\\Local\\Xamarin\\Mono for Android\\Keystore\\Xamarin20200911_1\\Xamarin20200911_1.keystore -alias Xamarin20200911_1
+java_class_path (initial): C:\Program Files\Android\Jdk\microsoft_dist_openjdk_1.8.0.25/lib/tools.jar;C:\Program Files\Android\Jdk\microsoft_dist_openjdk_1.8.0.25/classes
+Launcher Type: SUN_STANDARD
+
+Environment Variables:
+JAVA_HOME=C:\Program Files\Android\Jdk\microsoft_dist_openjdk_1.8.0.25
+PATH=C:\Program Files\Android\Jdk\microsoft_dist_openjdk_1.8.0.25\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files (x86)\Intel\Intel(R) Management Engine Components\DAL;C:\Program Files\Intel\Intel(R) Management Engine Components\DAL;C:\Program Files (x86)\Intel\Intel(R) Management Engine Components\IPT;C:\Program Files\Intel\Intel(R) Management Engine Components\IPT;C:\Program Files\Microsoft\Web Platform Installer\;C:\Program Files (x86)\Microsoft ASP.NET\ASP.NET Web Pages\v1.0\;C:\Program Files (x86)\Windows Kits\8.0\Windows Performance Toolkit\;C:\Program Files\Microsoft SQL Server\110\Tools\Binn\;C:\Program Files\Microsoft SQL Server\110\DTS\Binn\;C:\Program Files (x86)\Microsoft SQL Server\110\Tools\Binn\;C:\Program Files (x86)\Microsoft SQL Server\110\Tools\Binn\ManagementStudio\;C:\Program Files (x86)\Microsoft Visual Studio 10.0\Common7\IDE\PrivateAssemblies\;C:\Program Files (x86)\Microsoft SQL Server\110\DTS\Binn\;C:\Program Files\Intel\WiFi\bin\;C:\Program Files\Common Files\Intel\WirelessCommon\;C:\Program Files\dotnet\;C:\Program Files\Microsoft SQL Server\130\Tools\Binn\;C:\Program Files (x86)\Microsoft SQL Server\150\DTS\Binn\;C:\Program Files (x86)\GrapeCity\SAManager\;C:\Program Files (x86)\Microsoft SQL Server\100\Tools\Binn\;C:\Program Files\Microsoft SQL Server\100\Tools\Binn\;C:\Program Files\Microsoft SQL Server\100\DTS\Binn\;C:\Program Files\Git\cmd;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Users\Thiri Thaung Win\AppData\Local\Microsoft\WindowsApps;C:\Users\Thiri Thaung Win\AppData\Local\GitHubDesktop\bin;C:\Users\Thiri Thaung Win\.dotnet\tools
+USERNAME=Thiri Thaung Win
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 142 Stepping 10, GenuineIntel
+
+
+
+---------------  S Y S T E M  ---------------
+
+OS: Windows 10.0 , 64 bit Build 18362 (10.0.18362.1110)
+
+CPU:total 8 (initial active 8) (4 cores per cpu, 2 threads per core) family 6 model 142 stepping 10, cmov, cx8, fxsr, mmx, sse, sse2, sse3, ssse3, sse4.1, sse4.2, popcnt, avx, avx2, aes, clmul, erms, 3dnowpref, lzcnt, ht, tsc, tscinvbit, bmi1, bmi2, adx
+
+Memory: 4k page, physical 8270308k(258608k free), swap 33436132k(10132k free)
+
+vm_info: OpenJDK 64-Bit Server VM (25.71-b00) for windows-amd64 JRE (1.8.0-25-microsoft-b00), built on Feb  7 2019 20:09:14 by "builder" with MS VC++ 10.0 (VS2010)
+
+time: Thu Nov 19 15:05:51 2020
+timezone: Myanmar Standard Time
+elapsed time: 5 seconds (0d 0h 0m 5s)
+

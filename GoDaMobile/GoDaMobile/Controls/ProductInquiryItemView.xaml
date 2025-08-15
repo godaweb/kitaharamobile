@@ -1,0 +1,183 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ContentView xmlns="http://xamarin.com/schemas/2014/forms" 
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:b="clr-namespace:GoDaMobile.Behaviors"
+             xmlns:c="clr-namespace:GoDaMobile.Controls"
+             xmlns:vm="clr-namespace:GoDaMobile.ViewModel"
+             xmlns:converter="clr-namespace:GoDaMobile.Converters"
+             x:Class="GoDaMobile.Controls.ProductInquiryItemView">
+
+    <ContentView.Resources>
+        <ResourceDictionary Source="../ColorsResourceDictionary.xaml" />
+    </ContentView.Resources>
+
+    <c:GestureGrid RowSpacing="0" ColumnSpacing="0"
+                   InputTransparent="False"
+                   CascadeInputTransparent="True"
+                   Margin="0"
+                   Tapped="{Binding ItemTappedCommand}"
+                   SwipeLeft="{Binding ItemSwipeLeftCommand}"
+                   SwipeRight="{Binding ItemSwipeRightCommand}"
+                   BackgroundColor="{Binding BackGroundColor}" 
+                   >
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="24" />
+            <RowDefinition Height="1" />
+            <RowDefinition Height="24" />
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="8*" />
+            <ColumnDefinition Width="5*" />
+            <ColumnDefinition Width="4*" />
+            <ColumnDefinition Width="8*" />
+            <ColumnDefinition Width="4*" />
+            <ColumnDefinition Width="4*" />
+            <ColumnDefinition Width="4*" />
+            <ColumnDefinition Width="5*" />
+            <ColumnDefinition Width="5*" />
+        </Grid.ColumnDefinitions>
+
+        <!-- 得意先名 -->
+        <Frame Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="3"
+               InputTransparent="True"
+               CornerRadius="0"
+               BorderColor="Black"
+               Padding="0">
+            <Label Text="{Binding CustomerName }"
+               BackgroundColor="White"
+               VerticalOptions="Center"
+               HorizontalOptions="Start" />
+        </Frame>
+        <!-- 受注番号 -->
+        <Frame Grid.Row="0" Grid.Column="3" Grid.ColumnSpan="4"
+               InputTransparent="True"
+               CornerRadius="0"
+               BorderColor="Black"
+               Padding="0">
+            <Label 
+               Text="{Binding AnswerName }"
+               BackgroundColor="White"
+               VerticalOptions="Center"
+               HorizontalOptions="Start" />
+        </Frame>
+        <!--受注日-->
+        <Frame Grid.Row="0" Grid.Column="7" Grid.ColumnSpan="2"
+               InputTransparent="True"
+               CornerRadius="0"
+               BorderColor="Black"
+               Padding="0">
+            <Label  Text="{Binding OrderDate }"
+               BackgroundColor="White"
+               VerticalOptions="Center"
+               HorizontalOptions="CenterAndExpand" />
+        </Frame>
+        <Label Grid.Row="1" Grid.Column="0"></Label>
+        <!-- 得意先-->
+        <Frame Grid.Row="2" Grid.Column="0"
+               InputTransparent="True"
+               CornerRadius="0"
+               BorderColor="Black"
+               Padding="0">
+            <Label Text="{Binding CustomerCD}"
+               BackgroundColor="White"
+               VerticalOptions="Center"
+               HorizontalOptions="Center"
+               />
+        </Frame>
+        <!-- 担当-->
+        <Frame Grid.Row="2" Grid.Column="1"  
+               InputTransparent="True"
+               CornerRadius="0"
+               BorderColor="Black"
+               Padding="0">
+            <Label Text="{Binding StaffCode}"
+                            BackgroundColor="White"
+               VerticalOptions="Center"
+               HorizontalOptions="Center">
+            </Label>
+        </Frame>
+        <Frame Grid.Row="2" Grid.Column="2"
+               InputTransparent="True"
+                BorderColor="Black"
+               CornerRadius="0" Padding="0">
+            <Label Text="{Binding OrderClass}"           
+                             BackgroundColor="White"
+               VerticalOptions="Center"
+               HorizontalOptions="Center">
+            </Label>
+        </Frame>
+        <!--発注番号-->
+        <Frame Grid.Row="2" Grid.Column="3" 
+               InputTransparent="True"
+                BorderColor="Black"
+               CornerRadius="0" Padding="0">
+            <Label Text="{Binding Answerduedate}"          
+                             BackgroundColor="White"
+               VerticalOptions="Center"
+               HorizontalOptions="Center">
+            </Label>
+        </Frame>
+        <Frame Grid.Row="2" Grid.Column="4"
+               InputTransparent="True"
+               CornerRadius="0"
+               BorderColor="Black"
+               Padding="0">
+            <Label Text="{Binding SaleMark}"
+               InputTransparent="True"
+               VerticalOptions="Center"
+               HorizontalOptions="CenterAndExpand" />
+        </Frame>
+        <!-- 発 -->
+        <Frame Grid.Row="2" Grid.Column="5"
+               InputTransparent="True"
+               CornerRadius="0"
+               BorderColor="Black"
+               Padding="0">
+            <Label 
+               Text="{Binding Departure}"
+               InputTransparent="True"
+               VerticalOptions="Center"
+               HorizontalOptions="CenterAndExpand" />
+        </Frame>
+        <!-- 値 -->
+        <Frame Grid.Row="2" Grid.Column="6"
+               InputTransparent="True"
+               CornerRadius="0"
+               BorderColor="Black"
+               Padding="0">
+            <Label 
+               Text="{Binding OrderReceived}"
+               InputTransparent="True"
+               VerticalOptions="Center"               
+               HorizontalOptions="CenterAndExpand" />
+        </Frame>
+        <!-- 受注残 -->
+        <Frame Grid.Row="2" Grid.Column="7" 
+               InputTransparent="True"
+               CornerRadius="0"
+               BorderColor="Black"
+               Padding="0">
+            <Label 
+               Text="{Binding Shipping}"
+               InputTransparent="True"
+               VerticalOptions="Center"
+               HorizontalOptions="CenterAndExpand" />
+        </Frame>
+
+        <Frame Grid.Row="2" Grid.Column="8" 
+               InputTransparent="True"
+               CornerRadius="0"
+               BorderColor="Black"
+               Padding="0">
+            <Label 
+               Text="{Binding ReceiveBalance}"
+               InputTransparent="True"
+               VerticalOptions="Center"
+               HorizontalOptions="CenterAndExpand" />
+        </Frame>
+
+    </c:GestureGrid>
+
+</ContentView>

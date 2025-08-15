@@ -4,12 +4,15 @@ using GoDaMobile.Data;
 using GoDaMobile.Data.Sql.Server;
 using GoDaMobile.Pages;
 using GoDaMobile.Services;
+using GoDaMobile.Settings;
+using Plugin.Connectivity;
 using System;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
 using System.ComponentModel;
 using System.Data;
 using System.Linq;
+using System.Net.NetworkInformation;
 using System.Text;
 using System.Text.RegularExpressions;
 using System.Threading.Tasks;
@@ -118,6 +121,9 @@ namespace GoDaMobile.ViewModel
         private int numberOfRemaining;
 
         private int pressC = 0; // 20200807
+
+        private int Ccode = 0; // 20220906
+        private string Cname = ""; 
 
         /// <summary>
         ///     明細一覧
@@ -558,7 +564,33 @@ namespace GoDaMobile.ViewModel
                 }
             });
         }
+       private static bool pingable = false;
+       private static Ping pinger = null;
 
+        public static bool PingHost(string nameOrAddress, Page pg)
+        {
+            //bool pingable = false;
+            //Ping pinger = null;
+            try
+            {
+                pinger = new Ping();
+                PingReply reply = pinger.Send(nameOrAddress);
+                pingable = reply.Status == IPStatus.Success;
+            }
+            catch (PingException px)
+            {
+                MessagePopupPage.PushPopupAsync(pg.Navigation, px.Message);
+            }
+            finally
+            {
+                if (pinger != null)
+                {
+                    pinger.Dispose();
+                }
+            }
+
+            return pingable;
+        }
 
         /// <summary>
         ///     得意先コードが変更されたとき。
@@ -571,22 +603,63 @@ namespace GoDaMobile.ViewModel
                 {
                     if (!string.IsNullOrWhiteSpace(CustomerCode))
                     {
-                        using (var connection = SqlServer.Connect())
+                        if (CustomerCode.Length <= 6)
                         {
-                            var customer = connection.SearchCustomer(CustomerCode);
-                        if (customer != null && !string.IsNullOrEmpty(customer["略名"].ToString()))
-                        {
-                            CustomerName = customer["略名"].ToString();
-                            StaffCode = customer["担当者コード"].ToString();
-                                // ClearAll(); // 20200624
-                                //JAN = string.Empty;
-                                if (JAN == null || JAN == "")
-                                    FocusJan();
-                                else
-                                   await OnBarcodeChanged(BarcodeInputType.Unknown);
-                                return;
+                            using (var connection = SqlServer.Connect())
+                            {
+                                var customer = connection.SearchCustomer(CustomerCode);
+                                if (customer != null && !string.IsNullOrEmpty(customer["略名"].ToString()))
+                                {
+                                    CustomerName = customer["略名"].ToString();
+                                    StaffCode = customer["担当者コード"].ToString();
+                                    // ClearAll(); // 20200624
+                                    //JAN = string.Empty;
+                                    if (JAN == null || JAN == "")
+                                        FocusJan();
+                                    else
+                                        await OnBarcodeChanged(BarcodeInputType.Unknown);
+                                    return;
+                                }
                             }
                         }
+                        else
+                        {
+                            MessagePopupPage.PushPopupAsync(Page.Navigation, "７桁の得意先は売上できません！");
+                            FocusCustomerCD();
+                        }
+
+                        #region
+                        //if (CrossConnectivity.Current.IsConnected)
+                        //{
+                        //    if (PingHost(ApplicationSettings.Instance.GetValue<SqlServerSetting>().Source, Page))
+                        //    {
+                        //        using (var connection = SqlServer.Connect())
+                        //        {
+                        //            var customer = connection.SearchCustomer(CustomerCode);
+                        //            if (customer != null && !string.IsNullOrEmpty(customer["略名"].ToString()))
+                        //            {
+                        //                CustomerName = customer["略名"].ToString();
+                        //                StaffCode = customer["担当者コード"].ToString();
+                        //                // ClearAll(); // 20200624
+                        //                //JAN = string.Empty;
+                        //                if (JAN == null || JAN == "")
+                        //                    FocusJan();
+                        //                else
+                        //                    await OnBarcodeChanged(BarcodeInputType.Unknown);
+                        //                return;
+                        //            }
+                        //        }
+                        //    }
+                        //    else
+                        //    {
+                        //        MessagePopupPage.PushPopupAsync(Page.Navigation, "サーバー更新順番待ちです。\n 数秒お待ちください！ SQL");
+                        //    }
+                        //}
+                        //else
+                        //{
+                        //    MessagePopupPage.PushPopupAsync(Page.Navigation, "サーバー更新順番待ちです。\n 数秒お待ちください！ Internet");
+                        //}
+                        #endregion
                     }
                 }
                 finally
@@ -656,6 +729,31 @@ namespace GoDaMobile.ViewModel
                                 return;
                             }
                         }
+                        #region
+                        //if (CrossConnectivity.Current.IsConnected)
+                        //{
+                        //    if (PingHost(ApplicationSettings.Instance.GetValue<SqlServerSetting>().Source, Page))
+                        //    {
+                        //        using (var connection = SqlServer.Connect())
+                        //        {
+                        //            var staff = connection.SearchStaff(StaffCode);
+                        //            if (staff != null)
+                        //            {
+                        //                StaffName = staff["担当者名"].ToString();
+                        //                return;
+                        //            }
+                        //        }
+                        //    }
+                        //    else
+                        //    {
+                        //        MessagePopupPage.PushPopupAsync(Page.Navigation, "サーバー更新順番待ちです。\n 数秒お待ちください！ SQL");
+                        //    }
+                        //}
+                        //else
+                        //{
+                        //    MessagePopupPage.PushPopupAsync(Page.Navigation, "サーバー更新順番待ちです。\n 数秒お待ちください！ Internet");
+                        //}
+                        #endregion
                     }
                 }
                 finally
@@ -870,6 +968,7 @@ namespace GoDaMobile.ViewModel
         public event PropertyChangedEventHandler PropertyChanged;
 
         public string BarcodeData { get; set; }
+        public static string source = ApplicationSettings.Instance.GetValue<SqlServerSetting>().Source;
         /// <summary>
         ///     初期化処理を実行します。
         /// </summary>
@@ -950,66 +1049,7 @@ namespace GoDaMobile.ViewModel
         /// </summary>
         /// <param name="sender"></param>
         /// <param name="e"></param>
-        //private async void OnScanned(object sender, ScannerEventArgs e)
-        //{
-        //    await Task.Delay(2000); // 20200716
-        //    // ページがアクティブ
-        //    if (!IsPageActive)
-        //    {
-        //        return;
-        //    }
-
-        //    // オペレーター未選択の回避
-        //    if (GlobalSettings.Instance.Operator == null)
-        //    {
-        //        return;
-        //    }
-
-        //    // 前回のスキャンから2秒経過しないとスキャンしない
-        //    if ((DateTime.Now - lastScanTime) < TimeSpan.FromSeconds(2d))
-        //    {
-        //        return;
-        //    }
-        //    lastScanTime = DateTime.Now;
-
-        //    // 読み込み方式を設定
-        //    barcodeInputType = BarcodeInputType.Hardware;
-
-        //    // バイブレーション
-        //    Vibration.Vibrate(TimeSpan.FromMilliseconds(100));
-
-        //    // 13桁に補正(先頭0対策)
-        //    //JAN = e.Code.PadLeft(13, '0');
-        //    //string jancode = "";
-        //    if (e.Code.Length == 6) // 20200713
-        //    {
-        //        CustomerCode = e.Code;
-        //    }
-        //    else
-        //    {
-        //        JAN = e.Code.PadLeft(13, '0');
-        //        //bool resultj = jancode.Any(x => !char.IsLetter(x));
-        //        //await Page.DisplayAlert("JAN check", jancode, "ok");
-
-        //        if (JAN.Length == 13)//20200710
-        //        {
-        //           // JAN = jancode;
-        //            scannedJan = JAN;
-        //            if (janbak == null) // added by TTW 20200724
-        //                janbak = JAN;
-        //            //else if (janbak == JAN)
-        //            //    janbackup = janbak;
-        //            //else
-        //            //    janbackup = JAN;
-        //            // バーコード処理
-        //          //  await Page.DisplayAlert("Testing", JAN, "Ok"); // 20200721
-        //            await OnBarcodeChanged(BarcodeInputType.Hardware);
-        //        }
-        //        else
-        //            JAN = String.Empty;//20200710
-        //    }
-        //}
-
+      
         private async void OnScanned(string code)
         {
             bool res = IsAllLetters(code);
@@ -1076,287 +1116,8 @@ namespace GoDaMobile.ViewModel
         ///     バーコードが変更されたとき。
         /// </summary>
        
-        private async Task OnBarcodeChanged_20211028(BarcodeInputType inputType)
-        {
-            if (processing)
-            {
-                return;
-            }
-            if (inputType == BarcodeInputType.Keyboard && scannedJan == JAN)
-            {
-                return;
-            }
-            processing = true;
+      
 
-            try
-            {
-                //20200601
-                // if (janbackup != janbak && Items.Count != 0 && CustomerCode != null)
-                if (JAN != null && items.Count != 0) //20210521
-                {
-                    janbak = janbak == null || janbak == "" ? JAN : janbak;
-                    foreach (var i in items)
-                    {
-                        i.IsReadOnly = false;
-                    }
-                    //return;
-                }
-
-                if (JAN != janbak && Items.Count != 0 && CustomerCode != null)
-                {
-                    await Page.DisplayAlert("警告", "確定していません！", "戻る");
-                    JAN = janbak;
-                    return;
-                }
-                //  else if (janbackup != janbak && CustomerCode == null)
-                 if (JAN != janbak && CustomerCode == null)
-                {
-                    // 現在の情報を保存
-                    if (!await Save())
-                    {
-                        return;
-                    }
-                }
-                if (janbak != null && inputType != BarcodeInputType.Unknown) // 20200814  
-                {
-                    if (Items.Count != 0 && CustomerCode != null)
-                    {
-                        Items[0].NumberOfSold += 1;
-                        return;
-                    }
-                }
-                //
-                // バーコード以外のデータを消去
-                Device.BeginInvokeOnMainThread(() =>
-                {
-                    ClearResult();
-                });
-
-                using (var connection = SqlServer.Connect())
-                {
-                    // JANコードおよび商品コードによる商品検索
-                    DataRow row = null;
-                    if (!String.IsNullOrEmpty(JAN))
-                    { row = connection.SearchProduct(JAN); }
-                    else if (!string.IsNullOrEmpty(ProductCode))
-                        row = connection.SearchJAN(ProductCode);
-
-                    if (row == null)
-                    {
-                        Device.BeginInvokeOnMainThread(async () =>
-                        {
-                            await Page.DisplayAlert("検索", "JANコードまたは商品コードが見つかりませんでした。", "OK");
-                            janbak = null; // 20200723
-                        });
-                        return;
-                    }
-                    else
-                    {
-                        var productCode = row["商品コード"].ToString();
-
-                        Device.BeginInvokeOnMainThread(() =>
-                        {
-                            JAN = row["バーコード"].ToString().Trim();
-                            MakerCode = row["規格"].ToString();
-                            ProductCode = row["商品コード"].ToString();
-                            ProductName = row["商品名"].ToString();
-                            LocationNumber = row["棚番"].ToString();
-                            NumberOfStock = row["現在在庫数"] is DBNull ? 0 : (int)decimal.Parse(row["現在在庫数"].ToString());
-                            int OrderBack = row["受注残数"] is DBNull ? 0 : (int)decimal.Parse(row["受注残数"].ToString());
-                            NumberOfFree = NumberOfStock - OrderBack;
-                            NumberOfRemaining = row["発注残数"] is DBNull ? 0 : (int)decimal.Parse(row["発注残数"].ToString());
-                            Barcode = row["バーコード"].ToString().Trim();
-                        });
-
-                        var rows = connection.SearchSendData(productCode, CustomerCode, StaffCode);
-                        var items = new ObservableCollection<SendPageItemViewModel>();
-                        //items.Clear();
-                        var customerMatchedIndex = 0;
-                        Decimal UriRuiSu = 0;
-                        Decimal SirRuiSu = 0;
-                        Decimal Su = 0;
-                        Decimal HatSu = 0;
-                        Decimal SirKei = 0;
-                        string sign = "";
-
-                        foreach (var r in rows)
-                        {
-                            UriRuiSu = r["売上累計数"] == null ? 0 : Convert.ToDecimal(r["売上累計数"].ToString());
-                            SirRuiSu = r["仕入累計数"] == null ? 0 : Convert.ToDecimal(r["仕入累計数"].ToString());
-                            Su = r["数量"] == null ? 0 : Convert.ToDecimal(r["数量"].ToString());
-                            HatSu = r["発注数"] == null ? 0 : Convert.ToDecimal(r["発注数"].ToString());
-                            SirKei = r["仕入合計"] == null ? 0 : Convert.ToDecimal(r["仕入合計"].ToString());
-                            bool read = false;
-                            if (UriRuiSu > 0 & Su == 0)
-                            {
-                                sign = "×";
-                            }
-                            if (HatSu > 0 & SirRuiSu == 0)
-                            {
-                                sign = "＊";
-                            }
-                            else
-                            {
-                                if (HatSu > 0 & HatSu > SirRuiSu)
-                                {
-                                    sign = "▲";
-                                }
-                                else
-                                {
-                                    if (HatSu > 0 & HatSu == SirRuiSu & !(SirRuiSu - SirKei).Equals(0))
-                                    {
-                                        sign = "×";
-                                    }
-                                    else
-                                    {
-                                        if (HatSu > 0 & HatSu == SirRuiSu)
-                                        {
-                                            sign = "◎";
-                                        }
-                                        else
-                                        {
-                                            sign = " ";
-                                        }
-                                    }
-                                }
-                            }
-                            if (String.IsNullOrWhiteSpace(CustomerCode))
-                            {
-                                read = true;
-                            }
-
-                            // モデルを生成
-                            var item = new SendPageItemViewModel(this)
-                            {
-                                ReceiveOrderNo = r["受注番号"] == null ? 0 : (int)decimal.Parse(r["受注番号"].ToString()),
-                                ReceiveOrderLineNo = r["受注行番号"] == null ? 0 : (int)decimal.Parse(r["受注行番号"].ToString()),
-                                PurchaseOrderNo = r["発注番号"] == null ? 0 :  (int)decimal.Parse(r["発注番号"].ToString()),
-                                PurchaseOrderLineNo = r["発注行番号"] == null ? 0 :  (int)decimal.Parse(r["発注行番号"].ToString()),
-                                OperatorCode = r["担当者コード"].ToString(),
-                                OperatorName = r["担当者名"].ToString(),
-                                CustomerCode = r["得意先コード"].ToString(),
-                                CustomerName = r["得名"].ToString(),
-                                PurchaseName = r["仕名"].ToString(),
-                                NumberOfOrderRemaining = r["発注残数"] == null ? 0 : (int)decimal.Parse(r["発注残数"].ToString()),
-                                NumberOfReceived = r["受注数"] == null ? 0 : (int)decimal.Parse(r["受注数"].ToString()),
-                                NumberOfInspection = r["検数"] == null ? 0 : (int)decimal.Parse(r["検数"].ToString()),
-                                NumberOfPurchase = r["仕数"] == null ? 0 : (int)decimal.Parse(r["仕数"].ToString()),
-                                NumberOfRemaining = r["受残"] == null ? 0 : (int)decimal.Parse(r["受残"].ToString()),
-                                SalesTypeCode = r["売上区分コード"] == null ? 0 : int.Parse(r["売上区分コード"].ToString()),
-                                NumberOfSold = r["売数"] == null ? 0 : (int)decimal.Parse(r["売数"].ToString()),
-                                NumberOfCheckedSold = r["売数"] == null ? 0 : (int)decimal.Parse(r["売数"].ToString()), // added by TTW 20200408
-                                Sign = sign,
-                                IsReadOnly = read,
-                            };
-                            if (item.SalesTypeCode == 4)
-                                item.StaffStr = "直送です！";
-                            else
-                                item.StaffStr = "";
-                            item.IsChecked = item.NumberOfSold > 0 ? false : true; // added by TTW 20200408
-                                                                                   // 発注有無区分が0以外のときのみ発注番号を表示する 
-                            var hasPurchaseOrder = int.Parse(r["発注有無区分"].ToString());
-                            if (hasPurchaseOrder == 0)
-                            {
-                                item.PurchaseOrderNo = null;
-                                item.PurchaseOrderLineNo = null;
-                            }
-                            if (item.NumberOfPurchase < item.NumberOfRemaining && hasPurchaseOrder != 0) // 20200713
-                            {
-                                item.PurchaseBackgroundColor = Color.Red;
-                            }
-                            //if (item.NumberOfRemaining == item.NumberOfSold)
-                            //{
-                            //    await TextToSpeech.SpeakAsync("検品OKです");  // 20200430
-                            //}
-
-                            // 背景色を選択
-                            item.ChoiceBackgroundColor();
-
-                            // アイテム背景色が赤の場合は登録しない
-                            if (item.BackgroundColor != SendPageItemViewModel.differentCustomColor)
-                            {
-                                // コレクションに追加
-                                if (item.CustomerCode == CustomerCode)
-                                {
-                                    // 指定された得意先コードと同じときは、先頭から順に挿入
-                                    items.Insert(customerMatchedIndex++, item);
-                                }
-                                else
-                                {
-                                    // 末尾に追加
-                                    items.Add(item);
-                                }
-                            }
-                        }
-
-                        Device.BeginInvokeOnMainThread(async () =>
-                        {
-                        // 明細一覧を更新
-                        Items = items;
-
-                        // 明細が見つからない場合
-                        if (items.Count == 0)
-                            {
-                            // 長いバイブレーション
-                            Vibration.Vibrate(TimeSpan.FromMilliseconds(500));
-                                await Page.DisplayAlert("検索", "検索結果がありません。", "OK");
-                                ClearAllData(); //20210119
-                                return;
-                            }
-                            else
-                            {
-                            // 確認バイブレーション
-                            Vibration.Vibrate(TimeSpan.FromMilliseconds(100));
-
-
-                                // 1行目がブルーの時のみ売数に1を初期表示
-                                //if (Items[0].IsEqualsCustomer & Items[0].NumberOfSold == 0) //20211022
-                                //{
-                                //    Items[0].NumberOfSold += 1;
-                                //}
-                            }
-
-                        // 明細トップへスクロール
-                        var inspection = Page.FindByName<SendInspectionScrollView>("Details");
-                            var scrollView = inspection.FindByName<ScrollView>("ScrollView");
-                            await scrollView.ScrollToAsync(0, 0, false);
-
-                        // バーコード欄を選択状態に設定
-                        var detail = Page.FindByName<SendProductDetailView>("Detail");
-                            var janEntry = detail.FindByName<DataGridJanEntry>("JanEntry");
-                            if (!string.IsNullOrEmpty(janEntry.Text))
-                            {
-                                janEntry.CursorPosition = 0;
-                                janEntry.SelectionLength = janEntry.Text.Length;
-                            }
-
-                        // フォーカスを逃がしてキーボードを隠す
-                        janEntry.Unfocus();
-                        });
-                    }
-                }
-            }
-            catch (NotSupportedException)
-            {
-                Device.BeginInvokeOnMainThread(async () =>
-                {
-                    await Page.DisplayAlert("重複", "JANコードが重複して登録されています。", "OK");
-                });
-            }
-            catch (Exception ex)
-            {
-                Device.BeginInvokeOnMainThread(async () =>
-                {
-                    await Page.DisplayAlert("エラー", "エラーが発生しました。\n" + ex.Message, "OK");
-                });
-            }
-            finally
-            {
-                processing = false;
-                // 入力種別を初期化
-                barcodeInputType = BarcodeInputType.Unknown;
-            }
-        }
         private async Task OnBarcodeChanged(BarcodeInputType inputType)
         {
             if (processing)
@@ -1371,249 +1132,294 @@ namespace GoDaMobile.ViewModel
 
             try
             {
-                //20200601
-                // if (janbackup != janbak && Items.Count != 0 && CustomerCode != null)
-                if (JAN != janbak && Items.Count != 0 && CustomerCode != null)
-                {
-                    await Page.DisplayAlert("警告", "確定していません！", "戻る");
-                    JAN = janbak;
-                    return;
-                }
-                //  else if (janbackup != janbak && CustomerCode == null)
-                else if (JAN != janbak && CustomerCode == null)
-                {
-                    // 現在の情報を保存
-                    if (!await Save())
-                    {
-                        return;
-                    }
-                }
-                else if (janbak != null && inputType != BarcodeInputType.Unknown) // 20200814
-                {
-                    if (Items.Count != 0 && CustomerCode != null)
-                    {
-                        Items[0].NumberOfSold += 1;
-                        return;
-                    }
-                }
-                //
-                // バーコード以外のデータを消去
-                Device.BeginInvokeOnMainThread(() =>
-                {
-                    ClearResult();
-                });
-
-                using (var connection = SqlServer.Connect())
-                {
-                    // JANコードおよび商品コードによる商品検索
-                    DataRow row = null;
-                    if (!String.IsNullOrEmpty(JAN))
-                    { row = connection.SearchProduct(JAN); }
-                    else if (!string.IsNullOrEmpty(ProductCode))
-                        row = connection.SearchJAN(ProductCode);
-
-                    if (row == null)
-                    {
-                        Device.BeginInvokeOnMainThread(async () =>
+               // if (CrossConnectivity.Current.IsConnected)
+              //  {
+                   // if (PingHost(ApplicationSettings.Instance.GetValue<SqlServerSetting>().Source, Page))
+                    //{
+                        if (JAN != janbak && Items.Count != 0 && CustomerCode != null)
                         {
-                            await Page.DisplayAlert("検索", "JANコードまたは商品コードが見つかりませんでした。", "OK");
-                            janbak = null; // 20200723
-                        });
-                        return;
-                    }
-                    else
-                    {
-                        var productCode = row["商品コード"].ToString();
+                            await Page.DisplayAlert("警告", "確定していません！", "戻る");
+                            JAN = janbak;
+                            return;
+                        }
 
+                        else if (JAN != janbak && CustomerCode == null)
+                        {
+                            // 現在の情報を保存
+                            if (!await Save())
+                            {
+                                return;
+                            }
+                        }
+                        else if (janbak != null && inputType != BarcodeInputType.Unknown) // 20200814
+                        {
+                            if (Items.Count != 0 && CustomerCode != null)
+                            {
+                                using (var connection = SqlServer.Connect())
+                                {
+                                    DataRow res = null;
+                                    if (!String.IsNullOrEmpty(JAN))
+                                        res = connection.CheckData(JAN);
+                                    else if (!string.IsNullOrEmpty(ProductCode))
+                                        res = connection.CheckData(ProductCode);
+
+                                    if (res != null)
+                                    {
+                                        Ccode = int.Parse(res["商分類Ｃコード"].ToString()); // 20220906
+                                        Cname = res["商分類Ｃ名"].ToString();
+                                        await MessagePopupPage.PushPopupAsync(Page.Navigation, res["商分類Ｃ名"].ToString());
+                                    }
+                                    Items[0].NumberOfSold += 1;
+                                }
+                                return;
+                            }
+                        }
+                        //
+                        // バーコード以外のデータを消去
                         Device.BeginInvokeOnMainThread(() =>
                         {
-                            JAN = row["バーコード"].ToString().Trim();
-                            MakerCode = row["規格"].ToString();
-                            ProductCode = row["商品コード"].ToString();
-                            ProductName = row["商品名"].ToString();
-                            LocationNumber = row["棚番"].ToString();
-                            NumberOfStock = row["現在在庫数"] is DBNull ? 0 : (int)decimal.Parse(row["現在在庫数"].ToString());
-                            int OrderBack = row["受注残数"] is DBNull ? 0 : (int)decimal.Parse(row["受注残数"].ToString());
-                            NumberOfFree = NumberOfStock - OrderBack;
-                            NumberOfRemaining = row["発注残数"] is DBNull ? 0 : (int)decimal.Parse(row["発注残数"].ToString());
-                            Barcode = row["バーコード"].ToString().Trim();
+                            ClearResult();
                         });
-
-                        var rows = connection.SearchSendData(productCode, CustomerCode, StaffCode);
-                        var items = new ObservableCollection<SendPageItemViewModel>();
-                        //items.Clear();
-                        var customerMatchedIndex = 0;
-                        Decimal UriRuiSu = 0;
-                        Decimal SirRuiSu = 0;
-                        Decimal Su = 0;
-                        Decimal HatSu = 0;
-                        Decimal SirKei = 0;
-                        string sign = "";
-                       // string AnsName = "";
-                        foreach (var r in rows)
-                        {
-                            UriRuiSu = r["売上累計数"] == null ? 0 : Convert.ToDecimal(r["売上累計数"].ToString());
-                            SirRuiSu = r["仕入累計数"] == null ? 0 : Convert.ToDecimal(r["仕入累計数"].ToString());
-                            Su = r["数量"] == null ? 0 : Convert.ToDecimal(r["数量"].ToString());
-                            HatSu = r["発注数"] == null ? 0 : Convert.ToDecimal(r["発注数"].ToString());
-                            SirKei = r["仕入合計"] == null ? 0 : Convert.ToDecimal(r["仕入合計"].ToString());
-                            
-                            bool read = false;
-                            if (UriRuiSu > 0 & Su == 0)
+                      //  if (pinger.Send(source).Status == IPStatus.Success)
+                       // {
+                            using (var connection = SqlServer.Connect())
                             {
-                                sign = "×";
-                            }
-                            if (HatSu > 0 & SirRuiSu == 0)
-                            {
-                                sign = "＊";
-                            }
-                            else
-                            {
-                                if (HatSu > 0 & HatSu > SirRuiSu)
+                                DataRow res = null;
+                                if (!String.IsNullOrEmpty(JAN))
+                                    res = connection.CheckData(JAN);
+                                else if (!string.IsNullOrEmpty(ProductCode))
+                                    res = connection.CheckData(ProductCode);
+                                if (res != null)
                                 {
-                                    sign = "▲";
+                                    Ccode = int.Parse(res["商分類Ｃコード"].ToString()); // 20220906
+                                    Cname = res["商分類Ｃ名"].ToString();
+                                    await MessagePopupPage.PushPopupAsync(Page.Navigation, res["商分類Ｃ名"].ToString());
+                                }
+
+                                // JANコードおよび商品コードによる商品検索
+                                DataRow row = null;
+                                if (!String.IsNullOrEmpty(JAN))
+                                { row = connection.SearchProduct(JAN); }
+                                else if (!string.IsNullOrEmpty(ProductCode))
+                                    row = connection.SearchJAN(ProductCode);
+
+                                if (row == null)
+                                {
+                                    Device.BeginInvokeOnMainThread(async () =>
+                                    {
+                                        await Page.DisplayAlert("検索", "JANコードまたは商品コードが見つかりませんでした。", "OK");
+                                        janbak = null; // 20200723
+                                });
+                                    return;
                                 }
                                 else
                                 {
-                                    if (HatSu > 0 & HatSu == SirRuiSu & !(SirRuiSu - SirKei).Equals(0))
+                                    var productCode = row["商品コード"].ToString();
+
+                                    Device.BeginInvokeOnMainThread(() =>
                                     {
-                                        sign = "×";
-                                    }
-                                    else
+                                        JAN = row["バーコード"].ToString().Trim();
+                                        MakerCode = row["規格"].ToString();
+                                        ProductCode = row["商品コード"].ToString();
+                                        ProductName = row["商品名"].ToString();
+                                        LocationNumber = row["棚番"].ToString();
+                                        NumberOfStock = row["現在在庫数"] is DBNull ? 0 : (int)decimal.Parse(row["現在在庫数"].ToString());
+                                        int OrderBack = row["受注残数"] is DBNull ? 0 : (int)decimal.Parse(row["受注残数"].ToString());
+                                        NumberOfFree = NumberOfStock - OrderBack;
+                                        NumberOfRemaining = row["発注残数"] is DBNull ? 0 : (int)decimal.Parse(row["発注残数"].ToString());
+                                        Barcode = row["バーコード"].ToString().Trim();
+                                    });
+
+                                    var rows = connection.SearchSendData(productCode, CustomerCode, StaffCode);
+                                    var items = new ObservableCollection<SendPageItemViewModel>();
+                                    //items.Clear();
+                                    var customerMatchedIndex = 0;
+                                    Decimal UriRuiSu = 0;
+                                    Decimal SirRuiSu = 0;
+                                    Decimal Su = 0;
+                                    Decimal HatSu = 0;
+                                    Decimal SirKei = 0;
+                                    string sign = "";
+                                    // string AnsName = "";
+                                    foreach (var r in rows)
                                     {
-                                        if (HatSu > 0 & HatSu == SirRuiSu)
+                                        UriRuiSu = r["売上累計数"] == null ? 0 : Convert.ToDecimal(r["売上累計数"].ToString());
+                                        SirRuiSu = r["仕入累計数"] == null ? 0 : Convert.ToDecimal(r["仕入累計数"].ToString());
+                                        Su = r["数量"] == null ? 0 : Convert.ToDecimal(r["数量"].ToString());
+                                        HatSu = r["発注数"] == null ? 0 : Convert.ToDecimal(r["発注数"].ToString());
+                                        SirKei = r["仕入合計"] == null ? 0 : Convert.ToDecimal(r["仕入合計"].ToString());
+
+                                        bool read = false;
+                                        if (UriRuiSu > 0 & Su == 0)
                                         {
-                                            sign = "◎";
+                                            sign = "×";
+                                        }
+                                        if (HatSu > 0 & SirRuiSu == 0)
+                                        {
+                                            sign = "＊";
                                         }
                                         else
                                         {
-                                            sign = " ";
+                                            if (HatSu > 0 & HatSu > SirRuiSu)
+                                            {
+                                                sign = "▲";
+                                            }
+                                            else
+                                            {
+                                                if (HatSu > 0 & HatSu == SirRuiSu & !(SirRuiSu - SirKei).Equals(0))
+                                                {
+                                                    sign = "×";
+                                                }
+                                                else
+                                                {
+                                                    if (HatSu > 0 & HatSu == SirRuiSu)
+                                                    {
+                                                        sign = "◎";
+                                                    }
+                                                    else
+                                                    {
+                                                        sign = " ";
+                                                    }
+                                                }
+                                            }
+                                        }
+                                        if (String.IsNullOrWhiteSpace(CustomerCode))
+                                        {
+                                            read = true;
+                                        }
+
+                                        // モデルを生成
+                                        var item = new SendPageItemViewModel(this)
+                                        {
+                                            ReceiveOrderNo = r["受注番号"] == null ? 0 : (int)decimal.Parse(r["受注番号"].ToString()),
+                                            ReceiveOrderLineNo = r["受注行番号"] == null ? 0 : (int)decimal.Parse(r["受注行番号"].ToString()),
+                                            PurchaseOrderNo = r["発注番号"] == null ? 0 : (int)decimal.Parse(r["発注番号"].ToString()),
+                                            PurchaseOrderLineNo = r["発注行番号"] == null ? 0 : (int)decimal.Parse(r["発注行番号"].ToString()),
+                                            OperatorCode = r["担当者コード"].ToString(),
+                                            OperatorName = r["担当者名"].ToString(),
+                                            CustomerCode = r["得意先コード"].ToString(),
+                                            CustomerName = r["得名"].ToString(),
+                                            PurchaseName = r["仕名"].ToString(),
+                                            AnsName = r["回答名"].ToString(), // 20220422
+                                            NumberOfOrderRemaining = r["発注残数"] == null ? 0 : (int)decimal.Parse(r["発注残数"].ToString()),
+                                            NumberOfReceived = r["受注数"] == null ? 0 : (int)decimal.Parse(r["受注数"].ToString()),
+                                            NumberOfInspection = r["検数"] == null ? 0 : (int)decimal.Parse(r["検数"].ToString()),
+                                            NumberOfPurchase = r["仕数"] == null ? 0 : (int)decimal.Parse(r["仕数"].ToString()),
+                                            NumberOfRemaining = r["受残"] == null ? 0 : (int)decimal.Parse(r["受残"].ToString()),
+                                            SalesTypeCode = r["売上区分コード"] == null ? 0 : int.Parse(r["売上区分コード"].ToString()),
+                                            NumberOfSold = r["売数"] == null ? 0 : (int)decimal.Parse(r["売数"].ToString()),
+                                            NumberOfCheckedSold = r["売数"] == null ? 0 : (int)decimal.Parse(r["売数"].ToString()), // added by TTW 20200408
+                                            Sign = sign,
+                                            IsReadOnly = read,
+
+                                        };
+                                        if (item.SalesTypeCode == 4)
+                                            item.StaffStr = "直送です！";
+                                        else
+                                            item.StaffStr = "";
+                                        item.IsChecked = item.NumberOfSold > 0 ? false : true; // added by TTW 20200408
+                                                                                               // 発注有無区分が0以外のときのみ発注番号を表示する 
+                                        var hasPurchaseOrder = int.Parse(r["発注有無区分"].ToString());
+                                        if (hasPurchaseOrder == 0)
+                                        {
+                                            item.PurchaseOrderNo = null;
+                                            item.PurchaseOrderLineNo = null;
+                                        }
+                                        if (item.NumberOfPurchase < item.NumberOfRemaining && hasPurchaseOrder != 0) // 20200713
+                                        {
+                                            item.PurchaseBackgroundColor = Color.Red;
+                                        }
+                                        //if (item.NumberOfRemaining == item.NumberOfSold)
+                                        //{
+                                        //    await TextToSpeech.SpeakAsync("検品OKです");  // 20200430
+                                        //}
+
+                                        // 背景色を選択
+                                        if (item.AnsName.Contains("$")) // 20220422
+                                        {
+                                            item.BackgroundColor = Color.Red;
+                                        }
+                                        else
+                                            item.ChoiceBackgroundColor();
+
+                                        // アイテム背景色が赤の場合は登録しない
+                                        if (item.BackgroundColor != SendPageItemViewModel.differentCustomColor)
+                                        {
+                                            // コレクションに追加
+                                            if (item.CustomerCode == CustomerCode)
+                                            {
+                                                // 指定された得意先コードと同じときは、先頭から順に挿入
+                                                items.Insert(customerMatchedIndex++, item);
+                                            }
+                                            else
+                                            {
+                                                // 末尾に追加
+                                                items.Add(item);
+                                            }
                                         }
                                     }
+
+                                    Device.BeginInvokeOnMainThread(async () =>
+                                    {
+                                    // 明細一覧を更新
+                                    Items = items;
+
+                                    // 明細が見つからない場合
+                                    if (items.Count == 0)
+                                        {
+                                        // 長いバイブレーション
+                                        Vibration.Vibrate(TimeSpan.FromMilliseconds(500));
+                                            await Page.DisplayAlert("検索", "検索結果がありません。", "OK");
+                                            ClearAllData(); //20210119
+                                        return;
+                                        }
+                                        else
+                                        {
+                                        // 確認バイブレーション
+                                        Vibration.Vibrate(TimeSpan.FromMilliseconds(100));
+
+
+                                        // 1行目がブルーの時のみ売数に1を初期表示
+                                        if (Items[0].IsEqualsCustomer & Items[0].NumberOfSold == 0)
+                                            {
+                                                Items[0].NumberOfSold += 1;
+                                            }
+                                        }
+
+                                    // 明細トップへスクロール
+                                    var inspection = Page.FindByName<SendInspectionScrollView>("Details");
+                                        var scrollView = inspection.FindByName<ScrollView>("ScrollView");
+                                        await scrollView.ScrollToAsync(0, 0, false);
+
+                                    // バーコード欄を選択状態に設定
+                                    var detail = Page.FindByName<SendProductDetailView>("Detail");
+                                        var janEntry = detail.FindByName<DataGridJanEntry>("JanEntry");
+                                        if (!string.IsNullOrEmpty(janEntry.Text))
+                                        {
+                                            janEntry.CursorPosition = 0;
+                                            janEntry.SelectionLength = janEntry.Text.Length;
+                                        }
+
+                                    // フォーカスを逃がしてキーボードを隠す
+                                    janEntry.Unfocus();
+                                    });
                                 }
                             }
-                            if (String.IsNullOrWhiteSpace(CustomerCode))
-                            {
-                                read = true;
-                            }
-
-                            // モデルを生成
-                            var item = new SendPageItemViewModel(this)
-                            {
-                                ReceiveOrderNo = r["受注番号"] == null ? 0 : (int)decimal.Parse(r["受注番号"].ToString()),
-                                ReceiveOrderLineNo = r["受注行番号"] == null ? 0 : (int)decimal.Parse(r["受注行番号"].ToString()),
-                                PurchaseOrderNo = r["発注番号"] == null ? 0 : (int)decimal.Parse(r["発注番号"].ToString()),
-                                PurchaseOrderLineNo = r["発注行番号"] == null ? 0 : (int)decimal.Parse(r["発注行番号"].ToString()),
-                                OperatorCode = r["担当者コード"].ToString(),
-                                OperatorName = r["担当者名"].ToString(),
-                                CustomerCode = r["得意先コード"].ToString(),
-                                CustomerName = r["得名"].ToString(),
-                                PurchaseName = r["仕名"].ToString(),
-                                AnsName = r["回答名"].ToString(), // 20220422
-                                NumberOfOrderRemaining = r["発注残数"] == null ? 0 : (int)decimal.Parse(r["発注残数"].ToString()),
-                                NumberOfReceived = r["受注数"] == null ? 0 : (int)decimal.Parse(r["受注数"].ToString()),
-                                NumberOfInspection = r["検数"] == null ? 0 : (int)decimal.Parse(r["検数"].ToString()),
-                                NumberOfPurchase = r["仕数"] == null ? 0 : (int)decimal.Parse(r["仕数"].ToString()),
-                                NumberOfRemaining = r["受残"] == null ? 0 : (int)decimal.Parse(r["受残"].ToString()),
-                                SalesTypeCode = r["売上区分コード"] == null ? 0 : int.Parse(r["売上区分コード"].ToString()),
-                                NumberOfSold = r["売数"] == null ? 0 : (int)decimal.Parse(r["売数"].ToString()),
-                                NumberOfCheckedSold = r["売数"] == null ? 0 : (int)decimal.Parse(r["売数"].ToString()), // added by TTW 20200408
-                                Sign = sign,
-                                IsReadOnly = read,
-                                
-                            };
-                            if (item.SalesTypeCode == 4)
-                                item.StaffStr = "直送です！";
-                            else
-                                item.StaffStr = "";
-                            item.IsChecked = item.NumberOfSold > 0 ? false : true; // added by TTW 20200408
-                                                                                   // 発注有無区分が0以外のときのみ発注番号を表示する 
-                            var hasPurchaseOrder = int.Parse(r["発注有無区分"].ToString());
-                            if (hasPurchaseOrder == 0)
-                            {
-                                item.PurchaseOrderNo = null;
-                                item.PurchaseOrderLineNo = null;
-                            }
-                            if (item.NumberOfPurchase < item.NumberOfRemaining && hasPurchaseOrder != 0) // 20200713
-                            {
-                                item.PurchaseBackgroundColor = Color.Red;
-                            }
-                            //if (item.NumberOfRemaining == item.NumberOfSold)
-                            //{
-                            //    await TextToSpeech.SpeakAsync("検品OKです");  // 20200430
-                            //}
-
-                            // 背景色を選択
-                            if (item.AnsName.Contains("$")) // 20220422
-                            {
-                                item.BackgroundColor = Color.Red;
-                            }
-                            else
-                                item.ChoiceBackgroundColor();
-
-                            // アイテム背景色が赤の場合は登録しない
-                            if (item.BackgroundColor != SendPageItemViewModel.differentCustomColor)
-                            {
-                                // コレクションに追加
-                                if (item.CustomerCode == CustomerCode)
-                                {
-                                    // 指定された得意先コードと同じときは、先頭から順に挿入
-                                    items.Insert(customerMatchedIndex++, item);
-                                }
-                                else
-                                {
-                                    // 末尾に追加
-                                    items.Add(item);
-                                }
-                            }
-                        }
-
-                        Device.BeginInvokeOnMainThread(async () =>
-                        {
-                            // 明細一覧を更新
-                            Items = items;
-
-                            // 明細が見つからない場合
-                            if (items.Count == 0)
-                            {
-                                // 長いバイブレーション
-                                Vibration.Vibrate(TimeSpan.FromMilliseconds(500));
-                                await Page.DisplayAlert("検索", "検索結果がありません。", "OK");
-                                ClearAllData(); //20210119
-                                return;
-                            }
-                            else
-                            {
-                                // 確認バイブレーション
-                                Vibration.Vibrate(TimeSpan.FromMilliseconds(100));
-
-
-                                // 1行目がブルーの時のみ売数に1を初期表示
-                                if (Items[0].IsEqualsCustomer & Items[0].NumberOfSold == 0)
-                                {
-                                    Items[0].NumberOfSold += 1;
-                                }
-                            }
-
-                            // 明細トップへスクロール
-                            var inspection = Page.FindByName<SendInspectionScrollView>("Details");
-                            var scrollView = inspection.FindByName<ScrollView>("ScrollView");
-                            await scrollView.ScrollToAsync(0, 0, false);
-
-                            // バーコード欄を選択状態に設定
-                            var detail = Page.FindByName<SendProductDetailView>("Detail");
-                            var janEntry = detail.FindByName<DataGridJanEntry>("JanEntry");
-                            if (!string.IsNullOrEmpty(janEntry.Text))
-                            {
-                                janEntry.CursorPosition = 0;
-                                janEntry.SelectionLength = janEntry.Text.Length;
-                            }
-
-                            // フォーカスを逃がしてキーボードを隠す
-                            janEntry.Unfocus();
-                        });
-                    }
-                }
+                       // }
+                       // else
+                       // {
+                          //  MessagePopupPage.PushPopupAsync(Page.Navigation, "サーバー更新順番待ちです。\n 数秒お待ちください！ SQL");
+                       // }
+                    //}
+                    //else
+                    //{
+                    //    MessagePopupPage.PushPopupAsync(Page.Navigation, "サーバー更新順番待ちです。\n 数秒お待ちください！ SQL");
+                    //}
+                //}
+                //else
+                //{
+                //    MessagePopupPage.PushPopupAsync(Page.Navigation, "サーバー更新順番待ちです。\n 数秒お待ちください！ Internet");
+                //}
             }
             catch (NotSupportedException)
             {
@@ -1627,6 +1433,19 @@ namespace GoDaMobile.ViewModel
                 Device.BeginInvokeOnMainThread(async () =>
                 {
                     await Page.DisplayAlert("エラー", "エラーが発生しました。\n" + ex.Message, "OK");
+                    //if (CrossConnectivity.Current.IsConnected)
+                    //{
+                    //    if (pinger.Send(source).Status == IPStatus.Success) // 20220928
+                    //    {
+                    //        await Page.DisplayAlert("エラー", "エラーが発生しました。\n" + ex.Message, "OK");
+                    //    }
+                    //    else
+                    //    {
+                    //        await MessagePopupPage.PushPopupAsync(Page.Navigation, "サーバー更新順番待ちです。\n 数秒お待ちください！SQL");
+                    //    }
+                    //}
+                    //else
+                    //   await MessagePopupPage.PushPopupAsync(Page.Navigation, "サーバー更新順番待ちです。\n 数秒お待ちください！ Internet");
                 });
             }
             finally
@@ -1641,84 +1460,117 @@ namespace GoDaMobile.ViewModel
         /// </summary>
         private async Task<bool> Save()
         {
-            try
+            if (Items.Count == 0)
             {
-                if (Items.Count == 0)
-                {
-                    return true;
-                }
-                // 受注残と売数の差違を検出
+                return true;
+            }
+            if (Ccode != 0)
+            {
                 foreach (var item in Items)
                 {
-                    // 売数が入力されている時のみ
-                    if (item.NumberOfSold > 0)
+                    if (item.NumberOfSold % Ccode != 0) // 20220906
                     {
-                        // 差違をチェック
-                        if (item.NumberOfRemaining != item.NumberOfSold)
-                        {
-                            var result = await Page.DisplayAlert("警告", "受注残と差異がありますが間違ってませんか？", "OK", "キャンセル");
-                            //var result = await Page.DisplayAlert("確定していません！", "表示している画面をクリアしますか？", "OK", "キャンセル");
-                            if (result == false)
-                            {
-                                // 操作をキャンセル
-                                //  if(item.NumberOfRemaining != item.NumberOfSold)//20200529 TTW
-                              //  item.NumberOfSold += 1; 
-                                return false;
-                            }                            
-                            // 警告は一度のみ
-                            break;
-                        }                        
+                        await MessagePopupPage.PushPopupAsync(Page.Navigation, Cname);
+                        return false;
                     }
                 }
-              
-                using (var connection = SqlServer.Connect())
+            }
+            // 受注残と売数の差違を検出
+            foreach (var item in Items)
+            {
+                // 売数が入力されている時のみ
+                if (item.NumberOfSold > 0)
                 {
-                    try
+                    // 差違をチェック
+                    if (item.NumberOfRemaining != item.NumberOfSold)
                     {
-                        connection.BeginTransaction();
-                       
-                        foreach (var item in Items)
+                        var result = await Page.DisplayAlert("警告", "受注残と差異がありますが間違ってませんか？", "OK", "キャンセル");
+                        if (result == false)
                         {
-                            if (connection.CheckCondition(this, item))
+                            return false;
+                        }
+                        // 警告は一度のみ
+                        break;
+                    }
+                }
+            }
+            //if (CrossConnectivity.Current.IsConnected)
+            //{
+            //    if (PingHost(ApplicationSettings.Instance.GetValue<SqlServerSetting>().Source, Page))
+            //    {
+                    using (var connection = SqlServer.Connect())
+                    {
+                        try
+                        {
+                            connection.BeginTransaction();
+                           // await Task.Delay(2000);
+                            foreach (var item in Items)
                             {
-                               connection.SaleInspectionUpdate(this, item);
-                              // await TextToSpeech.SpeakAsync("かくてい"); // 20200522
-                            }
-                            else
-                            {
-                                if (item.NumberOfSold > 0)
+                                if (connection.CheckCondition(this, item))
                                 {
-                                    if (!connection.SalesInspectionSave(this, item))
+                                    connection.SaleInspectionUpdate(this, item);
+                                    // await TextToSpeech.SpeakAsync("かくてい"); // 20200522
+                                }
+                                else
+                                {
+                                    if (item.NumberOfSold > 0)
                                     {
-                                        throw new Exception("データの保存に失敗しました。");
+                                        if (!connection.SalesInspectionSave(this, item))
+                                        {
+                                            throw new Exception("データの保存に失敗しました。");
+                                        }
                                     }
                                 }
                             }
-                          
+                            connection.CommitTransaction();
+
+                            return true;
                         }
-                        connection.CommitTransaction();
-
-                        return true;
-                    }
-                    catch (Exception ex)
-                    {
-                        connection.RollbackTransaction();
-
-                        Device.BeginInvokeOnMainThread(async() =>
+                        catch (Exception ex)
                         {
-                            await Page.DisplayAlert("エラー", ex.Message, "OK");
-                        });
+                            connection.RollbackTransaction();
+
+                            Device.BeginInvokeOnMainThread(async () =>
+                            {
+                                await Page.DisplayAlert("エラー", ex.Message, "OK");
+                                //if (CrossConnectivity.Current.IsConnected)
+                                //{
+                                //    if (PingHost(ApplicationSettings.Instance.GetValue<SqlServerSetting>().Source,Page)) // 20220928
+                                //    {
+                                //        await Page.DisplayAlert("エラー", ex.Message, "OK");
+                                //    }
+                                //    else
+                                //    {
+                                //        await MessagePopupPage.PushPopupAsync(Page.Navigation, "サーバー更新順番待ちです。\n 数秒お待ちください！SQL");
+                                //    }
+                                //}
+                                //else
+                                //   await  MessagePopupPage.PushPopupAsync(Page.Navigation, "サーバー更新順番待ちです。\n 数秒お待ちください！ Internet");
+                            });
+                            return false;
+                        }
                     }
-                }
-            }
-            catch (Exception ex)
-            {
-                Device.BeginInvokeOnMainThread(async () =>
-                {
-                    await Page.DisplayAlert("エラー", ex.Message, "OK");
-                });
-            }
-            return false;
+            //    }
+            //    else
+            //    {
+            //        MessagePopupPage.PushPopupAsync(Page.Navigation, "サーバー更新順番待ちです。\n 数秒お待ちください！ SQL");
+            //        return false;
+            //    }
+            //}
+            //else
+            //{
+            //    MessagePopupPage.PushPopupAsync(Page.Navigation, "サーバー更新順番待ちです。\n 数秒お待ちください！ Internet");
+            //    return false;
+            //}
+
+            //catch (Exception ex)
+            //{
+            //    Device.BeginInvokeOnMainThread(async () =>
+            //    {
+            //        await Page.DisplayAlert("エラー", ex.Message, "OK");
+            //    });
+            //}
+            // return false;
         }
 
 

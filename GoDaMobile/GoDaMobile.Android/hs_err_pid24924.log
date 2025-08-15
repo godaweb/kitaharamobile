@@ -1,0 +1,235 @@
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (malloc) failed to allocate 32744 bytes for ChunkPool::allocate
+# Possible reasons:
+#   The system is out of physical RAM or swap space
+#   The process is running with CompressedOops enabled, and the Java Heap may be blocking the growth of the native heap
+# Possible solutions:
+#   Reduce memory load on the system
+#   Increase physical memory or swap space
+#   Check if swap backing store is full
+#   Decrease Java heap size (-Xmx/-Xms)
+#   Decrease number of Java threads
+#   Decrease Java thread stack sizes (-Xss)
+#   Set larger code cache with -XX:ReservedCodeCacheSize=
+#   JVM is running with Unscaled Compressed Oops mode in which the Java heap is
+#     placed in the first 4GB address space. The Java Heap base address is the
+#     maximum limit for the native heap growth. Please use -XX:HeapBaseMinAddress
+#     to set the Java Heap base and to place the Java Heap above 4GB virtual address.
+# This output file may be truncated or incomplete.
+#
+#  Out of Memory Error (allocation.cpp:272), pid=24924, tid=0x0000000000003db8
+#
+# JRE version: OpenJDK Runtime Environment (8.0) (build 1.8.0-25-microsoft-b00)
+# Java VM: OpenJDK 64-Bit Server VM (25.71-b00 mixed mode windows-amd64 compressed oops)
+# Failed to write core dump. Minidumps are not enabled by default on client versions of Windows
+#
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x0000000019a11000):  JavaThread "C2 CompilerThread1" daemon [_thread_in_native, id=15800, stack(0x000000001a390000,0x000000001a490000)]
+
+Stack: [0x000000001a390000,0x000000001a490000]
+[error occurred during error reporting (printing stack bounds), id 0xc0000005]
+
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+
+
+Current CompileTask:
+C2:  12270  122  s    4       java.io.ByteArrayInputStream::read (36 bytes)
+
+
+---------------  P R O C E S S  ---------------
+
+Java Threads: ( => current thread )
+  0x0000000019a25800 JavaThread "Service Thread" daemon [_thread_blocked, id=20264, stack(0x000000001a690000,0x000000001a790000)]
+  0x0000000019a19000 JavaThread "C1 CompilerThread3" daemon [_thread_blocked, id=15664, stack(0x000000001a590000,0x000000001a690000)]
+  0x0000000019a13000 JavaThread "C2 CompilerThread2" daemon [_thread_blocked, id=8256, stack(0x000000001a490000,0x000000001a590000)]
+=>0x0000000019a11000 JavaThread "C2 CompilerThread1" daemon [_thread_in_native, id=15800, stack(0x000000001a390000,0x000000001a490000)]
+  0x0000000019a0f800 JavaThread "C2 CompilerThread0" daemon [_thread_blocked, id=30084, stack(0x000000001a290000,0x000000001a390000)]
+  0x00000000199cd000 JavaThread "Attach Listener" daemon [_thread_blocked, id=20596, stack(0x000000001a190000,0x000000001a290000)]
+  0x00000000199cc000 JavaThread "Signal Dispatcher" daemon [_thread_blocked, id=7360, stack(0x000000001a090000,0x000000001a190000)]
+  0x00000000199b0800 JavaThread "Finalizer" daemon [_thread_blocked, id=28404, stack(0x0000000019e90000,0x0000000019f90000)]
+  0x0000000002c37000 JavaThread "Reference Handler" daemon [_thread_blocked, id=20076, stack(0x0000000019d90000,0x0000000019e90000)]
+  0x0000000002b42800 JavaThread "main" [_thread_in_vm, id=7740, stack(0x0000000002620000,0x0000000002720000)]
+
+Other Threads:
+  0x0000000017bb9800 VMThread [stack: 0x0000000019890000,0x0000000019990000] [id=19444]
+  0x0000000019a26800 WatcherThread [stack: 0x000000001a790000,0x000000001a890000] [id=3076]
+
+VM state:not at safepoint (normal execution)
+
+VM Mutex/Monitor currently owned by a thread:  ([mutex/lock_event])
+[0x0000000000dfe230] SymbolTable_lock - owner thread: 0x0000000002b42800
+
+heap address: 0x0000000081c00000, size: 2020 MB, Compressed Oops mode: 32-bit
+Narrow klass base: 0x0000000000000000, Narrow klass shift: 3
+Compressed class space size: 1073741824 Address: 0x0000000100000000
+
+Heap:
+ PSYoungGen      total 2048K, used 908K [0x00000000d5f00000, 0x00000000d6300000, 0x0000000100000000)
+  eden space 1536K, 27% used [0x00000000d5f00000,0x00000000d5f69678,0x00000000d6080000)
+  from space 512K, 95% used [0x00000000d6080000,0x00000000d60f99d0,0x00000000d6100000)
+  to   space 512K, 0% used [0x00000000d6280000,0x00000000d6280000,0x00000000d6300000)
+ ParOldGen       total 5632K, used 583K [0x0000000081c00000, 0x0000000082180000, 0x00000000d5f00000)
+  object space 5632K, 10% used [0x0000000081c00000,0x0000000081c91ee8,0x0000000082180000)
+ Metaspace       used 4044K, capacity 4520K, committed 4608K, reserved 1056768K
+  class space    used 422K, capacity 424K, committed 512K, reserved 1048576K
+
+Card table byte_map: [0x0000000012000000,0x0000000012400000] byte_map_base: 0x0000000011bf2000
+
+Marking Bits: (ParMarkBitMap*) 0x000000005b2c8f30
+ Begin Bits: [0x0000000012eb0000, 0x0000000014e40000)
+ End Bits:   [0x0000000014e40000, 0x0000000016dd0000)
+
+Polling page: 0x0000000000880000
+
+CodeCache: size=245760Kb used=1304Kb max_used=1314Kb free=244455Kb
+ bounds [0x0000000002c40000, 0x0000000002eb0000, 0x0000000011c40000]
+ total_blobs=385 nmethods=121 adapters=178
+ compilation: enabled
+
+Compilation events (10 events):
+Event: 3.159 Thread 0x0000000019a19000  113       3       sun.misc.FDBigInteger::<init> (30 bytes)
+Event: 3.159 Thread 0x0000000019a19000 nmethod 113 0x0000000002d835d0 code [0x0000000002d83740, 0x0000000002d83948]
+Event: 3.159 Thread 0x0000000019a19000  120       3       java.lang.String::startsWith (7 bytes)
+Event: 3.159 Thread 0x0000000019a19000 nmethod 120 0x0000000002d86b50 code [0x0000000002d86cc0, 0x0000000002d86ec8]
+Event: 3.159 Thread 0x0000000019a19000  118       1       java.util.LinkedHashMap::removeEldestEntry (2 bytes)
+Event: 3.159 Thread 0x0000000019a19000 nmethod 118 0x0000000002d86890 code [0x0000000002d869e0, 0x0000000002d86af0]
+Event: 3.159 Thread 0x0000000019a19000  121       1       java.util.HashMap$Node::getValue (5 bytes)
+Event: 3.159 Thread 0x0000000019a19000 nmethod 121 0x0000000002d865d0 code [0x0000000002d86720, 0x0000000002d86830]
+Event: 3.178 Thread 0x0000000019a13000 nmethod 119 0x0000000002d86290 code [0x0000000002d863c0, 0x0000000002d86518]
+Event: 8.777 Thread 0x0000000019a11000  122  s    4       java.io.ByteArrayInputStream::read (36 bytes)
+
+GC Heap History (2 events):
+Event: 2.259 GC heap before
+{Heap before GC invocations=1 (full 0):
+ PSYoungGen      total 2048K, used 1536K [0x00000000d5f00000, 0x00000000d6180000, 0x0000000100000000)
+  eden space 1536K, 100% used [0x00000000d5f00000,0x00000000d6080000,0x00000000d6080000)
+  from space 512K, 0% used [0x00000000d6100000,0x00000000d6100000,0x00000000d6180000)
+  to   space 512K, 0% used [0x00000000d6080000,0x00000000d6080000,0x00000000d6100000)
+ ParOldGen       total 5632K, used 0K [0x0000000081c00000, 0x0000000082180000, 0x00000000d5f00000)
+  object space 5632K, 0% used [0x0000000081c00000,0x0000000081c00000,0x0000000082180000)
+ Metaspace       used 3439K, capacity 4480K, committed 4480K, reserved 1056768K
+  class space    used 369K, capacity 384K, committed 384K, reserved 1048576K
+Event: 2.390 GC heap after
+Heap after GC invocations=1 (full 0):
+ PSYoungGen      total 2048K, used 486K [0x00000000d5f00000, 0x00000000d6300000, 0x0000000100000000)
+  eden space 1536K, 0% used [0x00000000d5f00000,0x00000000d5f00000,0x00000000d6080000)
+  from space 512K, 95% used [0x00000000d6080000,0x00000000d60f99d0,0x00000000d6100000)
+  to   space 512K, 0% used [0x00000000d6280000,0x00000000d6280000,0x00000000d6300000)
+ ParOldGen       total 5632K, used 583K [0x0000000081c00000, 0x0000000082180000, 0x00000000d5f00000)
+  object space 5632K, 10% used [0x0000000081c00000,0x0000000081c91ee8,0x0000000082180000)
+ Metaspace       used 3439K, capacity 4480K, committed 4480K, reserved 1056768K
+  class space    used 369K, capacity 384K, committed 384K, reserved 1048576K
+}
+
+Deoptimization events (9 events):
+Event: 2.121 Thread 0x0000000002b42800 Uncommon trap: reason=class_check action=maybe_recompile pc=0x0000000002d610a4 method=java.io.DataInputStream.readChar()C @ 4
+Event: 2.121 Thread 0x0000000002b42800 Uncommon trap: reason=class_check action=maybe_recompile pc=0x0000000002d610a4 method=java.io.DataInputStream.readChar()C @ 4
+Event: 2.121 Thread 0x0000000002b42800 Uncommon trap: reason=class_check action=maybe_recompile pc=0x0000000002d610a4 method=java.io.DataInputStream.readChar()C @ 4
+Event: 2.121 Thread 0x0000000002b42800 Uncommon trap: reason=class_check action=maybe_recompile pc=0x0000000002d610a4 method=java.io.DataInputStream.readChar()C @ 4
+Event: 2.698 Thread 0x0000000002b42800 Uncommon trap: reason=unstable_if action=reinterpret pc=0x0000000002d6d1f4 method=sun.text.normalizer.Trie.getCodePointOffset(I)I @ 9
+Event: 3.951 Thread 0x0000000002b42800 Uncommon trap: reason=class_check action=maybe_recompile pc=0x0000000002d5d86c method=java.io.DataInputStream.readInt()I @ 4
+Event: 4.144 Thread 0x0000000002b42800 Uncommon trap: reason=class_check action=maybe_recompile pc=0x0000000002d5d86c method=java.io.DataInputStream.readInt()I @ 4
+Event: 4.144 Thread 0x0000000002b42800 Uncommon trap: reason=class_check action=maybe_recompile pc=0x0000000002d5d86c method=java.io.DataInputStream.readInt()I @ 4
+Event: 4.144 Thread 0x0000000002b42800 Uncommon trap: reason=class_check action=maybe_recompile pc=0x0000000002d5d86c method=java.io.DataInputStream.readInt()I @ 4
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (8 events):
+Event: 0.280 Thread 0x0000000002b42800 Exception <a 'java/lang/NoSuchMethodError': Method sun.misc.Unsafe.defineClass(Ljava/lang/String;[BII)Ljava/lang/Class; name or signature does not match> (0x00000000d5f07cd8) thrown at [D:\j\worksp~1\openjd~3\jdk8u\hotspot\src\share\vm\prims\jni.cpp, line
+Event: 0.280 Thread 0x0000000002b42800 Exception <a 'java/lang/NoSuchMethodError': Method sun.misc.Unsafe.prefetchRead(Ljava/lang/Object;J)V name or signature does not match> (0x00000000d5f07fc0) thrown at [D:\j\worksp~1\openjd~3\jdk8u\hotspot\src\share\vm\prims\jni.cpp, line 4012]
+Event: 1.210 Thread 0x0000000002b42800 Exception <a 'java/security/PrivilegedActionException'> (0x00000000d5fb62a0) thrown at [D:\j\worksp~1\openjd~3\jdk8u\hotspot\src\share\vm\prims\jvm.cpp, line 1508]
+Event: 1.210 Thread 0x0000000002b42800 Exception <a 'java/security/PrivilegedActionException'> (0x00000000d5fb64b0) thrown at [D:\j\worksp~1\openjd~3\jdk8u\hotspot\src\share\vm\prims\jvm.cpp, line 1508]
+Event: 1.211 Thread 0x0000000002b42800 Exception <a 'java/security/PrivilegedActionException'> (0x00000000d5fba7e0) thrown at [D:\j\worksp~1\openjd~3\jdk8u\hotspot\src\share\vm\prims\jvm.cpp, line 1508]
+Event: 1.211 Thread 0x0000000002b42800 Exception <a 'java/security/PrivilegedActionException'> (0x00000000d5fba9f0) thrown at [D:\j\worksp~1\openjd~3\jdk8u\hotspot\src\share\vm\prims\jvm.cpp, line 1508]
+Event: 1.211 Thread 0x0000000002b42800 Exception <a 'java/security/PrivilegedActionException'> (0x00000000d5fbc130) thrown at [D:\j\worksp~1\openjd~3\jdk8u\hotspot\src\share\vm\prims\jvm.cpp, line 1508]
+Event: 1.211 Thread 0x0000000002b42800 Exception <a 'java/security/PrivilegedActionException'> (0x00000000d5fbc340) thrown at [D:\j\worksp~1\openjd~3\jdk8u\hotspot\src\share\vm\prims\jvm.cpp, line 1508]
+
+Events (10 events):
+Event: 8.762 loading class sun/security/util/DerInputBuffer done
+Event: 8.762 Executing VM operation: Deoptimize
+Event: 8.762 Executing VM operation: Deoptimize done
+Event: 8.764 loading class sun/security/util/DerOutputStream
+Event: 8.775 loading class sun/security/util/DerOutputStream done
+Event: 8.775 loading class sun/security/util/ByteArrayLexOrder
+Event: 8.775 loading class sun/security/util/ByteArrayLexOrder done
+Event: 8.775 loading class sun/security/util/ByteArrayTagOrder
+Event: 8.775 loading class sun/security/util/ByteArrayTagOrder done
+Event: 8.775 loading class sun/security/x509/AlgorithmId
+
+
+Dynamic libraries:
+0x00007ff638710000 - 0x00007ff638717000 	C:\Program Files\Android\Jdk\microsoft_dist_openjdk_1.8.0.25\bin\keytool.EXE
+0x00007ff94c440000 - 0x00007ff94c630000 	C:\WINDOWS\SYSTEM32\ntdll.dll
+0x00007ff94ae00000 - 0x00007ff94aeb2000 	C:\WINDOWS\System32\KERNEL32.DLL
+0x00007ff94a240000 - 0x00007ff94a4e5000 	C:\WINDOWS\System32\KERNELBASE.dll
+0x00007ff8f64a0000 - 0x00007ff8f64cf000 	C:\Program Files\Android\Jdk\microsoft_dist_openjdk_1.8.0.25\bin\jli.dll
+0x00007ff94b510000 - 0x00007ff94b5b3000 	C:\WINDOWS\System32\ADVAPI32.dll
+0x00007ff94b8d0000 - 0x00007ff94b96e000 	C:\WINDOWS\System32\msvcrt.dll
+0x00007ff94a650000 - 0x00007ff94a6e7000 	C:\WINDOWS\System32\sechost.dll
+0x00007ff94b700000 - 0x00007ff94b820000 	C:\WINDOWS\System32\RPCRT4.dll
+0x000000005b410000 - 0x000000005b4e1000 	C:\Program Files\Android\Jdk\microsoft_dist_openjdk_1.8.0.25\bin\MSVCR100.dll
+0x00007ff94aec0000 - 0x00007ff94b055000 	C:\WINDOWS\System32\USER32.dll
+0x00007ff9497a0000 - 0x00007ff9497c1000 	C:\WINDOWS\System32\win32u.dll
+0x00007ff94c360000 - 0x00007ff94c386000 	C:\WINDOWS\System32\GDI32.dll
+0x00007ff936350000 - 0x00007ff9365d4000 	C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.18362.1082_none_9e8193e1e45b25c1\COMCTL32.dll
+0x00007ff9495b0000 - 0x00007ff949746000 	C:\WINDOWS\System32\gdi32full.dll
+0x00007ff9497d0000 - 0x00007ff94986e000 	C:\WINDOWS\System32\msvcp_win.dll
+0x00007ff94b1c0000 - 0x00007ff94b4f5000 	C:\WINDOWS\System32\combase.dll
+0x00007ff94a010000 - 0x00007ff94a10a000 	C:\WINDOWS\System32\ucrtbase.dll
+0x00007ff94a110000 - 0x00007ff94a190000 	C:\WINDOWS\System32\bcryptPrimitives.dll
+0x00007ff94b110000 - 0x00007ff94b13e000 	C:\WINDOWS\System32\IMM32.DLL
+0x000000005d240000 - 0x000000005d311000 	C:\Program Files\Android\Jdk\microsoft_dist_openjdk_1.8.0.25\jre\bin\msvcr100.dll
+0x000000005ab00000 - 0x000000005b345000 	C:\Program Files\Android\Jdk\microsoft_dist_openjdk_1.8.0.25\jre\bin\server\jvm.dll
+0x00007ff94ade0000 - 0x00007ff94ade8000 	C:\WINDOWS\System32\PSAPI.DLL
+0x00007ff932280000 - 0x00007ff932289000 	C:\WINDOWS\SYSTEM32\WSOCK32.dll
+0x00007ff94c390000 - 0x00007ff94c3ff000 	C:\WINDOWS\System32\WS2_32.dll
+0x00007ff940f40000 - 0x00007ff940f4a000 	C:\WINDOWS\SYSTEM32\VERSION.dll
+0x00007ff941080000 - 0x00007ff9410a4000 	C:\WINDOWS\SYSTEM32\WINMM.dll
+0x00007ff940fd0000 - 0x00007ff940ffd000 	C:\WINDOWS\SYSTEM32\winmmbase.dll
+0x00007ff949750000 - 0x00007ff94979a000 	C:\WINDOWS\System32\cfgmgr32.dll
+0x00007ff936c60000 - 0x00007ff936c6f000 	C:\Program Files\Android\Jdk\microsoft_dist_openjdk_1.8.0.25\jre\bin\verify.dll
+0x00007ff90cb20000 - 0x00007ff90cb49000 	C:\Program Files\Android\Jdk\microsoft_dist_openjdk_1.8.0.25\jre\bin\java.dll
+0x00007ff936c40000 - 0x00007ff936c56000 	C:\Program Files\Android\Jdk\microsoft_dist_openjdk_1.8.0.25\jre\bin\zip.dll
+0x00007ff94b970000 - 0x00007ff94c057000 	C:\WINDOWS\System32\SHELL32.dll
+0x00007ff94b820000 - 0x00007ff94b8c9000 	C:\WINDOWS\System32\shcore.dll
+0x00007ff949870000 - 0x00007ff949ff0000 	C:\WINDOWS\System32\windows.storage.dll
+0x00007ff949350000 - 0x00007ff949373000 	C:\WINDOWS\System32\profapi.dll
+0x00007ff949380000 - 0x00007ff9493ca000 	C:\WINDOWS\System32\powrprof.dll
+0x00007ff949300000 - 0x00007ff949310000 	C:\WINDOWS\System32\UMPDC.dll
+0x00007ff94c300000 - 0x00007ff94c352000 	C:\WINDOWS\System32\shlwapi.dll
+0x00007ff949330000 - 0x00007ff949341000 	C:\WINDOWS\System32\kernel.appcore.dll
+0x00007ff949ff0000 - 0x00007ff94a007000 	C:\WINDOWS\System32\cryptsp.dll
+
+VM Arguments:
+jvm_args: -Dapplication.home=C:\Program Files\Android\Jdk\microsoft_dist_openjdk_1.8.0.25 -Xms8m 
+java_command: sun.security.tools.keytool.Main -list -v -keystore C:\\Users\\Thiri Thaung Win\\AppData\\Local\\Xamarin\\Mono for Android\\Keystore\\Xamarin20200526\\Xamarin20200526.keystore -alias Xamarin20200526
+java_class_path (initial): C:\Program Files\Android\Jdk\microsoft_dist_openjdk_1.8.0.25/lib/tools.jar;C:\Program Files\Android\Jdk\microsoft_dist_openjdk_1.8.0.25/classes
+Launcher Type: SUN_STANDARD
+
+Environment Variables:
+JAVA_HOME=C:\Program Files\Android\Jdk\microsoft_dist_openjdk_1.8.0.25
+PATH=C:\Program Files\Android\Jdk\microsoft_dist_openjdk_1.8.0.25\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files (x86)\Intel\Intel(R) Management Engine Components\DAL;C:\Program Files\Intel\Intel(R) Management Engine Components\DAL;C:\Program Files (x86)\Intel\Intel(R) Management Engine Components\IPT;C:\Program Files\Intel\Intel(R) Management Engine Components\IPT;C:\Program Files\Microsoft\Web Platform Installer\;C:\Program Files (x86)\Microsoft ASP.NET\ASP.NET Web Pages\v1.0\;C:\Program Files (x86)\Windows Kits\8.0\Windows Performance Toolkit\;C:\Program Files\Microsoft SQL Server\110\Tools\Binn\;C:\Program Files\Microsoft SQL Server\110\DTS\Binn\;C:\Program Files (x86)\Microsoft SQL Server\110\Tools\Binn\;C:\Program Files (x86)\Microsoft SQL Server\110\Tools\Binn\ManagementStudio\;C:\Program Files (x86)\Microsoft Visual Studio 10.0\Common7\IDE\PrivateAssemblies\;C:\Program Files (x86)\Microsoft SQL Server\110\DTS\Binn\;C:\Program Files\Intel\WiFi\bin\;C:\Program Files\Common Files\Intel\WirelessCommon\;C:\Program Files\dotnet\;C:\Program Files\Microsoft SQL Server\130\Tools\Binn\;C:\Program Files (x86)\Microsoft SQL Server\150\DTS\Binn\;C:\Program Files (x86)\GrapeCity\SAManager\;C:\Program Files (x86)\Microsoft SQL Server\100\Tools\Binn\;C:\Program Files\Microsoft SQL Server\100\Tools\Binn\;C:\Program Files\Microsoft SQL Server\100\DTS\Binn\;C:\Program Files\Git\cmd;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Users\Thiri Thaung Win\AppData\Local\Microsoft\WindowsApps;C:\Users\Thiri Thaung Win\AppData\Local\GitHubDesktop\bin;C:\Users\Thiri Thaung Win\.dotnet\tools
+USERNAME=Thiri Thaung Win
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 142 Stepping 10, GenuineIntel
+
+
+
+---------------  S Y S T E M  ---------------
+
+OS: Windows 10.0 , 64 bit Build 18362 (10.0.18362.1082)
+
+CPU:total 8 (initial active 8) (4 cores per cpu, 2 threads per core) family 6 model 142 stepping 10, cmov, cx8, fxsr, mmx, sse, sse2, sse3, ssse3, sse4.1, sse4.2, popcnt, avx, avx2, aes, clmul, erms, 3dnowpref, lzcnt, ht, tsc, tscinvbit, bmi1, bmi2, adx
+
+Memory: 4k page, physical 8270308k(427808k free), swap 33436132k(50424k free)
+
+vm_info: OpenJDK 64-Bit Server VM (25.71-b00) for windows-amd64 JRE (1.8.0-25-microsoft-b00), built on Feb  7 2019 20:09:14 by "builder" with MS VC++ 10.0 (VS2010)
+
+time: Mon Oct 05 18:03:55 2020
+timezone: Myanmar Standard Time
+elapsed time: 12 seconds (0d 0h 0m 12s)
+

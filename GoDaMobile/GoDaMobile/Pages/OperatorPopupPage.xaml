@@ -32,8 +32,7 @@
                             <b:InvokeCommandAction Command="{Binding OperatorCodeTextChanged}" />
                         </b:EventTriggerBehavior>
                     </c:DataGridEntry.Behaviors>
-                </c:DataGridEntry>
-                
+                </c:DataGridEntry>                
             </Frame>
             <Button Text="OK"
                     Command="{Binding OkButtonTapped}"

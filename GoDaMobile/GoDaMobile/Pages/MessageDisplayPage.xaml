@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<pages:PopupPage xmlns="http://xamarin.com/schemas/2014/forms"
+                 xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                 xmlns:c="clr-namespace:GoDaMobile.Controls"
+                 xmlns:b="clr-namespace:GoDaMobile.Behaviors"
+                 xmlns:vm="clr-namespace:GoDaMobile.ViewModel"
+                 xmlns:pages="clr-namespace:Rg.Plugins.Popup.Pages;assembly=Rg.Plugins.Popup"
+                 x:Class="GoDaMobile.Pages.MessageDisplayPage"
+                 x:Name="page">
+    <pages:PopupPage.BindingContext>
+        <vm:MessageDisplayPageViewModel Page="{x:Reference page}" />
+    </pages:PopupPage.BindingContext>
+    <ContentPage.Content>
+
+        <StackLayout Margin="0,250,200,150"
+                     HorizontalOptions="Start"
+                     BackgroundColor="PapayaWhip"  
+                     Padding="10">
+          
+            <Button Text="OK" 
+            HorizontalOptions="Start"
+                    Command="{Binding Closebtn}"/> 
+            
+            <Label Text="{Binding MsgLabel}" 
+                   TextColor="Black"
+                   FontSize="Large" 
+                   VerticalOptions="Center"
+                   HorizontalOptions="Center" >
+            </Label>
+        </StackLayout>
+
+    </ContentPage.Content>
+</pages:PopupPage>

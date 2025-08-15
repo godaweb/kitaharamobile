@@ -17,7 +17,7 @@ namespace GoDaMobile.Data.Sql.Server
         {
             // JANコードによる検索
             using (var tb = connection.ExecuteQuery(
-                "SELECT * FROM T商品マスタ WHERE バーコード=@JAN",
+                "SELECT * FROM T商品マスタ WHERE バーコード=@JAN ", //20220902
                 new[] { new SqlParameter("@JAN", janOrCode) }
             ))
             {
@@ -109,6 +109,61 @@ namespace GoDaMobile.Data.Sql.Server
             return true;
         }
 
+        public static DataRow CheckData(this ISqlServerConnection connection, string janOrCode)
+        {
+            // JANコードによる検索
+            string str = "";
+            if (janOrCode.Length >= 13)
+            {
+                str = @"SELECT a.商分類Ｃコード,b.商分類Ｃ名 FROM T商品マスタ as a 
+                    left join T商分類Cマスタ as b on a.商分類Ｃコード = b.商分類Ｃコード
+                    WHERE a.バーコード='"+janOrCode+"' and a.商分類Ｃコード is not null and a.商分類Ｃコード in (select 商分類Ｃコード from T商分類Cマスタ)";
+
+                using (var tb = connection.ExecuteQuery(str))
+                {
+                    // 1件のみ該当
+                    if (tb.Rows.Count == 1)
+                    {
+                        return tb.Rows[0];
+                    }
+                }
+            }
+            else
+            {
+                str = @"SELECT a.商分類Ｃコード,b.商分類Ｃ名 FROM T商品マスタ as a 
+                    left join T商分類Cマスタ as b on a.商分類Ｃコード = b.商分類Ｃコード
+                    WHERE a.商品コード='"+janOrCode+"' and a.商分類Ｃコード is not null and a.商分類Ｃコード in (select 商分類Ｃコード from T商分類Cマスタ)";
+                using (var tb = connection.ExecuteQuery(str))
+                {
+                    // 1件のみ該当
+                    if (tb.Rows.Count == 1)
+                    {
+                        return tb.Rows[0];
+                    }
+                }
+            }
+            return null;
+        }
+
+        public static string CheckDatainTemp(this ISqlServerConnection connection, string cuscd , string orderdate)
+        {
+            string res = "";
+            string str = @" select top 1 OP,Tオペレーターマスタ.オペレーター名 from temptドラスタ指示書データ 
+                                left join Tオペレーターマスタ on temptドラスタ指示書データ.OP = Tオペレーターマスタ.オペレーターコード  
+                                where 得意先コード='"+cuscd+"' and 受注日='"+orderdate+"' and OP != '"+ GlobalSettings.Instance.Operator.Code + "' ";
+            using (var tb = connection.ExecuteQuery( str ))
+                if (tb.Rows.Count != 0)
+                {
+                    res = tb.Rows[0]["オペレーター名"].ToString();
+                }
+            return res;
+        }
+
+        public static void DeleteTempData(this ISqlServerConnection connection, string tablename)  
+        {
+            string str = "delete from "+tablename+" where OP='" + GlobalSettings.Instance.Operator.Code + "' ";
+            connection.ExecuteQuery(str) ;
+        }
 
     }
 }

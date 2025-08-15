@@ -1,0 +1,38 @@
+C:\MyData\Projects\GodaXamarin\Xamarion_ScannerForEa500\ULibrary\bin\Debug\ULibrary.dll
+C:\MyData\Projects\GodaXamarin\Xamarion_ScannerForEa500\ULibrary\bin\Debug\ULibrary.pdb
+C:\MyData\Projects\GodaXamarin\Xamarion_ScannerForEa500\ULibrary\obj\Debug\ULibrary.csprojAssemblyReference.cache
+C:\MyData\Projects\GodaXamarin\Xamarion_ScannerForEa500\ULibrary\obj\Debug\ULibrary.csproj.CoreCompileInputs.cache
+C:\MyData\Projects\GodaXamarin\Xamarion_ScannerForEa500\ULibrary\obj\Debug\ULibrary.dll
+C:\MyData\Projects\GodaXamarin\Xamarion_ScannerForEa500\ULibrary\obj\Debug\ULibrary.pdb
+C:\MyData\Projects\GodaXamarin\Xamarion_ScannerForEa500\ULibrary\obj\Debug\MonoAndroid,Version=v9.0.AssemblyAttributes.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\ULibrary\bin\Debug\ULibrary.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\ULibrary\bin\Debug\ULibrary.pdb
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\ULibrary\obj\Debug\MonoAndroid,Version=v9.0.AssemblyAttributes.cs
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\ULibrary\obj\Debug\ULibrary.csprojAssemblyReference.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\ULibrary\obj\Debug\ULibrary.csproj.CoreCompileInputs.cache
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\ULibrary\obj\Debug\ULibrary.dll
+C:\MyData\Projects\GodaXamarin\goda-mobile-master_V8\ULibrary\obj\Debug\ULibrary.pdb
+C:\MyData\XamarinProject\goda-mobile-master_V8\ULibrary\bin\Debug\ULibrary.dll
+C:\MyData\XamarinProject\goda-mobile-master_V8\ULibrary\bin\Debug\ULibrary.pdb
+C:\MyData\XamarinProject\goda-mobile-master_V8\ULibrary\obj\Debug\MonoAndroid,Version=v9.0.AssemblyAttributes.cs
+C:\MyData\XamarinProject\goda-mobile-master_V8\ULibrary\obj\Debug\ULibrary.csproj.AssemblyReference.cache
+C:\MyData\XamarinProject\goda-mobile-master_V8\ULibrary\obj\Debug\stamp\_BuildLibraryImportsCache.stamp
+C:\MyData\XamarinProject\goda-mobile-master_V8\ULibrary\obj\Debug\ULibrary.csproj.CoreCompileInputs.cache
+C:\MyData\XamarinProject\goda-mobile-master_V8\ULibrary\obj\Debug\ULibrary.dll
+C:\MyData\XamarinProject\goda-mobile-master_V8\ULibrary\obj\Debug\ULibrary.pdb
+C:\XamarinProject\goda-mobile-master_V8\ULibrary\bin\Debug\ULibrary.dll
+C:\XamarinProject\goda-mobile-master_V8\ULibrary\bin\Debug\ULibrary.pdb
+C:\XamarinProject\goda-mobile-master_V8\ULibrary\obj\Debug\MonoAndroid,Version=v9.0.AssemblyAttributes.cs
+C:\XamarinProject\goda-mobile-master_V8\ULibrary\obj\Debug\stamp\_BuildLibraryImportsCache.stamp
+C:\XamarinProject\goda-mobile-master_V8\ULibrary\obj\Debug\ULibrary.csproj.CoreCompileInputs.cache
+C:\XamarinProject\goda-mobile-master_V8\ULibrary\obj\Debug\ULibrary.dll
+C:\XamarinProject\goda-mobile-master_V8\ULibrary\obj\Debug\ULibrary.pdb
+C:\XamarinProject\goda-mobile-master_V8\ULibrary\obj\Debug\ULibrary.csprojAssemblyReference.cache
+C:\Project Files\XamarinProject\goda-mobile-master_V8\ULibrary\bin\Debug\ULibrary.dll
+C:\Project Files\XamarinProject\goda-mobile-master_V8\ULibrary\bin\Debug\ULibrary.pdb
+C:\Project Files\XamarinProject\goda-mobile-master_V8\ULibrary\obj\Debug\MonoAndroid,Version=v9.0.AssemblyAttributes.cs
+C:\Project Files\XamarinProject\goda-mobile-master_V8\ULibrary\obj\Debug\stamp\_BuildLibraryImportsCache.stamp
+C:\Project Files\XamarinProject\goda-mobile-master_V8\ULibrary\obj\Debug\ULibrary.csproj.CoreCompileInputs.cache
+C:\Project Files\XamarinProject\goda-mobile-master_V8\ULibrary\obj\Debug\ULibrary.dll
+C:\Project Files\XamarinProject\goda-mobile-master_V8\ULibrary\obj\Debug\ULibrary.pdb
+C:\Project Files\XamarinProject\goda-mobile-master_V8\ULibrary\obj\Debug\ULibrary.csproj.AssemblyReference.cache

@@ -265,6 +265,18 @@ namespace GoDaMobile.ViewModel
             }
         }
 
+        public ICommand MenuTapped // 20220817
+        {
+            get
+            {
+                return new Command(async () =>
+                {
+                    var page = new MainPage();
+                    await Page.Navigation.PushAsync(page);
+                });
+            }
+        }
+
         /// <summary>
         ///     確定ボタンがタップされたとき。
         /// </summary>

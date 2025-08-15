@@ -118,6 +118,8 @@ namespace GoDaMobile.ViewModel
 
         private int pressC = 0; // 20200807
         private string orderedDate;
+        private int Ccode = 0; // 20220906
+        private string Cname = "";
         /// <summary>
         ///     明細一覧
         /// </summary>
@@ -1544,7 +1546,17 @@ namespace GoDaMobile.ViewModel
                 {
                     if (Items.Count != 0 && CustomerCode != null)
                     {
-                        Items[0].NumberOfSold += 1;
+                        using (var connection = SqlServer.Connect())//20220905
+                        {
+                            var res = connection.CheckData(JAN);
+                            if (res != null)
+                            {
+                                Ccode = int.Parse(res["商分類Ｃコード"].ToString()); // 20220906
+                                Cname = res["商分類Ｃ名"].ToString();
+                                await MessagePopupPage.PushPopupAsync(Page.Navigation, res["商分類Ｃ名"].ToString());
+                            }
+                            Items[0].NumberOfSold += 1;
+                        }
                         return;
                     }
                 }
@@ -1744,10 +1756,16 @@ namespace GoDaMobile.ViewModel
                             // 確認バイブレーション
                             Vibration.Vibrate(TimeSpan.FromMilliseconds(100));
 
-
                             // 1行目がブルーの時のみ売数に1を初期表示
                             if (Items[0].IsEqualsCustomer & Items[0].NumberOfSold == 0)
                             {
+                                var res = connection.CheckData(JAN);
+                                if (res != null)
+                                {
+                                    Ccode = int.Parse(res["商分類Ｃコード"].ToString()); // 20220906
+                                    Cname = res["商分類Ｃ名"].ToString();
+                                    await MessagePopupPage.PushPopupAsync(Page.Navigation, res["商分類Ｃ名"].ToString());
+                                }
                                 Items[0].NumberOfSold += 1;
                             }
                         }
@@ -1835,19 +1853,22 @@ namespace GoDaMobile.ViewModel
 
                         foreach (var item in Items)
                         {
-                            //if (connection.SaleCheckCondition(this, item))
-                            //{
-                            //    connection.SDSaleInspectionUpdate(this, item);
-                            //}
-                            //else
-                            //{
-                                if (item.NumberOfSold > 0 && String.IsNullOrEmpty(CustomerCode)) // 20201026
+                            if (Ccode != 0)
+                            {
+                                if (item.NumberOfSold % Ccode != 0) // 20220906
                                 {
-                                    if (!connection.SDSalesInspectionSave(this, item))
-                                    {
-                                        throw new Exception("データの保存に失敗しました。");
-                                    }
+                                    await MessagePopupPage.PushPopupAsync(Page.Navigation, Cname);
+                                    return false;
                                 }
+                            }
+
+                            if (item.NumberOfSold > 0 && String.IsNullOrEmpty(CustomerCode)) // 20201026
+                            {
+                                if (!connection.SDSalesInspectionSave(this, item))
+                                {
+                                    throw new Exception("データの保存に失敗しました。");
+                                }
+                            }
                             else if (item.NumberOfSold >= 0 && !String.IsNullOrEmpty(CustomerCode)) // 20201026
                             {
                                 if (!connection.SDSalesInspectionSave(this, item))
@@ -1855,10 +1876,6 @@ namespace GoDaMobile.ViewModel
                                     throw new Exception("データの保存に失敗しました。");
                                 }
                             }
-
-
-                            // }
-
                         }
                         connection.CommitTransaction();
 
