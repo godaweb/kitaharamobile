@@ -130,7 +130,7 @@ namespace GoDaMobile.Data
                     new SqlServerSetting()
                     {
                         Name = "セントラルシステム確認用",
-                        Source = @"192.168.1.106",
+                        Source = @"192.168.10.106",
                         Catalog = "SPEEDDB",
                         User = "goda",
                         Password = "goda",

@@ -189,3 +189,4 @@ C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaSettings\ob
 C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.dll
 C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.pdb
 C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.GeneratedMSBuildEditorConfig.editorconfig
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaSettings\obj\Debug\netstandard2.0\GoDaSettings.csproj.AssemblyReference.cache

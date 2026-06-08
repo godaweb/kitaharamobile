@@ -628,7 +628,7 @@ namespace GoDaMobile.ViewModel
 
                         sql.Append(" FROM T受注ファイル AS R");
                         sql.Append("  JOIN T商品マスタ AS P ON R.商品コード = P.商品コード");
-                        sql.Append("  LEFT JOIN T発注ファイル AS H ON R.発注番号 = H.発注番号");
+                        sql.Append("  LEFT JOIN T発注ファイル AS H ON R.発注番号 = H.発注番号 and R.受注行番号 = H.発注行番号 ");//20260524
                         sql.Append("  LEFT JOIN T担当者マスタ AS S ON R.担当者コード = S.担当者コード");
                         sql.Append("  LEFT JOIN T得意先マスタ AS T ON R.得意先コード = T.得意先コード");
                         sql.Append("  LEFT JOIN T仕入先マスタ AS S2 ON R.仕入先コード = S2.仕入先コード");
@@ -639,7 +639,7 @@ namespace GoDaMobile.ViewModel
                         sql.Append("  AND (R.仕入先コード IS NULL OR R.仕入先コード = '')");
                         sql.Append("  AND R.受注数 > (売上累計数 + ISNULL((SELECT SUM(検品数) FROM T検品データ AS I WHERE R.受注番号 = I.受注番号 AND R.受注行番号 = I.受発注行数), 0))");
 
-                        sql.Append(" ORDER BY H.発注番号 ASC");
+                        sql.Append(" ORDER BY R.受注番号 ASC");
 
                         table = connection.ExecuteQuery(
                             sql.ToString(),
@@ -703,7 +703,7 @@ namespace GoDaMobile.ViewModel
                             item.IsDirect = true;
                             items.Add(item);
                         }
-
+                       
                         // 検品済みデータを読み込む
                         Inspection.LoadScannedPurchaseItems(connection, productCode, items, this);
                         Inspection.LoadScannedItems(connection, productCode, items, this);

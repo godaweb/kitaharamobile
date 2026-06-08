@@ -1143,10 +1143,6 @@ C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Andr
 C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\android\assets\ZXing.Net.Mobile.Forms.dll
 C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\android\assets\zxing.portable.dll
 C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\android\assets\ZXingNetMobile.dll
-C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\android\typemaps.armeabi-v7a.s
-C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\android\typemaps.arm64-v8a.s
-C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\android\typemaps.armeabi-v7a-shared.inc
-C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\android\typemaps.shared.inc
 C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\android\AndroidManifest.xml
 C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\__environment__.txt
 C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\android\src\mono\MonoRuntimeProvider.java
@@ -1154,8 +1150,6 @@ C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Andr
 C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\android\bin\mono.android.jar
 C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\static.flag
 C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\buildid.txt
-C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\android\environment.armeabi-v7a.s
-C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\android\environment.arm64-v8a.s
 C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\android\src\android\support\compat\R.java
 C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\android\src\android\support\coordinatorlayout\R.java
 C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\android\src\android\support\customtabs\R.java
@@ -1421,8 +1415,6 @@ C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Andr
 C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\android\src\mono\MonoPackageManager_Resources.java
 C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\android\bin\packaged_resources
 C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\android\src\jp\censys\godamobile\R.java
-C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\android\compressed_assemblies.armeabi-v7a.s
-C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\android\compressed_assemblies.arm64-v8a.s
 C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\android\typemaps.armeabi-v7a.o
 C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\android\typemaps.arm64-v8a.o
 C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\android\environment.armeabi-v7a.o
@@ -1440,3 +1432,11 @@ C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Andr
 C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\stamp\_GenerateJavaStubs.stamp
 C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\stamp\_GeneratePackageManagerJava.stamp
 C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\stamp\_ResolveLibraryProjectImports.stamp
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\android\typemaps.armeabi-v7a.s
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\android\typemaps.arm64-v8a.s
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\android\typemaps.armeabi-v7a-shared.inc
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\android\typemaps.shared.inc
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\android\environment.armeabi-v7a.s
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\android\environment.arm64-v8a.s
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\android\compressed_assemblies.armeabi-v7a.s
+C:\Project Files\XamarinProject\goda-mobile-master_V8\GoDaMobile\GoDaMobile.Android\obj\Debug\110\android\compressed_assemblies.arm64-v8a.s
